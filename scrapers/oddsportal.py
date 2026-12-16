@@ -122,18 +122,41 @@ def _season_ok(season_slug: str) -> bool:
     return not yrs or max(yrs) >= MIN_SEASON
 
 
+SEED_SLUGS = (
+    ["pdc-world-championship", "premier-league", "world-matchplay", "world-grand-prix",
+     "grand-slam", "grand-slam-of-darts", "players-championship-finals", "uk-open",
+     "european-championship", "masters", "the-masters", "world-masters",
+     "world-series-of-darts-finals", "world-series-finals",
+     "bahrain-darts-masters", "saudi-arabia-darts-masters", "dutch-darts-masters",
+     "nordic-darts-masters", "us-darts-masters", "poland-darts-masters",
+     "australian-darts-masters", "new-zealand-darts-masters", "belgian-darts-open",
+     "european-darts-open", "german-darts-grand-prix", "german-darts-open",
+     "international-darts-open", "austrian-darts-open", "czech-darts-open",
+     "dutch-darts-championship", "european-darts-grand-prix", "european-darts-trophy",
+     "european-darts-matchplay", "hungarian-darts-trophy", "flanders-darts-trophy",
+     "baltic-sea-darts-open", "slovak-darts-open", "poland-darts-open", "swiss-darts-trophy"]
+    + [f"players-championship-{i}" for i in range(1, 35)]
+    + [f"european-tour-{i}" for i in range(1, 16)])
+
+
 def discover(http: Http) -> list[tuple[str, str]]:
-    """(tournament_slug, season_results_url) for every PDC tournament-season."""
-    html = http.get(f"{BASE}/darts/results/").text
-    slugs = sorted(set(re.findall(r'href="/darts/world/([a-z0-9-]+)/results/"', html)))
-    slugs = [s for s in slugs if not SKIP.search(s)]
+    """(tournament_slug, season_results_url) for every PDC tournament-season.
+
+    OddsPortal has no plain-HTML tournament index, so we start from a list of
+    PDC event slugs (a slug that does not exist simply returns 404) and read
+    each event's season archive links from its results page.
+    """
+    slugs = [s for s in SEED_SLUGS if not SKIP.search(s)]
     out = []
     for slug in slugs:
         try:
-            page = http.get(f"{BASE}/darts/world/{slug}/results/").text
+            resp = http.get(f"{BASE}/darts/world/{slug}/results/")
         except Blocked as e:
             print("blocked:", e)
             return out
+        if resp.status_code != 200:
+            continue
+        page = resp.text
         out.append((slug, f"{BASE}/darts/world/{slug}/results/"))
         seasons = sorted(set(re.findall(
             rf'href="/darts/world/({re.escape(slug)}-\d{{4}}(?:-\d{{4}})?)/results/"', page)))
@@ -151,7 +174,7 @@ def main() -> None:
         for p in a.parse_only:
             rows += parse_page(open(p, encoding="utf-8").read(), "local", "local", p)
     else:
-        http = Http(delay=2.5)
+        http = Http(delay=2.0)
         targets = discover(http)
         print(len(targets), "tournament-season pages")
         for slug, url in targets[: a.max_pages]:
