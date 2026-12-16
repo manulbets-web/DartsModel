@@ -1,0 +1,673 @@
+fixtureId,start,p1,p2,book,market,line,side,price,fair_p,model_only_p,market_p,ev,unit,backtested
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",model,moneyline,0.0,"Gawlas, Adam",,0.30536806779607173,0.21914621069577955,0.32967216960535706,,,
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,-2.5,"Gawlas, Adam -2.5 sets",10.0,0.07225258077666541,,,-0.2774741922333459,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,-2.5,"Manby, Charlie +2.5 sets",1.062,0.9277474192233348,,,-0.014732240784818378,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,-1.5,"Manby, Charlie +1.5 sets",1.2,0.8138974328830999,,,-0.02332308054028015,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,-1.5,"Gawlas, Adam -1.5 sets",4.33,0.18610256711690012,,,-0.1941758843838225,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,2.5,"Manby, Charlie -2.5 sets",3.75,0.2549175261320393,,,-0.04405927700485268,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,2.5,"Gawlas, Adam +2.5 sets",1.25,0.7450824738679609,,,-0.06864690766504888,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,1.5,"Gawlas, Adam +1.5 sets",1.8,0.49274000799281054,,,-0.11306798561294096,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",bet365,spreads,1.5,"Manby, Charlie -1.5 sets",1.9,0.5072599920071895,,,-0.03620601518633998,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,totals,3.5,under 3.5 sets,2.85,0.3271701069087047,,,-0.06756519531019156,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,totals,3.5,over 3.5 sets,1.4,0.6728298930912955,,,-0.0580381496721864,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,1.5,"Manby, Charlie -1.5 sets",2.05,0.5072599920071895,,,0.03988298361473841,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,1.5,"Gawlas, Adam +1.5 sets",1.741,0.49274000799281054,,,-0.14213964608451674,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,-2.5,"Gawlas, Adam -2.5 sets",10.0,0.07225258077666541,,,-0.2774741922333459,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,-2.5,"Manby, Charlie +2.5 sets",1.033,0.9277474192233348,,,-0.04163691594229521,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,totals,4.5,under 4.5 sets,1.408,0.6933625591240897,,,-0.023745516753281737,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,totals,4.5,over 4.5 sets,2.8,0.3066374408759104,,,-0.14141516554745093,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,-1.5,"Gawlas, Adam -1.5 sets",4.3,0.18610256711690012,,,-0.19975896139732952,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,-1.5,"Manby, Charlie +1.5 sets",1.2,0.8138974328830999,,,-0.02332308054028015,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,2.5,"Gawlas, Adam +2.5 sets",1.25,0.7450824738679609,,,-0.06864690766504888,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,spreads,2.5,"Manby, Charlie -2.5 sets",3.8,0.2549175261320393,,,-0.031313400698250726,sets,True
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",fanduel,most_180s,0.0,tie,7.0,0.13913571417582304,,,-0.02605000076923869,,False
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",fanduel,most_180s,0.0,p1,1.5,0.26865980868066264,,,-0.597010286979006,,False
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",fanduel,most_180s,0.0,p2,4.0,0.5922044771435142,,,1.3688179085740568,,False
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,most_180s,0.0,p1,1.5,0.26865980868066264,,,-0.597010286979006,,False
+id1900061677222250,2026-12-20 12:30:00+00:00,"Gawlas, Adam","Manby, Charlie",draftkings,most_180s,0.0,p2,3.55,0.5922044771435142,,,1.1023258938594753,,False
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",model,moneyline,0.0,"Smith, Ross",,0.8253467196483556,0.7391114612320481,0.8430252763323639,,,
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,1.5,"Smith, Ross +1.5 sets",1.083,0.9013732457726091,,,-0.02381277482826434,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,1.5,"Owen, Rob -1.5 sets",8.0,0.09862675422739108,,,-0.2109859661808714,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,-2.5,"Owen, Rob +2.5 sets",1.57,0.6408270731015508,,,0.006098504769434854,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,-2.5,"Smith, Ross -2.5 sets",2.25,0.3591729268984494,,,-0.1918609144784889,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,-1.5,"Smith, Ross -1.5 sets",1.4,0.6490955574939063,,,-0.09126621950853114,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",bet365,spreads,-1.5,"Owen, Rob +1.5 sets",2.75,0.3509044425060938,,,-0.03501278310824196,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,totals,3.5,over 3.5 sets,1.625,0.6065670412430058,,,-0.014328557980115675,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,totals,3.5,under 3.5 sets,2.2,0.3934329587569944,,,-0.13444749073461215,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,totals,4.5,over 4.5 sets,4.0,0.2522776882787028,,,0.009110753114811132,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,totals,4.5,under 4.5 sets,1.222,0.7477223117212974,,,-0.08628333507657454,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,1.5,"Smith, Ross +1.5 sets",1.071,0.9013732457726091,,,-0.03462925377753566,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,1.5,"Owen, Rob -1.5 sets",7.0,0.09862675422739108,,,-0.3096127204082625,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,-2.5,"Smith, Ross -2.5 sets",2.45,0.3591729268984494,,,-0.12002632909879896,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,-2.5,"Owen, Rob +2.5 sets",1.526,0.6408270731015508,,,-0.022097886447033366,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,-1.5,"Owen, Rob +1.5 sets",2.85,0.3509044425060938,,,7.766114236751331e-05,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,spreads,-1.5,"Smith, Ross -1.5 sets",1.4,0.6490955574939063,,,-0.09126621950853114,sets,True
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",fanduel,most_180s,0.0,tie,8.0,0.12882362676272607,,,0.030589014101808587,,False
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",fanduel,most_180s,0.0,p2,4.4,0.2874289787807454,,,0.26468750663527985,,False
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",fanduel,most_180s,0.0,p1,1.4,0.5837473944565287,,,-0.1827536477608599,,False
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,most_180s,0.0,p2,3.65,0.2874289787807454,,,0.04911577254972066,,False
+id1900061677222262,2026-12-20 12:30:00+00:00,"Smith, Ross","Owen, Rob",draftkings,most_180s,0.0,p1,1.444,0.5837473944565287,,,-0.15706876240477263,,False
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",model,moneyline,0.0,"Zonneveld, Niels",,0.8512966194888223,0.7904173389650505,0.8640270466868326,,,
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,-2.5,"Zonneveld, Niels -2.5 sets",2.1,0.39389977046364444,,,-0.17281048202634663,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,-2.5,"Nebrida, Paolo +2.5 sets",1.66,0.6061002295363557,,,0.006126381030350347,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,1.5,"Zonneveld, Niels +1.5 sets",1.071,0.9169288999062318,,,-0.01796914820042575,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,1.5,"Nebrida, Paolo -1.5 sets",9.0,0.0830711000937683,,,-0.25236009915608537,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,-1.5,"Zonneveld, Niels -1.5 sets",1.33,0.6858436642892995,,,-0.08782792649523155,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",bet365,spreads,-1.5,"Nebrida, Paolo +1.5 sets",3.25,0.31415633571070056,,,0.021008091059776857,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,-2.5,"Zonneveld, Niels -2.5 sets",2.25,0.39389977046364444,,,-0.11372551645680001,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,-2.5,"Nebrida, Paolo +2.5 sets",1.588,0.6061002295363557,,,-0.03751283549626716,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,-1.5,"Nebrida, Paolo +1.5 sets",3.2,0.31415633571070056,,,0.005300274274241845,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,-1.5,"Zonneveld, Niels -1.5 sets",1.323,0.6858436642892995,,,-0.09262883214525672,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,totals,3.5,under 3.5 sets,2.05,0.4223455232203444,,,-0.13419167739829407,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,totals,3.5,over 3.5 sets,1.714,0.5776544767796556,,,-0.009900226799670231,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,1.5,"Zonneveld, Niels +1.5 sets",1.071,0.9169288999062318,,,-0.01796914820042575,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,spreads,1.5,"Nebrida, Paolo -1.5 sets",7.5,0.0830711000937683,,,-0.3769667492967378,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,totals,4.5,under 4.5 sets,1.182,0.7689147643830678,,,-0.09114274849921386,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,totals,4.5,over 4.5 sets,4.5,0.23108523561693228,,,0.03988356027619522,sets,True
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",fanduel,most_180s,0.0,p2,6.0,0.264948005115823,,,0.5896880306949379,,False
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",fanduel,most_180s,0.0,p1,1.27,0.5975821834964278,,,-0.24107062695953674,,False
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",fanduel,most_180s,0.0,tie,8.0,0.13746981138774964,,,0.09975849110199708,,False
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,most_180s,0.0,p1,1.294,0.5975821834964278,,,-0.2267286545556224,,False
+id1900061677222264,2026-12-20 12:30:00+00:00,"Zonneveld, Niels","Nebrida, Paolo",draftkings,most_180s,0.0,p2,4.9,0.264948005115823,,,0.2982452250675327,,False
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",model,moneyline,0.0,"Anderson, Gary",,0.610764987135513,0.626024785251627,0.6069145687027551,,,
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,2.5,"Anderson, Gary +2.5 sets",1.083,0.9041095453776726,,,-0.020849362355980575,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,2.5,"Smith, Michael -2.5 sets",8.0,0.09589045462232704,,,-0.2328763630213837,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,-1.5,"Anderson, Gary -1.5 sets",2.2,0.4236875130734632,,,-0.0678874712383809,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,-1.5,"Smith, Michael +1.5 sets",1.61,0.5763124869265366,,,-0.07213689604827606,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,-2.5,"Smith, Michael +2.5 sets",1.2,0.8042437229542085,,,-0.03490753245494979,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,-2.5,"Anderson, Gary -2.5 sets",4.33,0.1957562770457913,,,-0.15237532039172375,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,1.5,"Anderson, Gary +1.5 sets",1.25,0.760034876472081,,,-0.049956404409898736,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",bet365,spreads,1.5,"Smith, Michael -1.5 sets",3.75,0.2399651235279187,,,-0.10013078677030474,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,totals,3.5,under 3.5 sets,3.2,0.29164673166811833,,,-0.06673045866202121,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,totals,3.5,over 3.5 sets,1.323,0.7083532683318814,,,-0.06284862599692095,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,2.5,"Anderson, Gary +2.5 sets",1.111,0.9041095453776726,,,0.004465704914594276,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,2.5,"Smith, Michael -2.5 sets",5.75,0.09589045462232704,,,-0.44862988592161956,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,1.5,"Anderson, Gary +1.5 sets",1.4,0.760034876472081,,,0.06404882706091336,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,1.5,"Smith, Michael -1.5 sets",2.85,0.2399651235279187,,,-0.31609939794543157,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,-2.5,"Smith, Michael +2.5 sets",1.111,0.8042437229542085,,,-0.10648522379787433,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,spreads,-2.5,"Anderson, Gary -2.5 sets",6.0,0.1957562770457913,,,0.17453766227474765,sets,True
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",fanduel,most_180s,0.0,p2,3.1,0.3615466400286666,,,0.12079458408886645,,False
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",fanduel,most_180s,0.0,tie,7.5,0.12232517908873786,,,-0.08256115683446608,,False
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",fanduel,most_180s,0.0,p1,1.67,0.5161281808825953,,,-0.13806593792606592,,False
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,most_180s,0.0,p1,1.667,0.5161281808825953,,,-0.13961432246871364,,False
+id1900061677222268,2026-12-20 12:30:00+00:00,"Anderson, Gary","Smith, Michael",draftkings,most_180s,0.0,p2,2.7,0.3615466400286666,,,-0.023824071922600165,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",model,moneyline,0.0,"Joyce, Ryan",,0.8398221839070886,0.7084640225332653,0.8640270466868326,,,
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,1.5,"Weber, Leon -1.5 sets",9.0,0.09033509630205279,,,-0.18698413328152486,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,1.5,"Joyce, Ryan +1.5 sets",1.071,0.9096649036979474,,,-0.025748888139498383,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,-2.5,"Weber, Leon +2.5 sets",1.66,0.6177211689456843,,,0.025417140449835895,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,-2.5,"Joyce, Ryan -2.5 sets",2.1,0.3822788310543159,,,-0.19721445478593652,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,-1.5,"Joyce, Ryan -1.5 sets",1.33,0.6716416336638266,,,-0.10671662722711062,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,spreads,-1.5,"Weber, Leon +1.5 sets",3.25,0.32835836633617366,,,0.06716469059256436,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,2.5,"Weber, Leon -2.5 sets",9.5,0.03134002260704774,,,-0.7022697852330465,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,2.5,"Joyce, Ryan +2.5 sets",1.04,0.9686599773929524,,,0.007406376488670527,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,totals,3.5,under 3.5 sets,2.2,0.41361885366136364,,,-0.0900385219449999,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,totals,3.5,over 3.5 sets,1.625,0.5863811463386366,,,-0.04713063719971555,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,1.5,"Weber, Leon -1.5 sets",5.75,0.09033509630205279,,,-0.48057319626319644,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,1.5,"Joyce, Ryan +1.5 sets",1.111,0.9096649036979474,,,0.010637708008419539,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,totals,4.5,under 4.5 sets,1.294,0.7619767299658793,,,-0.01400211142415217,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,totals,4.5,over 4.5 sets,3.4,0.23802327003412083,,,-0.19072088188398917,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,-2.5,"Joyce, Ryan -2.5 sets",2.75,0.3822788310543159,,,0.0512667853993688,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,spreads,-2.5,"Weber, Leon +2.5 sets",1.426,0.6177211689456843,,,-0.11912961308345421,sets,True
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,most_180s,0.0,p2,2.75,0.3116897239724381,,,-0.14285325907579516,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,most_180s,0.0,tie,4.5,0.15090061429087367,,,-0.3209472356910684,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",bet365,most_180s,0.0,p1,1.9,0.5374096617366885,,,0.021078357299707973,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",fanduel,most_180s,0.0,tie,4.7,0.15090061429087367,,,-0.2907671128328937,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",fanduel,most_180s,0.0,p2,2.85,0.3116897239724381,,,-0.11168428667855135,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",fanduel,most_180s,0.0,p1,2.0,0.5374096617366885,,,0.07481932347337694,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,most_180s,0.0,p1,1.8,0.5374096617366885,,,-0.032662608873960775,,False
+id1900061677222282,2026-12-18 13:45:00+00:00,"Joyce, Ryan","Weber, Leon",draftkings,most_180s,0.0,p2,3.0,0.3116897239724381,,,-0.06493082808268569,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",model,moneyline,0.0,"de Decker, Mike",,0.8613593998228984,0.8738924813742633,0.8580671083588214,,,
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,1.5,"Kumar, Nitin -1.5 sets",8.0,0.07844887279234279,,,-0.37240901766125767,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,1.5,"de Decker, Mike +1.5 sets",1.083,0.9215511272076571,,,-0.001960129234107419,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,-2.5,"de Decker, Mike -2.5 sets",2.25,0.41000924780450687,,,-0.07747919243985957,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,-2.5,"Kumar, Nitin +2.5 sets",1.57,0.589990752195493,,,-0.07371451905307591,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,-1.5,"de Decker, Mike -1.5 sets",1.4,0.6999421060641351,,,-0.020081051510210945,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,spreads,-1.5,"Kumar, Nitin +1.5 sets",2.75,0.3000578939358648,,,-0.1748407916763718,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,-2.5,"de Decker, Mike -2.5 sets",2.2,0.41000924780450687,,,-0.0979796548300848,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,-2.5,"Kumar, Nitin +2.5 sets",1.645,0.589990752195493,,,-0.02946521263841395,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,-1.5,"de Decker, Mike -1.5 sets",1.4,0.6999421060641351,,,-0.020081051510210945,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,-1.5,"Kumar, Nitin +1.5 sets",2.85,0.3000578939358648,,,-0.14483500228278534,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,totals,4.5,over 4.5 sets,4.0,0.221609021143522,,,-0.11356391542591204,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,totals,4.5,under 4.5 sets,1.222,0.7783909788564779,,,-0.04880622383738403,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,totals,3.5,over 3.5 sets,1.769,0.5631393415869985,,,-0.0038065047325996915,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,totals,3.5,under 3.5 sets,2.0,0.43686065841300137,,,-0.12627868317399726,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,1.5,"de Decker, Mike +1.5 sets",1.091,0.9215511272076571,,,0.005412279783553853,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,spreads,1.5,"Kumar, Nitin -1.5 sets",6.5,0.07844887279234279,,,-0.4900823268497718,sets,True
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,most_180s,0.0,p2,7.0,0.21710759520766976,,,0.5197531664536883,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,most_180s,0.0,tie,6.5,0.14208808004322598,,,-0.07642747971903108,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",bet365,most_180s,0.0,p1,1.25,0.6408043247491045,,,-0.1989945940636193,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",fanduel,most_180s,0.0,p2,7.5,0.21710759520766976,,,0.6283069640575232,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",fanduel,most_180s,0.0,tie,8.0,0.14208808004322598,,,0.13670464034580787,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",fanduel,most_180s,0.0,p1,1.24,0.6408043247491045,,,-0.20540263731111041,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,most_180s,0.0,p2,7.0,0.21710759520766976,,,0.5197531664536883,,False
+id1900061677222284,2026-12-19 19:15:00+00:00,"de Decker, Mike","Kumar, Nitin",draftkings,most_180s,0.0,p1,1.222,0.6408043247491045,,,-0.2169371151565943,,False
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",model,moneyline,0.0,"Littler, Luke",,0.9690655685502173,0.9927874724567676,0.9558244898280305,,,
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,-1.5,"Littler, Luke -1.5 sets",1.062,0.886586575604956,,,-0.05844505670753666,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,-1.5,"Sevada, Adam +1.5 sets",10.0,0.11341342439504397,,,0.1341342439504396,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,-2.5,"Littler, Luke -2.5 sets",1.22,0.6333780224607587,,,-0.2272788125978744,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,-2.5,"Sevada, Adam +2.5 sets",4.0,0.36662197753924125,,,0.466487910156965,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,1.5,"Sevada, Adam -1.5 sets",19.0,0.01631082707047195,,,-0.6900942856610329,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",bet365,spreads,1.5,"Littler, Luke +1.5 sets",1.02,0.9836891729295281,,,0.003362956388118645,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,1.5,"Sevada, Adam -1.5 sets",12.0,0.01631082707047195,,,-0.8042700751543366,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,1.5,"Littler, Luke +1.5 sets",1.02,0.9836891729295281,,,0.003362956388118645,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,totals,3.5,under 3.5 sets,1.222,0.638270183448653,,,-0.22003383582574598,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,totals,3.5,over 3.5 sets,4.0,0.3617298165513469,,,0.4469192662053876,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,-2.5,"Sevada, Adam +2.5 sets",3.8,0.36662197753924125,,,0.3931635146491166,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,-2.5,"Littler, Luke -2.5 sets",1.25,0.6333780224607587,,,-0.20827747192405163,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,totals,4.5,over 4.5 sets,10.5,0.09710259732457202,,,0.01957727190800629,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,totals,4.5,under 4.5 sets,1.029,0.9028974026754278,,,-0.07091857264698483,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,-1.5,"Littler, Luke -1.5 sets",1.056,0.886586575604956,,,-0.0637645761611664,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,spreads,-1.5,"Sevada, Adam +1.5 sets",8.0,0.11341342439504397,,,-0.09269260483964825,sets,True
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",fanduel,most_180s,0.0,p1,1.08,0.8660413528318414,,,-0.06467533894161126,,False
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",fanduel,most_180s,0.0,tie,11.0,0.06940520801269372,,,-0.23654271186036913,,False
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",fanduel,most_180s,0.0,p2,11.0,0.06455343915427736,,,-0.28991216930294905,,False
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,most_180s,0.0,p1,1.111,0.8660413528318414,,,-0.0378280570038243,,False
+id1900061677222286,2026-12-20 12:30:00+00:00,"Littler, Luke","Sevada, Adam",draftkings,most_180s,0.0,p2,10.5,0.06455343915427736,,,-0.3221888888800877,,False
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",model,moneyline,0.0,"Cullen, Joe",,0.46912232964333345,0.4597971115438938,0.4714572647286173,,,
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,-1.5,"Cullen, Joe -1.5 sets",3.0,0.30422390401641475,,,-0.08732828795075576,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,-1.5,"Williams, Scott +1.5 sets",1.36,0.6957760959835853,,,-0.05374450946232401,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,1.5,"Williams, Scott -1.5 sets",2.62,0.35231464784104327,,,-0.07693562265646658,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,1.5,"Cullen, Joe +1.5 sets",1.44,0.6476853521589567,,,-0.06733309289110234,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,2.5,"Cullen, Joe +2.5 sets",1.14,0.845051952003584,,,-0.03664077471591437,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,2.5,"Williams, Scott -2.5 sets",5.5,0.15494804799641615,,,-0.14778573601971112,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,-2.5,"Williams, Scott +2.5 sets",1.11,0.8712571006878498,,,-0.03290461823648666,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",bet365,spreads,-2.5,"Cullen, Joe -2.5 sets",6.5,0.12874289931215036,,,-0.1631711544710227,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,-2.5,"Cullen, Joe -2.5 sets",5.5,0.12874289931215036,,,-0.29191405378317303,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,-2.5,"Williams, Scott +2.5 sets",1.125,0.8712571006878498,,,-0.019835761726168993,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,totals,4.5,under 4.5 sets,1.455,0.656538551857458,,,-0.04473640704739851,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,totals,4.5,over 4.5 sets,2.65,0.343461448142542,,,-0.08982716242226374,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,totals,3.5,under 3.5 sets,3.15,0.2836909473085665,,,-0.10637351597801559,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,totals,3.5,over 3.5 sets,1.339,0.7163090526914335,,,-0.040862178446170544,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,-1.5,"Williams, Scott +1.5 sets",1.408,0.6957760959835853,,,-0.020347256855112017,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,-1.5,"Cullen, Joe -1.5 sets",2.8,0.30422390401641475,,,-0.1481730687540388,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,1.5,"Williams, Scott -1.5 sets",2.85,0.35231464784104327,,,0.004096746346973323,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,1.5,"Cullen, Joe +1.5 sets",1.4,0.6476853521589567,,,-0.09324050697746061,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,2.5,"Cullen, Joe +2.5 sets",1.125,0.845051952003584,,,-0.04931655399596804,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,spreads,2.5,"Williams, Scott -2.5 sets",5.5,0.15494804799641615,,,-0.14778573601971112,sets,True
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",fanduel,most_180s,0.0,p1,3.5,0.41062648068528806,,,0.43719268239850817,,False
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",fanduel,most_180s,0.0,tie,7.5,0.13830701516475105,,,0.03730261373563293,,False
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",fanduel,most_180s,0.0,p2,1.54,0.4510665041499611,,,-0.30535758360905996,,False
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,most_180s,0.0,p2,1.526,0.4510665041499611,,,-0.3116725146671594,,False
+id1900061677222288,2026-12-20 12:30:00+00:00,"Cullen, Joe","Williams, Scott",draftkings,most_180s,0.0,p1,3.15,0.41062648068528806,,,0.29347341415865746,,False
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",model,moneyline,0.0,"Greaves, Beau",,0.5987939328586478,0.463215652853302,0.6312082816379591,,,
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,-1.5,"Greaves, Beau -1.5 sets",2.1,0.41586611154114916,,,-0.12668116576358673,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,-1.5,"Clemens, Gabriel +1.5 sets",1.66,0.5841338884588513,,,-0.030337745158306895,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,2.5,"Greaves, Beau +2.5 sets",1.071,0.8987238947284802,,,-0.0374667087457977,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,2.5,"Clemens, Gabriel -2.5 sets",9.0,0.10127610527152012,,,-0.08851505255631897,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,1.5,"Clemens, Gabriel -1.5 sets",3.75,0.24950291552671008,,,-0.06436406677483719,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,1.5,"Greaves, Beau +1.5 sets",1.25,0.7504970844732903,,,-0.061878644408387085,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,-2.5,"Clemens, Gabriel +2.5 sets",1.2,0.8075929361847723,,,-0.030888476578273205,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",bet365,spreads,-2.5,"Greaves, Beau -2.5 sets",4.33,0.192407063815228,,,-0.1668774136800627,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,-2.5,"Greaves, Beau -2.5 sets",4.3,0.192407063815228,,,-0.17264962559451957,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,-2.5,"Clemens, Gabriel +2.5 sets",1.2,0.8075929361847723,,,-0.030888476578273205,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,1.5,"Greaves, Beau +1.5 sets",1.25,0.7504970844732903,,,-0.061878644408387085,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,1.5,"Clemens, Gabriel -1.5 sets",3.8,0.24950291552671008,,,-0.05188892099850173,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,-1.5,"Clemens, Gabriel +1.5 sets",1.667,0.5841338884588513,,,-0.026248807939094898,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,-1.5,"Greaves, Beau -1.5 sets",2.1,0.41586611154114916,,,-0.12668116576358673,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,2.5,"Greaves, Beau +2.5 sets",1.071,0.8987238947284802,,,-0.0374667087457977,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,spreads,2.5,"Clemens, Gabriel -2.5 sets",7.5,0.10127610527152012,,,-0.2404292104635991,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,totals,3.5,over 3.5 sets,1.357,0.7063168309132523,,,-0.04152806045071672,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,totals,3.5,under 3.5 sets,3.05,0.29368316908674813,,,-0.10426633428541832,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,totals,4.5,under 4.5 sets,1.417,0.6653690270678594,,,-0.057172088644843244,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,totals,4.5,over 4.5 sets,2.75,0.33463097293214117,,,-0.07976482443661181,sets,True
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",fanduel,most_180s,0.0,p2,3.1,0.45426009144942275,,,0.40820628349321053,,False
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",fanduel,most_180s,0.0,tie,7.0,0.13460449716453635,,,-0.0577685198482456,,False
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",fanduel,most_180s,0.0,p1,1.67,0.4111354113860414,,,-0.31340386298531087,,False
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,most_180s,0.0,p2,2.7,0.45426009144942275,,,0.22650224691344145,,False
+id1900061677222294,2026-12-20 12:30:00+00:00,"Greaves, Beau","Clemens, Gabriel",draftkings,most_180s,0.0,p1,1.667,0.4111354113860414,,,-0.3146372692194689,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",model,moneyline,0.0,"Dekker, Cor",,0.4972191181538641,0.4860990306335644,0.5000000000000558,,,
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,-1.5,"Dekker, Cor -1.5 sets",2.62,0.3293918134140077,,,-0.13699344885529985,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,-1.5,"White, Ian +1.5 sets",1.44,0.6706081865859925,,,-0.034324211316170805,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,-2.5,"Dekker, Cor -2.5 sets",6.0,0.14444442503011448,,,-0.13333344981931317,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,-2.5,"White, Ian +2.5 sets",1.12,0.8555555749698859,,,-0.04177775603372773,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,2.5,"White, Ian -2.5 sets",6.5,0.14720077563408415,,,-0.043194958378453,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,2.5,"Dekker, Cor +2.5 sets",1.11,0.8527992243659162,,,-0.053392860953832985,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,1.5,"White, Ian -1.5 sets",3.0,0.33411386113477287,,,0.00234158340431867,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,spreads,1.5,"Dekker, Cor +1.5 sets",1.36,0.6658861388652274,,,-0.09439485114329066,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,totals,3.5,over 3.5 sets,1.323,0.7083547993358017,,,-0.06284660047873439,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,totals,3.5,under 3.5 sets,3.2,0.29164520066419863,,,-0.0667353578745643,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,-2.5,"White, Ian +2.5 sets",1.1,0.8555555749698859,,,-0.05888886753312546,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,-2.5,"Dekker, Cor -2.5 sets",6.5,0.14444442503011448,,,-0.06111123730425594,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,totals,4.5,over 4.5 sets,2.65,0.3364943254512197,,,-0.1082900375542678,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,totals,4.5,under 4.5 sets,1.455,0.6635056745487806,,,-0.03459924353152416,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,2.5,"White, Ian -2.5 sets",5.75,0.14720077563408415,,,-0.1535955401040161,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,2.5,"Dekker, Cor +2.5 sets",1.111,0.8527992243659162,,,-0.052540061729467166,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,-1.5,"White, Ian +1.5 sets",1.37,0.6706081865859925,,,-0.08126678437719018,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,spreads,-1.5,"Dekker, Cor -1.5 sets",3.0,0.3293918134140077,,,-0.011824559757976916,sets,True
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,most_180s,0.0,p2,1.8,0.4294524603264919,,,-0.22698557141231457,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,most_180s,0.0,tie,5.5,0.15818847491026894,,,-0.1299633879935208,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",bet365,most_180s,0.0,p1,2.75,0.4123590647632394,,,0.1339874280989084,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",fanduel,most_180s,0.0,tie,5.8,0.15818847491026894,,,-0.08250684552044019,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",fanduel,most_180s,0.0,p2,1.83,0.4294524603264919,,,-0.2141019976025198,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",fanduel,most_180s,0.0,p1,2.9,0.4123590647632394,,,0.19584128781339416,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,most_180s,0.0,p2,1.8,0.4294524603264919,,,-0.22698557141231457,,False
+id1900061677222298,2026-12-20 12:30:00+00:00,"Dekker, Cor","White, Ian",draftkings,most_180s,0.0,p1,2.75,0.4123590647632394,,,0.1339874280989084,,False
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",model,moneyline,0.0,"Doets, Kevin",,0.7810743977114416,0.7470445620830711,0.7890477752022836,,,
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,2.5,"Doets, Kevin +2.5 sets",1.04,0.9541396258572545,,,-0.007694789108455245,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,2.5,"Scutt, Connor -2.5 sets",13.0,0.04586037414274558,,,-0.4038151361443074,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,-2.5,"Doets, Kevin -2.5 sets",2.75,0.31314733116882176,,,-0.1388448392857402,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,-2.5,"Scutt, Connor +2.5 sets",1.4,0.6868526688311782,,,-0.038406263636350524,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,1.5,"Doets, Kevin +1.5 sets",1.12,0.8724019267957879,,,-0.022909841988717483,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,1.5,"Scutt, Connor -1.5 sets",6.0,0.12759807320421218,,,-0.23441156077472702,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,-1.5,"Scutt, Connor +1.5 sets",2.25,0.4071593251027257,,,-0.08389151851886723,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",bet365,spreads,-1.5,"Doets, Kevin -1.5 sets",1.57,0.5928406748972743,,,-0.0692401404112793,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,2.5,"Scutt, Connor -2.5 sets",9.5,0.04586037414274558,,,-0.564326445643917,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,2.5,"Doets, Kevin +2.5 sets",1.04,0.9541396258572545,,,-0.007694789108455245,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,totals,3.5,under 3.5 sets,2.55,0.35900770531156734,,,-0.08453035145550336,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,totals,3.5,over 3.5 sets,1.488,0.6409922946884328,,,-0.04620346550361204,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,-1.5,"Doets, Kevin -1.5 sets",1.625,0.5928406748972743,,,-0.036633903291929226,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,-1.5,"Scutt, Connor +1.5 sets",2.2,0.4071593251027257,,,-0.10424948477400342,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,1.5,"Scutt, Connor -1.5 sets",6.5,0.12759807320421218,,,-0.17061252417262085,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,1.5,"Doets, Kevin +1.5 sets",1.1,0.8724019267957879,,,-0.040357880524633266,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,totals,4.5,under 4.5 sets,1.294,0.7204387481014867,,,-0.06775225995667622,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,totals,4.5,over 4.5 sets,3.4,0.2795612518985135,,,-0.049491743545054034,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,-2.5,"Doets, Kevin -2.5 sets",2.7,0.31314733116882176,,,-0.15450220584418117,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,spreads,-2.5,"Scutt, Connor +2.5 sets",1.444,0.6868526688311782,,,-0.008184746207778648,sets,True
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",fanduel,most_180s,0.0,p2,3.2,0.2847553100627974,,,-0.08878300779904824,,False
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",fanduel,most_180s,0.0,tie,8.0,0.1267372363246848,,,0.01389789059747848,,False
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",fanduel,most_180s,0.0,p1,1.57,0.588507453612518,,,-0.07604329782834673,,False
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,most_180s,0.0,p1,1.526,0.588507453612518,,,-0.10193762578729748,,False
+id1900061677222300,2026-12-20 12:30:00+00:00,"Doets, Kevin","Scutt, Connor",draftkings,most_180s,0.0,p2,3.15,0.2847553100627974,,,-0.10302077330218817,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",model,moneyline,0.0,"Nijman, Wessel",,0.8340868579586102,0.8412220692289822,0.8322634071932774,,,
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,-1.5,"Hopp, Max +1.5 sets",3.0,0.3384145054335394,,,0.015243516300618265,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,-1.5,"Nijman, Wessel -1.5 sets",1.36,0.6615854945664608,,,-0.10024372738961329,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,1.5,"Hopp, Max -1.5 sets",9.0,0.09384110003674873,,,-0.15543009966926147,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,1.5,"Nijman, Wessel +1.5 sets",1.071,0.9061588999632514,,,-0.029503818139357804,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,-2.5,"Hopp, Max +2.5 sets",1.61,0.6282835937053523,,,0.011536585865617177,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,spreads,-2.5,"Nijman, Wessel -2.5 sets",2.2,0.37171640629464786,,,-0.18222390615177464,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,-2.5,"Nijman, Wessel -2.5 sets",2.5,0.37171640629464786,,,-0.07070898426338035,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,-2.5,"Hopp, Max +2.5 sets",1.488,0.6282835937053523,,,-0.06511401256643584,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,1.5,"Hopp, Max -1.5 sets",7.5,0.09384110003674873,,,-0.29619174972438456,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,1.5,"Nijman, Wessel +1.5 sets",1.071,0.9061588999632514,,,-0.029503818139357804,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,-1.5,"Nijman, Wessel -1.5 sets",1.357,0.6615854945664608,,,-0.10222848387331276,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,spreads,-1.5,"Hopp, Max +1.5 sets",3.05,0.3384145054335394,,,0.03216424157229514,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,totals,4.5,under 4.5 sets,1.2,0.7554265946032095,,,-0.09348808647614865,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,totals,4.5,over 4.5 sets,4.3,0.24457340539679068,,,0.05166564320619993,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,totals,3.5,under 3.5 sets,2.1,0.4042508754591012,,,-0.1510731615358874,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,totals,3.5,over 3.5 sets,1.69,0.5957491245408991,,,0.0068160204741195,sets,True
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,most_180s,0.0,tie,6.5,0.12218733492820764,,,-0.20578232296665033,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,most_180s,0.0,p1,1.72,0.6520806233007826,,,0.12157867207734618,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",bet365,most_180s,0.0,p2,2.75,0.22573204177100986,,,-0.37923688512972287,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",fanduel,most_180s,0.0,tie,6.5,0.12218733492820764,,,-0.20578232296665033,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",fanduel,most_180s,0.0,p1,1.67,0.6520806233007826,,,0.08897464091230689,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",fanduel,most_180s,0.0,p2,3.2,0.22573204177100986,,,-0.27765746633276844,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,most_180s,0.0,p1,1.714,0.6520806233007826,,,0.11766618833754139,,False
+id1900061677222354,2026-12-20 12:30:00+00:00,"Nijman, Wessel","Hopp, Max",draftkings,most_180s,0.0,p2,2.7,0.22573204177100986,,,-0.39052348721827335,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",model,moneyline,0.0,"Aspinall, Nathan",,0.829682485694348,0.7893766964282977,0.8387464140016581,,,
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,-2.5,"van Schie, Jimmy +2.5 sets",1.5,0.6346650574088332,,,-0.04800241388675025,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,-2.5,"Aspinall, Nathan -2.5 sets",2.5,0.3653349425911669,,,-0.08666264352208275,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,1.5,"Aspinall, Nathan +1.5 sets",1.1,0.9041401111056312,,,-0.0054458777838056055,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,1.5,"van Schie, Jimmy -1.5 sets",7.0,0.09585988889436887,,,-0.3289807777394178,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,-1.5,"van Schie, Jimmy +1.5 sets",2.62,0.3442559497303238,,,-0.09804941170655157,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,spreads,-1.5,"Aspinall, Nathan -1.5 sets",1.44,0.6557440502696763,,,-0.05572856761166617,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,totals,4.5,over 4.5 sets,3.5,0.24839606083595492,,,-0.13061378707415783,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,totals,4.5,under 4.5 sets,1.286,0.7516039391640451,,,-0.033437334235037974,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,-2.5,"Aspinall, Nathan -2.5 sets",2.4,0.3653349425911669,,,-0.12319613778119942,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,-2.5,"van Schie, Jimmy +2.5 sets",1.541,0.6346650574088332,,,-0.02198114653298816,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,1.5,"Aspinall, Nathan +1.5 sets",1.1,0.9041401111056312,,,-0.0054458777838056055,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,1.5,"van Schie, Jimmy -1.5 sets",6.5,0.09585988889436887,,,-0.37691072218660227,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,-1.5,"Aspinall, Nathan -1.5 sets",1.444,0.6557440502696763,,,-0.05310559141058746,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,spreads,-1.5,"van Schie, Jimmy +1.5 sets",2.65,0.3442559497303238,,,-0.08772173321464194,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,totals,3.5,over 3.5 sets,1.645,0.6014192997321808,,,-0.010665251940562614,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,totals,3.5,under 3.5 sets,2.15,0.3985807002678193,,,-0.14305149442418863,sets,True
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,most_180s,0.0,tie,8.0,0.12232855134478718,,,-0.02137158924170257,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,most_180s,0.0,p1,1.28,0.6224013516399622,,,-0.20332626990084834,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",bet365,most_180s,0.0,p2,5.5,0.2552700970152502,,,0.40398553358387623,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",fanduel,most_180s,0.0,p1,1.26,0.6224013516399622,,,-0.21577429693364758,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",fanduel,most_180s,0.0,tie,8.0,0.12232855134478718,,,-0.02137158924170257,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",fanduel,most_180s,0.0,p2,6.0,0.2552700970152502,,,0.5316205820915014,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,most_180s,0.0,p2,5.5,0.2552700970152502,,,0.40398553358387623,,False
+id1900061677222374,2026-12-19 21:15:00+00:00,"Aspinall, Nathan","van Schie, Jimmy",draftkings,most_180s,0.0,p1,1.263,0.6224013516399622,,,-0.21390709287872778,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",model,moneyline,0.0,"Brooks, Bradley",,0.6657919406808729,0.6473462964776013,0.6703278303946428,,,
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,-1.5,"Krohne, Paul +1.5 sets",1.8,0.5202163402436197,,,-0.06361058756148447,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,-1.5,"Brooks, Bradley -1.5 sets",1.9,0.47978365975638004,,,-0.08841104646287795,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,-2.5,"Brooks, Bradley -2.5 sets",3.75,0.23527047339916984,,,-0.11773572475311311,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,-2.5,"Krohne, Paul +2.5 sets",1.25,0.76472952660083,,,-0.044088091748962444,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,2.5,"Krohne, Paul -2.5 sets",10.0,0.08070013270900846,,,-0.19299867290991546,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,2.5,"Brooks, Bradley +2.5 sets",1.062,0.9192998672909913,,,-0.023703540936967152,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,1.5,"Krohne, Paul -1.5 sets",4.33,0.20452812346962326,,,-0.1143932253765313,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,spreads,1.5,"Brooks, Bradley +1.5 sets",1.2,0.7954718765303765,,,-0.04543374816354817,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,-2.5,"Krohne, Paul +2.5 sets",1.25,0.76472952660083,,,-0.044088091748962444,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,-2.5,"Brooks, Bradley -2.5 sets",3.75,0.23527047339916984,,,-0.11773572475311311,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,totals,4.5,under 4.5 sets,1.417,0.6843117832260033,,,-0.030330203168753345,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,totals,4.5,over 4.5 sets,2.8,0.31568821677399656,,,-0.11607299303280971,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,2.5,"Krohne, Paul -2.5 sets",8.0,0.08070013270900846,,,-0.35439893832793234,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,2.5,"Brooks, Bradley +2.5 sets",1.056,0.9192998672909913,,,-0.029219340140713104,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,-1.5,"Brooks, Bradley -1.5 sets",2.0,0.47978365975638004,,,-0.040432680487239914,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,-1.5,"Krohne, Paul +1.5 sets",1.741,0.5202163402436197,,,-0.09430335163585801,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,1.5,"Krohne, Paul -1.5 sets",4.3,0.20452812346962326,,,-0.12052906908062,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,spreads,1.5,"Brooks, Bradley +1.5 sets",1.2,0.7954718765303765,,,-0.04543374816354817,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,totals,3.5,under 3.5 sets,2.85,0.3159706061081783,,,-0.09948377259169183,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,totals,3.5,over 3.5 sets,1.4,0.6840293938918216,,,-0.042358848551449835,sets,True
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,most_180s,0.0,p1,1.44,0.5013459595690971,,,-0.27806181822050013,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,most_180s,0.0,p2,4.0,0.34569403810244376,,,0.38277615240977503,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",bet365,most_180s,0.0,tie,7.0,0.15296000232845924,,,0.07072001629921476,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",fanduel,most_180s,0.0,p1,1.42,0.5013459595690971,,,-0.2880887374118821,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",fanduel,most_180s,0.0,p2,4.5,0.34569403810244376,,,0.5556231714609969,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",fanduel,most_180s,0.0,tie,7.5,0.15296000232845924,,,0.14720001746344424,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,most_180s,0.0,p1,1.5,0.5013459595690971,,,-0.2479810606463544,,False
+id1900061677222384,2026-12-17 19:15:00+00:00,"Brooks, Bradley","Krohne, Paul",draftkings,most_180s,0.0,p2,3.4,0.34569403810244376,,,0.1753597295483087,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",model,moneyline,0.0,"Pietreczko, Ricardo",,0.5186233192929123,0.5702041164198264,0.5056219369820192,,,
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,1.5,"Pietreczko, Ricardo +1.5 sets",1.4,0.683819834326046,,,-0.04265223194353568,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,1.5,"Klose, Daniel -1.5 sets",2.75,0.31618016567395435,,,-0.1305045443966255,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,-1.5,"Pietreczko, Ricardo -1.5 sets",2.75,0.3428741871696541,,,-0.05709598528345117,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,-1.5,"Klose, Daniel +1.5 sets",1.4,0.6571258128303461,,,-0.08002386203751549,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,2.5,"Klose, Daniel -2.5 sets",6.5,0.13587971772603197,,,-0.11678183478079218,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,2.5,"Pietreczko, Ricardo +2.5 sets",1.11,0.8641202822739684,,,-0.040826486675894974,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,-2.5,"Pietreczko, Ricardo -2.5 sets",6.0,0.15063320326625335,,,-0.09620078040247981,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,spreads,-2.5,"Klose, Daniel +2.5 sets",1.12,0.849366796733747,,,-0.048709187658203215,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,2.5,"Klose, Daniel -2.5 sets",5.75,0.13587971772603197,,,-0.2186916230753161,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,2.5,"Pietreczko, Ricardo +2.5 sets",1.111,0.8641202822739684,,,-0.03996236639362109,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,totals,4.5,over 4.5 sets,2.55,0.34094564715639186,,,-0.13058859975120085,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,totals,4.5,under 4.5 sets,1.488,0.6590543528436085,,,-0.019327122968710586,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,-2.5,"Pietreczko, Ricardo -2.5 sets",5.5,0.15063320326625335,,,-0.1715173820356065,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,-2.5,"Klose, Daniel +2.5 sets",1.133,0.849366796733747,,,-0.0376674193006646,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,totals,3.5,over 3.5 sets,1.339,0.713487079007715,,,-0.04464080120866962,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,totals,3.5,under 3.5 sets,3.15,0.2865129209922853,,,-0.09748429887430132,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,1.5,"Klose, Daniel -1.5 sets",3.15,0.31618016567395435,,,-0.004032478127043881,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,spreads,1.5,"Pietreczko, Ricardo +1.5 sets",1.339,0.683819834326046,,,-0.08436524183742444,sets,True
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,most_180s,0.0,p1,2.62,0.47017351410330915,,,0.23185460695066995,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,most_180s,0.0,p2,2.0,0.38583348251854377,,,-0.22833303496291246,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",bet365,most_180s,0.0,tie,4.75,0.1439930033781476,,,-0.3160332339537989,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",fanduel,most_180s,0.0,p2,1.95,0.38583348251854377,,,-0.2476247090888397,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",fanduel,most_180s,0.0,tie,5.1,0.1439930033781476,,,-0.2656356827714472,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",fanduel,most_180s,0.0,p1,2.8,0.47017351410330915,,,0.31648583948926556,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,most_180s,0.0,p1,2.6,0.47017351410330915,,,0.22245113666860394,,False
+id1900061677222388,2026-12-19 20:15:00+00:00,"Pietreczko, Ricardo","Klose, Daniel",draftkings,most_180s,0.0,p2,1.952,0.38583348251854377,,,-0.24685304212380255,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",model,moneyline,0.0,"Edhouse, Ritchie",,0.48249037417212437,0.5266858766788461,0.4714572647286173,,,
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,1.5,"Labanauskas, Darius -1.5 sets",2.62,0.34200766367094204,,,-0.1039399211821318,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,1.5,"Edhouse, Ritchie +1.5 sets",1.44,0.6579923363290581,,,-0.05249103568615643,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,-1.5,"Labanauskas, Darius +1.5 sets",1.36,0.6842665566888099,,,-0.06939748290321851,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,-1.5,"Edhouse, Ritchie -1.5 sets",3.0,0.31573344331119024,,,-0.05279967006642927,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,2.5,"Edhouse, Ritchie +2.5 sets",1.12,0.850258491713932,,,-0.047710489280396104,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,2.5,"Labanauskas, Darius -2.5 sets",6.0,0.1497415082860681,,,-0.10155095028359129,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,-2.5,"Edhouse, Ritchie -2.5 sets",6.5,0.13527432312114546,,,-0.1207168997125545,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,spreads,-2.5,"Labanauskas, Darius +2.5 sets",1.11,0.8647256768788546,,,-0.04015449866447131,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,totals,3.5,over 3.5 sets,1.323,0.7149841685927866,,,-0.05407594495174339,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,totals,3.5,under 3.5 sets,3.2,0.28501583140721354,,,-0.08794933949691663,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,2.5,"Edhouse, Ritchie +2.5 sets",1.133,0.850258491713932,,,-0.036657128888115065,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,2.5,"Labanauskas, Darius -2.5 sets",5.25,0.1497415082860681,,,-0.21385708149814242,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,-1.5,"Edhouse, Ritchie -1.5 sets",3.25,0.31573344331119024,,,0.02613369076136829,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,-1.5,"Labanauskas, Darius +1.5 sets",1.323,0.6842665566888099,,,-0.09471534550070457,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,-2.5,"Labanauskas, Darius +2.5 sets",1.083,0.8647256768788546,,,-0.0635020919402005,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,-2.5,"Edhouse, Ritchie -2.5 sets",7.0,0.13527432312114546,,,-0.05307973815198175,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,1.5,"Edhouse, Ritchie +1.5 sets",1.435,0.6579923363290581,,,-0.05578099736780162,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,spreads,1.5,"Labanauskas, Darius -1.5 sets",2.7,0.34200766367094204,,,-0.07657930808845648,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,totals,4.5,under 4.5 sets,1.455,0.6577411069821322,,,-0.04298668934099764,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,totals,4.5,over 4.5 sets,2.65,0.3422588930178679,,,-0.09301393350265019,sets,True
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,most_180s,0.0,tie,5.5,0.13696115237156645,,,-0.24671366195638456,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,most_180s,0.0,p1,1.72,0.44418893056635,,,-0.23599503942587796,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",bet365,most_180s,0.0,p2,3.25,0.4188499170620839,,,0.36126223045177275,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",fanduel,most_180s,0.0,p1,1.77,0.44418893056635,,,-0.2137855928975605,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",fanduel,most_180s,0.0,tie,5.6,0.13696115237156645,,,-0.23301754671922792,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",fanduel,most_180s,0.0,p2,3.1,0.4188499170620839,,,0.2984347428924601,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,most_180s,0.0,p1,1.571,0.44418893056635,,,-0.30217919008026417,,False
+id1900061677222396,2026-12-17 13:45:00+00:00,"Edhouse, Ritchie","Labanauskas, Darius",draftkings,most_180s,0.0,p2,3.55,0.4188499170620839,,,0.48691720557039786,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",model,moneyline,0.0,"Evans, Ricky",,0.5528931635358454,0.5480073683824758,0.5541130554219892,,,
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,1.5,"Pilgrim, Darryl -1.5 sets",3.25,0.2873036699863063,,,-0.06626307254450459,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,1.5,"Evans, Ricky +1.5 sets",1.33,0.712696330013694,,,-0.052113881081786884,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,-1.5,"Pilgrim, Darryl +1.5 sets",1.5,0.6251793454730569,,,-0.0622309817904147,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,-1.5,"Evans, Ricky -1.5 sets",2.5,0.37482065452694346,,,-0.06294836368264134,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,-2.5,"Evans, Ricky -2.5 sets",5.5,0.16907337127794356,,,-0.07009645797131048,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,-2.5,"Pilgrim, Darryl +2.5 sets",1.14,0.8309266287220568,,,-0.05274364325685532,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,2.5,"Pilgrim, Darryl -2.5 sets",7.0,0.1209700016405078,,,-0.15320998851644552,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,spreads,2.5,"Evans, Ricky +2.5 sets",1.1,0.8790299983594926,,,-0.033067001804558085,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,totals,4.5,over 4.5 sets,2.65,0.33787567548675057,,,-0.10462945996011097,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,totals,4.5,under 4.5 sets,1.455,0.6621243245132498,,,-0.03660910783322152,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,totals,3.5,over 3.5 sets,1.323,0.709956627081549,,,-0.06072738237111064,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,totals,3.5,under 3.5 sets,3.2,0.29004337291845134,,,-0.07186120666095575,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,-2.5,"Evans, Ricky -2.5 sets",5.5,0.16907337127794356,,,-0.07009645797131048,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,-2.5,"Pilgrim, Darryl +2.5 sets",1.133,0.8309266287220568,,,-0.05856012965790963,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,1.5,"Pilgrim, Darryl -1.5 sets",3.2,0.2873036699863063,,,-0.08062825604381985,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,1.5,"Evans, Ricky +1.5 sets",1.323,0.712696330013694,,,-0.05710275539188284,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,2.5,"Evans, Ricky +2.5 sets",1.1,0.8790299983594926,,,-0.033067001804558085,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,2.5,"Pilgrim, Darryl -2.5 sets",6.5,0.1209700016405078,,,-0.2136949893366994,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,-1.5,"Evans, Ricky -1.5 sets",2.45,0.37482065452694346,,,-0.08168939640898842,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,spreads,-1.5,"Pilgrim, Darryl +1.5 sets",1.513,0.6251793454730569,,,-0.054103650299265005,sets,True
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,most_180s,0.0,tie,6.0,0.14418997677888756,,,-0.13486013932667462,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,most_180s,0.0,p2,2.75,0.3995072573995777,,,0.09864495784883864,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",bet365,most_180s,0.0,p1,1.72,0.45630276582153506,,,-0.21515924278695975,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",fanduel,most_180s,0.0,p2,3.0,0.3995072573995777,,,0.19852177219873313,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",fanduel,most_180s,0.0,tie,6.0,0.14418997677888756,,,-0.13486013932667462,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",fanduel,most_180s,0.0,p1,1.77,0.45630276582153506,,,-0.1923441044958829,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,most_180s,0.0,p1,1.714,0.45630276582153506,,,-0.21789705938188897,,False
+id1900061677222404,2026-12-17 22:15:00+00:00,"Evans, Ricky","Pilgrim, Darryl",draftkings,most_180s,0.0,p2,2.8,0.3995072573995777,,,0.11862032071881745,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",model,moneyline,0.0,"Bunting, Stephen",,0.8191644382251205,0.7588650209878682,0.8322634071932774,,,
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,-2.5,"Sakai, Motomu +2.5 sets",1.5,0.6455293708070872,,,-0.03170594378936925,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,-2.5,"Bunting, Stephen -2.5 sets",2.5,0.354470629192913,,,-0.11382342701771753,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,1.5,"Bunting, Stephen +1.5 sets",1.1,0.8974902687793057,,,-0.012760704342763635,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,1.5,"Sakai, Motomu -1.5 sets",7.0,0.10250973122069434,,,-0.28243188145513953,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,-1.5,"Bunting, Stephen -1.5 sets",1.44,0.6424347305175584,,,-0.07489398805471592,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,spreads,-1.5,"Sakai, Motomu +1.5 sets",2.62,0.3575652694824417,,,-0.06317899395600268,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,2.5,"Sakai, Motomu -2.5 sets",13.0,0.03585338559493211,,,-0.5339059872658826,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,2.5,"Bunting, Stephen +2.5 sets",1.012,0.964146614405068,,,-0.024283626222071183,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,1.5,"Sakai, Motomu -1.5 sets",6.0,0.10250973122069434,,,-0.3849416126758338,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,1.5,"Bunting, Stephen +1.5 sets",1.111,0.8974902687793057,,,-0.002888311386191361,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,totals,3.5,under 3.5 sets,2.25,0.3903240147878451,,,-0.12177096672734855,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,totals,3.5,over 3.5 sets,1.588,0.609675985212155,,,-0.031834535483097726,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,totals,4.5,over 4.5 sets,3.5,0.25505553826174737,,,-0.10730561608388411,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,totals,4.5,under 4.5 sets,1.286,0.7449444617382528,,,-0.04200142220460687,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,-2.5,"Bunting, Stephen -2.5 sets",2.6,0.354470629192913,,,-0.07837636409842619,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,spreads,-2.5,"Sakai, Motomu +2.5 sets",1.465,0.6455293708070872,,,-0.054299471767617236,sets,True
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,most_180s,0.0,p2,5.0,0.2763863219574535,,,0.3819316097872676,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,most_180s,0.0,tie,7.5,0.13034615959903906,,,-0.022403803007207124,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",bet365,most_180s,0.0,p1,1.33,0.593267518443508,,,-0.21095420047013436,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",fanduel,most_180s,0.0,p1,1.29,0.593267518443508,,,-0.23468490120787466,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",fanduel,most_180s,0.0,p2,5.9,0.2763863219574535,,,0.6306792995489756,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",fanduel,most_180s,0.0,tie,8.0,0.13034615959903906,,,0.04276927679231246,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,most_180s,0.0,p2,5.0,0.2763863219574535,,,0.3819316097872676,,False
+id1900061677222436,2026-12-17 15:45:00+00:00,"Bunting, Stephen","Sakai, Motomu",draftkings,most_180s,0.0,p1,1.294,0.593267518443508,,,-0.2323118311341006,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",model,moneyline,0.0,"Price, Gerwyn",,0.8525450543251353,0.7424715160410353,0.8731016575578735,,,
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,1.5,"Price, Gerwyn +1.5 sets",1.071,0.9182370476334655,,,-0.016568121984558523,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,1.5,"Smith, Raymond -1.5 sets",9.0,0.08176295236653443,,,-0.26413342870119016,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,-2.5,"Smith, Raymond +2.5 sets",1.66,0.6093483331889132,,,0.011518233093595953,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,-2.5,"Price, Gerwyn -2.5 sets",2.1,0.3906516668110867,,,-0.17963149969671793,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,-1.5,"Smith, Raymond +1.5 sets",3.25,0.31501714005245723,,,0.02380570517048608,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,spreads,-1.5,"Price, Gerwyn -1.5 sets",1.33,0.6849828599475427,,,-0.08897279626976815,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,totals,4.5,under 4.5 sets,1.182,0.766745812314077,,,-0.09370644984476101,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,totals,4.5,over 4.5 sets,4.5,0.23325418768592282,,,0.04964384458665272,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,1.5,"Price, Gerwyn +1.5 sets",1.071,0.9182370476334655,,,-0.016568121984558523,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,1.5,"Smith, Raymond -1.5 sets",7.5,0.08176295236653443,,,-0.3867778572509918,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,-2.5,"Price, Gerwyn -2.5 sets",2.2,0.3906516668110867,,,-0.14056633301560922,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,-2.5,"Smith, Raymond +2.5 sets",1.645,0.6093483331889132,,,0.002378008095762274,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,totals,3.5,over 3.5 sets,1.741,0.5816255478809785,,,0.012610078860783691,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,totals,3.5,under 3.5 sets,2.0,0.4183744521190213,,,-0.16325109576195734,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,-1.5,"Price, Gerwyn -1.5 sets",1.323,0.6849828599475427,,,-0.09376767628940103,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,spreads,-1.5,"Smith, Raymond +1.5 sets",3.2,0.31501714005245723,,,0.008054848167863282,sets,True
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,most_180s,0.0,p1,1.9,0.5956702149232176,,,0.13177340835411333,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,most_180s,0.0,p2,2.25,0.28473628847714944,,,-0.3593433509264138,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",bet365,most_180s,0.0,tie,6.5,0.11959349659962978,,,-0.2226422721024064,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",fanduel,most_180s,0.0,p2,2.4,0.28473628847714944,,,-0.3166329076548414,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",fanduel,most_180s,0.0,p1,2.05,0.5956702149232176,,,0.221123940592596,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",fanduel,most_180s,0.0,tie,6.0,0.11959349659962978,,,-0.28243902040222135,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,most_180s,0.0,p2,2.35,0.28473628847714944,,,-0.3308697220786988,,False
+id1900061677222444,2026-12-17 21:15:00+00:00,"Price, Gerwyn","Smith, Raymond",draftkings,most_180s,0.0,p1,1.909,0.5956702149232176,,,0.13713444028842248,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",model,moneyline,0.0,"Mansell, Mickey",,0.6090630774154525,0.593770684662556,0.6128541949997965,,,
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,-1.5,"Mansell, Mickey -1.5 sets",2.2,0.4242646911571061,,,-0.06661767945436659,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,-1.5,"Crabtree, Cam +1.5 sets",1.61,0.575735308842894,,,-0.07306615276294054,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,2.5,"Crabtree, Cam -2.5 sets",8.0,0.09913520635742805,,,-0.2069183491405756,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,2.5,"Mansell, Mickey +2.5 sets",1.083,0.9008647936425721,,,-0.024363428485094443,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,1.5,"Crabtree, Cam -1.5 sets",3.75,0.2444519543922108,,,-0.08330517102920953,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,1.5,"Mansell, Mickey +1.5 sets",1.25,0.7555480456077893,,,-0.05556494299026335,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,-2.5,"Mansell, Mickey -2.5 sets",4.5,0.19857467838821416,,,-0.10641394725303621,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,spreads,-2.5,"Crabtree, Cam +2.5 sets",1.18,0.8014253216117859,,,-0.05431812049809265,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,-2.5,"Mansell, Mickey -2.5 sets",4.5,0.19857467838821416,,,-0.10641394725303621,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,-2.5,"Crabtree, Cam +2.5 sets",1.182,0.8014253216117859,,,-0.05271526985486907,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,-1.5,"Mansell, Mickey -1.5 sets",2.2,0.4242646911571061,,,-0.06661767945436659,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,-1.5,"Crabtree, Cam +1.5 sets",1.625,0.575735308842894,,,-0.06443012313029717,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,2.5,"Mansell, Mickey +2.5 sets",1.071,0.9008647936425721,,,-0.03517380600880532,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,2.5,"Crabtree, Cam -2.5 sets",7.0,0.09913520635742805,,,-0.3060535554980037,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,totals,3.5,under 3.5 sets,3.05,0.2977098847456422,,,-0.09198485152579139,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,totals,3.5,over 3.5 sets,1.357,0.7022901152543579,,,-0.0469923135998363,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,1.5,"Mansell, Mickey +1.5 sets",1.25,0.7555480456077893,,,-0.05556494299026335,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,spreads,1.5,"Crabtree, Cam -1.5 sets",3.8,0.2444519543922108,,,-0.071082573309599,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,totals,4.5,over 4.5 sets,2.7,0.33128335445068324,,,-0.10553494298315513,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,totals,4.5,under 4.5 sets,1.444,0.6687166455493169,,,-0.03437316382678646,sets,True
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,most_180s,0.0,p2,1.72,0.37368382631245334,,,-0.3572638187425803,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,most_180s,0.0,p1,2.75,0.48111939968559664,,,0.3230783491353908,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",bet365,most_180s,0.0,tie,6.0,0.14519677400195038,,,-0.12881935598829775,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",fanduel,most_180s,0.0,p1,3.1,0.48111939968559664,,,0.49147013902534953,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",fanduel,most_180s,0.0,tie,6.0,0.14519677400195038,,,-0.12881935598829775,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",fanduel,most_180s,0.0,p2,1.74,0.37368382631245334,,,-0.3497901422163312,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,most_180s,0.0,p2,1.741,0.37368382631245334,,,-0.34941645839001867,,False
+id1900061677222454,2026-12-18 19:15:00+00:00,"Mansell, Mickey","Crabtree, Cam",draftkings,most_180s,0.0,p1,2.75,0.48111939968559664,,,0.3230783491353908,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",model,moneyline,0.0,"Barry, Keane",,0.800214497373238,0.7909926210447812,0.8024716828505493,,,
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,2.5,"Barry, Keane +2.5 sets",1.03,0.9584124248185055,,,-0.012835202436939284,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,2.5,"Sherrock, Fallon -2.5 sets",15.0,0.04158757518149426,,,-0.3761863722775861,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,-1.5,"Barry, Keane -1.5 sets",1.5,0.6231930967660413,,,-0.06521035485093807,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,-1.5,"Sherrock, Fallon +1.5 sets",2.5,0.37680690323395866,,,-0.05798274191510333,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,1.5,"Barry, Keane +1.5 sets",1.11,0.8843570802607852,,,-0.018363640910528348,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,1.5,"Sherrock, Fallon -1.5 sets",6.5,0.11564291973921476,,,-0.24832102169510406,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,-2.5,"Barry, Keane -2.5 sets",2.62,0.3426084821979798,,,-0.10236577664129287,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,spreads,-2.5,"Sherrock, Fallon +2.5 sets",1.44,0.6573915178020202,,,-0.053356214365090915,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,-2.5,"Barry, Keane -2.5 sets",2.75,0.3426084821979798,,,-0.05782667395555552,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,-2.5,"Sherrock, Fallon +2.5 sets",1.426,0.6573915178020202,,,-0.06255969561431923,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,totals,3.5,over 3.5 sets,1.606,0.615803942620526,,,-0.011018868151435268,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,totals,3.5,under 3.5 sets,2.25,0.38419605737947404,,,-0.1355588708961834,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,1.5,"Barry, Keane +1.5 sets",1.111,0.8843570802607852,,,-0.017479283830267672,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,1.5,"Sherrock, Fallon -1.5 sets",5.75,0.11564291973921476,,,-0.33505321149951506,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,2.5,"Barry, Keane +2.5 sets",1.04,0.9584124248185055,,,-0.003251078188754218,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,2.5,"Sherrock, Fallon -2.5 sets",9.5,0.04158757518149426,,,-0.6049180357758046,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,-1.5,"Sherrock, Fallon +1.5 sets",2.3,0.37680690323395866,,,-0.1333441225618951,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,spreads,-1.5,"Barry, Keane -1.5 sets",1.571,0.6231930967660413,,,-0.020963644980549145,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,totals,4.5,over 4.5 sets,3.5,0.2611639834947439,,,-0.08592605776839635,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,totals,4.5,under 4.5 sets,1.286,0.738836016505256,,,-0.049856882774240774,sets,True
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,most_180s,0.0,tie,5.0,0.14846819230301644,,,-0.2576590384849178,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,most_180s,0.0,p2,3.4,0.26417872532353726,,,-0.10179233389997333,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",bet365,most_180s,0.0,p1,1.66,0.5873530823734465,,,-0.024993883260078786,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",fanduel,most_180s,0.0,p1,1.63,0.5873530823734465,,,-0.042614475731282186,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",fanduel,most_180s,0.0,tie,5.5,0.14846819230301644,,,-0.18342494233340956,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",fanduel,most_180s,0.0,p2,3.8,0.26417872532353726,,,0.0038791562294415716,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,most_180s,0.0,p1,1.8,0.5873530823734465,,,0.057235548272203784,,False
+id1900061677222462,2026-12-18 20:15:00+00:00,"Barry, Keane","Sherrock, Fallon",draftkings,most_180s,0.0,p2,3.0,0.26417872532353726,,,-0.20746382402938823,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",model,moneyline,0.0,"Woodhouse, Luke",,0.8445222352435087,0.8013347845323084,0.8540431867033258,,,
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,-2.5,"Robb, Ben +2.5 sets",1.57,0.6144793875711345,,,-0.03526736151331877,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,-2.5,"Woodhouse, Luke -2.5 sets",2.25,0.3855206124288658,,,-0.13257862203505189,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,1.5,"Woodhouse, Luke +1.5 sets",1.083,0.913758599842871,,,-0.01039943637017074,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,1.5,"Robb, Ben -1.5 sets",8.0,0.08624140015712933,,,-0.31006879874296533,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,-1.5,"Woodhouse, Luke -1.5 sets",1.4,0.6775161159777314,,,-0.05147743763117607,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,spreads,-1.5,"Robb, Ben +1.5 sets",2.75,0.3224838840222689,,,-0.11316931893876048,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,-2.5,"Woodhouse, Luke -2.5 sets",2.4,0.3855206124288658,,,-0.07475053017072208,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,-2.5,"Robb, Ben +2.5 sets",1.541,0.6144793875711345,,,-0.05308726375288175,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,-1.5,"Woodhouse, Luke -1.5 sets",1.5,0.6775161159777314,,,0.01627417396659714,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,-1.5,"Robb, Ben +1.5 sets",2.5,0.3224838840222689,,,-0.19379028994432773,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,totals,3.5,under 3.5 sets,2.05,0.4151086800005755,,,-0.14902720599882036,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,totals,3.5,over 3.5 sets,1.714,0.5848913199994249,,,0.0025037224790142587,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,totals,4.5,under 4.5 sets,1.25,0.7637575161348608,,,-0.04530310483142405,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,totals,4.5,over 4.5 sets,3.75,0.23624248386513952,,,-0.11409068550572676,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,1.5,"Woodhouse, Luke +1.5 sets",1.1,0.913758599842871,,,0.005134459827158183,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,spreads,1.5,"Robb, Ben -1.5 sets",6.5,0.08624140015712933,,,-0.43943089897865933,sets,True
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,most_180s,0.0,p1,1.57,0.6076622500584676,,,-0.045970267408205756,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,most_180s,0.0,tie,6.5,0.13505403743731734,,,-0.1221487566574373,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",bet365,most_180s,0.0,p2,3.4,0.2572837125042155,,,-0.12523537748566738,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",fanduel,most_180s,0.0,p1,1.59,0.6076622500584676,,,-0.033817022407036434,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",fanduel,most_180s,0.0,p2,3.6,0.2572837125042155,,,-0.07377863498482418,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",fanduel,most_180s,0.0,tie,6.0,0.13505403743731734,,,-0.18967577537609603,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,most_180s,0.0,p1,1.476,0.6076622500584676,,,-0.1030905189137018,,False
+id1900061677222464,2026-12-19 22:15:00+00:00,"Woodhouse, Luke","Robb, Ben",draftkings,most_180s,0.0,p2,3.5,0.2572837125042155,,,-0.09950700623524578,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",model,moneyline,0.0,"Veenstra, Richard",,0.6168867425260914,0.4942630048836544,0.6459263927735975,,,
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,-2.5,"Veenstra, Richard -2.5 sets",4.0,0.20213942271378343,,,-0.19144230914486626,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,-2.5,"Leung, Man Lok +2.5 sets",1.22,0.7978605772862167,,,-0.0266100957108156,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,-1.5,"Leung, Man Lok +1.5 sets",1.66,0.5714349637733632,,,-0.05141796013621708,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,-1.5,"Veenstra, Richard -1.5 sets",2.1,0.428565036226637,,,-0.10001342392406226,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,1.5,"Veenstra, Richard +1.5 sets",1.22,0.757383952751512,,,-0.07599157764315531,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,1.5,"Leung, Man Lok -1.5 sets",4.0,0.2426160472484882,,,-0.029535811006047186,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,2.5,"Leung, Man Lok -2.5 sets",9.0,0.09856310421498679,,,-0.11293206206511885,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,spreads,2.5,"Veenstra, Richard +2.5 sets",1.071,0.9014368957850135,,,-0.03456108461425057,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,-2.5,"Leung, Man Lok +2.5 sets",1.25,0.7978605772862167,,,-0.0026742783922290847,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,-2.5,"Veenstra, Richard -2.5 sets",3.75,0.20213942271378343,,,-0.24197716482331222,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,2.5,"Leung, Man Lok -2.5 sets",7.5,0.09856310421498679,,,-0.2607767183875991,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,2.5,"Veenstra, Richard +2.5 sets",1.071,0.9014368957850135,,,-0.03456108461425057,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,totals,4.5,under 4.5 sets,1.426,0.6711810834751251,,,-0.04289577496447172,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,totals,4.5,over 4.5 sets,2.75,0.32881891652487505,,,-0.09574797955659364,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,-1.5,"Veenstra, Richard -1.5 sets",2.1,0.428565036226637,,,-0.10001342392406226,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,-1.5,"Leung, Man Lok +1.5 sets",1.69,0.5714349637733632,,,-0.03427491122301618,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,1.5,"Leung, Man Lok -1.5 sets",4.3,0.2426160472484882,,,0.04324900316849922,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,spreads,1.5,"Veenstra, Richard +1.5 sets",1.2,0.757383952751512,,,-0.09113925669818557,sets,True
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,most_180s,0.0,p1,1.83,0.4200027698927743,,,-0.231394931096223,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,most_180s,0.0,p2,2.75,0.42828325069840517,,,0.17777893942061418,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",bet365,most_180s,0.0,tie,5.0,0.1517139794088206,,,-0.24143010295589706,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",fanduel,most_180s,0.0,p2,2.8,0.42828325069840517,,,0.1991931019555344,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",fanduel,most_180s,0.0,p1,1.91,0.4200027698927743,,,-0.19779470950480116,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",fanduel,most_180s,0.0,tie,5.4,0.1517139794088206,,,-0.18074451119236878,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,most_180s,0.0,p2,2.75,0.42828325069840517,,,0.17777893942061418,,False
+id1900061677222466,2026-12-19 12:45:00+00:00,"Veenstra, Richard","Leung, Man Lok",draftkings,most_180s,0.0,p1,1.87,0.4200027698927743,,,-0.21459482030051202,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",model,moneyline,0.0,"Schindler, Martin",,0.7882271891611423,0.7496230026118617,0.7971683758912167,,,
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,-1.5,"Vandenbogaerde, Mario +1.5 sets",2.2,0.3963384781692997,,,-0.12805534802754065,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,-1.5,"Schindler, Martin -1.5 sets",1.61,0.6036615218307004,,,-0.028104949852572225,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,1.5,"Schindler, Martin +1.5 sets",1.12,0.8775366177625692,,,-0.01715898810592241,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,1.5,"Vandenbogaerde, Mario -1.5 sets",6.0,0.12246338223743093,,,-0.2652197065754144,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,-2.5,"Schindler, Martin -2.5 sets",2.75,0.32217374547285516,,,-0.11402219994964835,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,-2.5,"Vandenbogaerde, Mario +2.5 sets",1.4,0.677826254527145,,,-0.05104324366199714,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,2.5,"Schindler, Martin +2.5 sets",1.04,0.9560947611318356,,,-0.005661448422890986,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,spreads,2.5,"Vandenbogaerde, Mario -2.5 sets",13.0,0.04390523886816462,,,-0.4292318947138598,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,1.5,"Schindler, Martin +1.5 sets",1.111,0.8775366177625692,,,-0.025056817665785644,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,1.5,"Vandenbogaerde, Mario -1.5 sets",5.75,0.12246338223743093,,,-0.2958355521347722,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,totals,3.5,under 3.5 sets,2.4,0.36607898434101976,,,-0.12141043758155268,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,totals,3.5,over 3.5 sets,1.541,0.6339210156589803,,,-0.02312771486951143,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,-1.5,"Vandenbogaerde, Mario +1.5 sets",2.3,0.3963384781692997,,,-0.08842150021061079,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,-1.5,"Schindler, Martin -1.5 sets",1.571,0.6036615218307004,,,-0.05164774920396964,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,-2.5,"Schindler, Martin -2.5 sets",2.75,0.32217374547285516,,,-0.11402219994964835,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,-2.5,"Vandenbogaerde, Mario +2.5 sets",1.426,0.677826254527145,,,-0.03341976104429134,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,2.5,"Vandenbogaerde, Mario -2.5 sets",9.5,0.04390523886816462,,,-0.582900230752436,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,spreads,2.5,"Schindler, Martin +2.5 sets",1.04,0.9560947611318356,,,-0.005661448422890986,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,totals,4.5,over 4.5 sets,3.4,0.27387509593186876,,,-0.06882467383164625,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,totals,4.5,under 4.5 sets,1.294,0.7261249040681312,,,-0.06039437413583815,sets,True
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,most_180s,0.0,p1,1.5,0.5795357900101199,,,-0.13069631498482015,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,most_180s,0.0,p2,3.75,0.2867938628975952,,,0.07547698586598184,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",bet365,most_180s,0.0,tie,6.5,0.13367034709228529,,,-0.1311427439001457,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",fanduel,most_180s,0.0,tie,7.0,0.13367034709228529,,,-0.06430757035400303,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",fanduel,most_180s,0.0,p1,1.48,0.5795357900101199,,,-0.14228703078502258,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",fanduel,most_180s,0.0,p2,4.2,0.2867938628975952,,,0.20453422416989975,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,most_180s,0.0,p1,1.465,0.5795357900101199,,,-0.15098006763517435,,False
+id1900061677222468,2026-12-18 15:45:00+00:00,"Schindler, Martin","Vandenbogaerde, Mario",draftkings,most_180s,0.0,p2,3.75,0.2867938628975952,,,0.07547698586598184,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",model,moneyline,0.0,"Wright, Peter",,0.34236880742502174,0.5537525926410648,0.29527390544592774,,,
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,1.5,"Wright, Peter +1.5 sets",1.83,0.5333355688290948,,,-0.023995909042756447,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,1.5,"Coates, Henry -1.5 sets",1.83,0.46666443117090545,,,-0.14600409095724304,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,-2.5,"Coates, Henry +2.5 sets",1.062,0.9178565125159814,,,-0.025236383708027665,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,-2.5,"Wright, Peter -2.5 sets",10.0,0.08214348748401884,,,-0.1785651251598117,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,2.5,"Wright, Peter +2.5 sets",1.25,0.7755522025131659,,,-0.030559746858542597,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,2.5,"Coates, Henry -2.5 sets",3.75,0.22444779748683433,,,-0.1583207594243713,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,-1.5,"Coates, Henry +1.5 sets",1.18,0.7902024715158719,,,-0.06756108361127125,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,spreads,-1.5,"Wright, Peter -1.5 sets",4.5,0.2097975284841284,,,-0.05591112182142233,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,1.5,"Wright, Peter +1.5 sets",1.833,0.5333355688290948,,,-0.022395902336269202,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,1.5,"Coates, Henry -1.5 sets",1.87,0.46666443117090545,,,-0.1273375137104068,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,-2.5,"Wright, Peter -2.5 sets",9.0,0.08214348748401884,,,-0.2607086126438305,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,-2.5,"Coates, Henry +2.5 sets",1.05,0.9178565125159814,,,-0.03625066185821945,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,2.5,"Wright, Peter +2.5 sets",1.323,0.7755522025131659,,,0.02605556392491848,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,2.5,"Coates, Henry -2.5 sets",3.2,0.22444779748683433,,,-0.28176704804213015,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,totals,4.5,over 4.5 sets,3.2,0.3235380403449664,,,0.03532172910389253,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,totals,4.5,under 4.5 sets,1.323,0.6764619596550339,,,-0.10504082737639023,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,-1.5,"Coates, Henry +1.5 sets",1.154,0.7902024715158719,,,-0.08810634787068394,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,spreads,-1.5,"Wright, Peter -1.5 sets",4.9,0.2097975284841284,,,0.028007889572229105,sets,True
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,most_180s,0.0,tie,6.5,0.13899289468048856,,,-0.0965461845768244,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,most_180s,0.0,p2,1.57,0.39467689261415057,,,-0.3803572785957836,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",bet365,most_180s,0.0,p1,3.4,0.4663302127053613,,,0.5855227231982283,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",fanduel,most_180s,0.0,p2,1.48,0.39467689261415057,,,-0.41587819893105715,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",fanduel,most_180s,0.0,p1,4.1,0.4663302127053613,,,0.9119538720919811,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",fanduel,most_180s,0.0,tie,7.0,0.13899289468048856,,,-0.027049737236580107,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,most_180s,0.0,p2,1.526,0.39467689261415057,,,-0.3977230618708062,,False
+id1900061677222480,2026-12-18 14:45:00+00:00,"Wright, Peter","Coates, Henry",draftkings,most_180s,0.0,p1,3.4,0.4663302127053613,,,0.5855227231982283,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",model,moneyline,0.0,"Ratajski, Krzysztof",,0.8125169812161942,0.7049820656248627,0.8341426874786444,,,
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,1.5,"Long, Jim -1.5 sets",7.0,0.10713100993878402,,,-0.2500829304285118,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,1.5,"Ratajski, Krzysztof +1.5 sets",1.1,0.8928689900612162,,,-0.01784411093266207,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,-1.5,"Long, Jim +1.5 sets",2.62,0.3663563694122492,,,-0.04014631213990716,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,-1.5,"Ratajski, Krzysztof -1.5 sets",1.44,0.6336436305877511,,,-0.08755317195363849,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,-2.5,"Long, Jim +2.5 sets",1.53,0.6525738663540688,,,-0.0015619844782747694,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,spreads,-2.5,"Ratajski, Krzysztof -2.5 sets",2.37,0.3474261336459315,,,-0.17660006325914235,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,totals,4.5,over 4.5 sets,3.75,0.2592253594734652,,,-0.02790490197450546,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,totals,4.5,under 4.5 sets,1.25,0.740774640526535,,,-0.07403169934183129,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,spreads,1.5,"Long, Jim -1.5 sets",6.5,0.10713100993878402,,,-0.30364843539790387,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,spreads,1.5,"Ratajski, Krzysztof +1.5 sets",1.1,0.8928689900612162,,,-0.01784411093266207,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,spreads,-1.5,"Ratajski, Krzysztof -1.5 sets",1.444,0.6336436305877511,,,-0.08501859743128748,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,spreads,-1.5,"Long, Jim +1.5 sets",2.65,0.3663563694122492,,,-0.02915562105753977,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,totals,3.5,under 3.5 sets,2.15,0.3851421106332813,,,-0.17194446213844522,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,totals,3.5,over 3.5 sets,1.645,0.6148578893667189,,,0.011441228008252646,sets,True
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,most_180s,0.0,p1,1.83,0.552256513911302,,,0.01062942045768267,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,most_180s,0.0,tie,5.5,0.13786903345007517,,,-0.24172031602458655,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",bet365,most_180s,0.0,p2,2.62,0.30987445263862295,,,-0.18812893408680786,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",fanduel,most_180s,0.0,tie,5.5,0.13786903345007517,,,-0.24172031602458655,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",fanduel,most_180s,0.0,p1,1.95,0.552256513911302,,,0.07690020212703885,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",fanduel,most_180s,0.0,p2,2.65,0.30987445263862295,,,-0.1788327005076492,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,most_180s,0.0,p2,2.6,0.30987445263862295,,,-0.19432642313958026,,False
+id1900061677222482,2026-12-19 14:45:00+00:00,"Ratajski, Krzysztof","Long, Jim",draftkings,most_180s,0.0,p1,1.87,0.552256513911302,,,0.032719681014134805,,False
