@@ -1,0 +1,81 @@
+{
+  "info": {
+    "matches": 5870,
+    "date_min": "2020-07-21",
+    "date_max": "2026-12-19",
+    "events": {
+      "eurotour": 3248,
+      "worldseries": 654,
+      "wc": 542,
+      "pcf": 378,
+      "matchplay": 216,
+      "masters": 215,
+      "grandprix": 186,
+      "euro_champ": 186,
+      "premier": 95,
+      "grandslam": 90,
+      "protour": 60
+    },
+    "score_inconsistent": 1,
+    "event_offsets": {
+      "euro_champ": 1.9851124633761503,
+      "eurotour": -0.10713880361736516,
+      "grandprix": -4.229830065359491,
+      "grandslam": 2.2771711229946523,
+      "masters": 1.6747631578947375,
+      "matchplay": 2.495315054835484,
+      "pcf": 0.6050366186209557,
+      "wc": -1.1256711560045027,
+      "worldseries": -0.1871882352941238
+    }
+  },
+  "leg_params": {
+    "k": 1.0,
+    "cv": 0.11
+  },
+  "rating_params": {
+    "half_life_days": 365.0,
+    "n0": 1.0,
+    "m0": 87.0,
+    "form_sd": 5.399227896365948,
+    "stage_shift": null
+  },
+  "all_test": {
+    "n": 4339,
+    "logloss": 0.6127029988038553,
+    "brier": 0.21262476251240037
+  },
+  "kalshi": {
+    "n": 120,
+    "model": {
+      "n": 120,
+      "logloss": 0.6537993760173947,
+      "brier": 0.2301163969587235
+    },
+    "kalshi_close": {
+      "n": 120,
+      "logloss": 0.6432862862628487,
+      "brier": 0.22424408023284184
+    },
+    "kalshi_open": {
+      "n": 120,
+      "logloss": 0.6366302199608154,
+      "brier": 0.22110416666666666
+    },
+    "corr_logit_model_close": 0.8329012110090738,
+    "mae_model_close": 0.07471167615850387,
+    "move_on_model_gap_slope": 0.18265096656971938,
+    "move_corr": 0.3872327686927162,
+    "share_moves_toward_model": 0.5353535353535354,
+    "n_moves_tested": 99,
+    "info_beyond_close": {
+      "b_close": 0.5486036014290552,
+      "b_model_minus_close": -0.14248545021026318,
+      "se": [
+        0.22304504108753068,
+        0.2997776313248254,
+        0.5331161219608458
+      ]
+    }
+  }
+}

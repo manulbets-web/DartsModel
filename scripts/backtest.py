@@ -29,6 +29,7 @@ import pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from darts import data as D  # noqa: E402
+from darts import kalshi as K  # noqa: E402
 from darts.leg_model import LegParams, hold_break  # noqa: E402
 from darts.markets import fit_to_market, handicap, total_over  # noqa: E402
 from darts.markov import match_distribution  # noqa: E402
@@ -36,6 +37,7 @@ from darts.odds import devig_power, devig_proportional, logit  # noqa: E402
 from darts.ratings import RatingParams, Ratings, win_prob  # noqa: E402
 
 REP = ROOT / "reports"
+TAG = ""
 
 
 def fit_leg_params(train: pd.DataFrame, n_max: int, seed: int = 0) -> tuple[LegParams, pd.DataFrame]:
@@ -45,7 +47,7 @@ def fit_leg_params(train: pd.DataFrame, n_max: int, seed: int = 0) -> tuple[LegP
         t = t.sample(n_max, random_state=seed)
     fmts = [D.match_format(r) for r in t.itertuples()]
     grid = []
-    for k, cv in itertools.product([0.0, 1.0, 2.0, 3.0, 4.0], [0.14, 0.18, 0.22, 0.26, 0.30]):
+    for k, cv in itertools.product([-2.0, -1.0, 0.0, 1.0], [0.08, 0.11, 0.14, 0.17]):
         lp = LegParams(k=k, cv=cv)
         ll = 0.0
         for r, f in zip(t.itertuples(), fmts):
@@ -58,28 +60,46 @@ def fit_leg_params(train: pd.DataFrame, n_max: int, seed: int = 0) -> tuple[LegP
     return LegParams(k=float(best.k), cv=float(best.cv)), g
 
 
-def walk_forward_mu(df: pd.DataFrame, rp: RatingParams) -> pd.DataFrame:
+def event_offsets(train: pd.DataFrame) -> dict:
+    """Mean average by event type minus the overall mean (training data only).
+
+    Grand Prix is double-in and the World Championship is played on stage in
+    sets, so raw averages are not comparable across events. Ratings are kept
+    on a neutral scale and the event's offset is added back for prediction.
+    """
+    a = pd.concat([train[["event", "p1_avg"]].rename(columns={"p1_avg": "a"}),
+                   train[["event", "p2_avg"]].rename(columns={"p2_avg": "a"})]).dropna()
+    g = a.groupby("event").a.agg(["mean", "size"])
+    overall = a.a.mean()
+    # shrink small events towards zero
+    return {e: float((r["mean"] - overall) * r["size"] / (r["size"] + 50)) for e, r in g.iterrows()}
+
+
+def walk_forward_mu(df: pd.DataFrame, rp: RatingParams, offsets: dict | None = None) -> pd.DataFrame:
     R = Ratings(rp)
+    off = offsets or {}
     mu1, mu2, n1, n2 = [], [], [], []
     for date, grp in df.groupby("date", sort=True):
         for r in grp.itertuples():
+            o = off.get(r.event, 0.0)
             m, n = R.rating(r.id1, date)
-            mu1.append(m); n1.append(n)
+            mu1.append(m + o); n1.append(n)
             m, n = R.rating(r.id2, date)
-            mu2.append(m); n2.append(n)
+            mu2.append(m + o); n2.append(n)
         for r in grp.itertuples():
-            R.add(r.id1, date, r.p1_avg)
-            R.add(r.id2, date, r.p2_avg)
+            o = off.get(r.event, 0.0)
+            R.add(r.id1, date, r.p1_avg - o)
+            R.add(r.id2, date, r.p2_avg - o)
     out = df.sort_values("date", kind="stable").copy()
     out["mu1"], out["mu2"], out["n1"], out["n2"] = mu1, mu2, n1, n2
     return out
 
 
-def tune_ratings(df: pd.DataFrame, cutoff) -> tuple[RatingParams, pd.DataFrame]:
+def tune_ratings(df: pd.DataFrame, cutoff, offsets: dict | None = None) -> tuple[RatingParams, pd.DataFrame]:
     rows = []
     for hl, n0, m0 in itertools.product([90, 180, 365, 730], [1.0, 3.0, 6.0], [84.0, 87.0, 90.0]):
         rp = RatingParams(half_life_days=hl, n0=n0, m0=m0)
-        w = walk_forward_mu(df, rp)
+        w = walk_forward_mu(df, rp, offsets)
         tr = w[(w.date < cutoff)]
         e = np.concatenate([(tr.p1_avg - tr.mu1).dropna(), (tr.p2_avg - tr.mu2).dropna()])
         rows.append({"half_life": hl, "n0": n0, "m0": m0, "rmse": float(np.sqrt(np.mean(e ** 2))),
@@ -126,24 +146,32 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test-from", default="2023-01-01")
     ap.add_argument("--fit-max", type=int, default=1500)
+    ap.add_argument("--no-event-offsets", action="store_true")
+    ap.add_argument("--tag", default="")
     a = ap.parse_args()
     cutoff = pd.Timestamp(a.test_from)
     REP.mkdir(exist_ok=True)
+    global TAG
+    TAG = a.tag
 
     w = D.load_wikipedia()
     w = w.dropna(subset=["p1_avg", "p2_avg"])
     o = D.load_oddsportal() if (D.RAW / "oddsportal_matches.csv").exists() else None
-    if o is not None:
+    if o is not None and len(o):
         w = D.join_odds(w, o)
+    if (D.RAW / "kalshi" / "trades.csv").exists():
+        w = K.join_to_wikipedia(w, K.load_matches())
     info = {"matches": len(w), "date_min": str(w.date.min().date()), "date_max": str(w.date.max().date()),
             "events": w.event.value_counts().to_dict(),
             "score_inconsistent": int((~w.score_consistent).sum())}
 
     train = w[w.date < cutoff]
+    offsets = {} if a.no_event_offsets else event_offsets(train)
+    info["event_offsets"] = offsets
     leg, leg_grid = fit_leg_params(train, a.fit_max)
-    rp, rat_grid = tune_ratings(w, cutoff)
+    rp, rat_grid = tune_ratings(w, cutoff, offsets)
 
-    wf = walk_forward_mu(w, rp)
+    wf = walk_forward_mu(w, rp, offsets)
     tr = wf[(wf.date < cutoff) & (wf.n1 >= 5) & (wf.n2 >= 5)]
     resid = np.concatenate([tr.p1_avg - tr.mu1, tr.p2_avg - tr.mu2])
     rp.form_sd = float(np.std(resid))
@@ -230,10 +258,31 @@ def main() -> None:
         has.to_csv(REP / "backtest_predictions.csv", index=False)
         calib_table(has.y.values, has.p_model.values).to_csv(REP / "calibration_model.csv")
         calib_table(has.y.values, has.p_close.values).to_csv(REP / "calibration_close.csv")
+    if "k_close" in test:
+        kk = test.dropna(subset=["k_close", "k_open"])
+        kk = kk[(kk.k_suspect == 0) & (kk.k_pre_vol >= 50)]
+        if len(kk) >= 20:
+            lm, lc, lo = logit(kk.p_model), logit(kk.k_close), logit(kk.k_open)
+            mb, mse_ = logistic_fit(np.column_stack([lc, lm - lc]), kk.y.values.astype(float))
+            # does the model's gap to the opening price predict where the line goes?
+            x, yv = lm - lo, lc - lo
+            beta = float(np.polyfit(x, yv, 1)[0])
+            res["kalshi"] = {
+                "n": len(kk), "model": score(kk.y, kk.p_model), "kalshi_close": score(kk.y, kk.k_close),
+                "kalshi_open": score(kk.y, kk.k_open),
+                "corr_logit_model_close": float(np.corrcoef(lm, lc)[0, 1]),
+                "mae_model_close": float(np.mean(np.abs(kk.p_model - kk.k_close))),
+                "move_on_model_gap_slope": beta,
+                "move_corr": float(np.corrcoef(x, yv)[0, 1]),
+                "share_moves_toward_model": float(np.mean(np.sign(yv[np.abs(x) > 0.1]) == np.sign(x[np.abs(x) > 0.1]))),
+                "n_moves_tested": int((np.abs(x) > 0.1).sum()),
+                "info_beyond_close": {"b_close": mb[1], "b_model_minus_close": mb[2], "se": mse_.tolist()},
+            }
+            kk.to_csv(REP / "backtest_kalshi.csv", index=False)
     test.to_csv(REP / "backtest_all_predictions.csv", index=False)
     leg_grid.to_csv(REP / "leg_param_grid.csv", index=False)
     rat_grid.to_csv(REP / "rating_param_grid.csv", index=False)
-    (REP / "backtest_summary.json").write_text(json.dumps(res, indent=2, default=float))
+    (REP / f"backtest_summary{TAG}.json").write_text(json.dumps(res, indent=2, default=float))
     print(json.dumps(res, indent=2, default=float))
 
 

@@ -26,12 +26,14 @@ EVENT_RULES = [
     ("ukopen", r"UK Open"),
     ("euro_champ", r"European Championship"),
     ("premier", r"Premier League"),
-    ("masters", r"\bMasters\b(?! \(darts\))|World Masters"),
     ("worldseries", r"World Series|Darts Masters"),
+    ("masters", r"Masters"),
+    ("protour", r"PDC Pro Tour|Players Championship(?! Finals)"),
     ("eurotour", r"Darts Open|Darts Trophy|Darts Grand Prix|Darts Championship|"
                  r"International Darts|European Darts|Baltic Sea|Flanders|Hungarian|Czech|Slovak|Austrian|Belgian|Dutch|German|Polish|Poland"),
 ]
-EXCLUDE = re.compile(r"WDF|BDO|Women|Youth|Senior|Lakeside|World Cup of Darts|Development|Challenge Tour|Legends", re.I)
+EXCLUDE = re.compile(r"WDF|BDO|Women|Youth|Senior|Lakeside|World Cup of Darts|Development|"
+                     r"Challenge Tour|Legends|\bin PDC\b|Asian Championship", re.I)
 
 
 def event_type(title: str) -> str:
