@@ -108,10 +108,31 @@ def kalshi_section() -> str:
     if not (D.RAW / "kalshi" / "trades.csv").exists():
         return "No Kalshi data yet.\n"
     from darts import kalshi as K
-    k = K.load_matches()
-    k = k[k.y.notna() & k.close_p.notna() & ~k.suspect & k.liquid].copy()
-    out = [f"Settled Kalshi matches with >=50 contracts traded before the session start "
-           f"(in-play leakage removed): **{len(k)}**.\n"]
+    k_all = K.load_matches()
+    m = pd.read_csv(D.RAW / "kalshi" / "markets.csv", low_memory=False)
+    rules = m[m.series_ticker == "KXDARTSMATCH"].groupby("event_ticker").rules_primary.first()
+
+    def comp(t):
+        t = t or ""
+        for name, rx in [("MODUS Super Series", "Modus"), ("PDC World Championship", "World (Darts )?Championship"),
+                         ("Players Championship Finals", "Players Championship Finals"),
+                         ("Players Championship (floor)", "Players Championship"), ("Grand Slam", "Grand Slam"),
+                         ("Premier League", "Premier League"), ("European Championship", "European Championship")]:
+            if re.search(rx, t):
+                return name
+        return "other"
+    k_all["competition"] = [comp(rules.get(e, "")) for e in k_all.event_ticker]
+    mix = k_all.groupby("competition").agg(matches=("event_ticker", "size"),
+                                           median_prematch_contracts=("pre_vol", "median"),
+                                           prematch_contracts=("pre_vol", "sum"))
+    mix["share"] = mix.prematch_contracts / mix.prematch_contracts.sum()
+    mix = mix.sort_values("prematch_contracts", ascending=False).round(3)
+    mix.to_csv(REP / "kalshi_competition_mix.csv")
+    out = [f"Kalshi darts match markets since {k_all.start.min().date()}: {len(k_all)} matches. "
+           "Where the pre-match volume is:\n", mix.to_markdown(), ""]
+    k = k_all[k_all.y.notna() & k_all.close_p.notna() & ~k_all.suspect & k_all.liquid].copy()
+    out.append(f"Settled matches with >=50 contracts traded before the session start "
+               f"(in-play leakage removed): **{len(k)}** (all competitions).\n")
     if not len(k):
         return "\n".join(out)
     rows = []

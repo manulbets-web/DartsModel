@@ -75,6 +75,35 @@ def event_offsets(train: pd.DataFrame) -> dict:
     return {e: float((r["mean"] - overall) * r["size"] / (r["size"] + 50)) for e, r in g.iterrows()}
 
 
+def fit_score_likelihood(val: pd.DataFrame, n0: float, max_n: int = 1400, seed: int = 0):
+    """Grid-search (k, cv, form_sd) on the pre-match likelihood of exact scores.
+
+    Uses pre-match ratings only, so it fits exactly what the pricer is used
+    for: the whole score distribution (winner, margin and length together).
+    """
+    v = val[val.score_consistent]
+    if len(v) > max_n:
+        v = v.sample(max_n, random_state=seed)
+    fmts = [D.match_format(r) for r in v.itertuples()]
+    rows = []
+    for k, cv, fs in itertools.product([1.5], [0.12, 0.14, 0.16], [1.5, 2.0, 2.5, 3.0]):
+        lp = LegParams(k=k, cv=cv)
+        ll, lw = 0.0, 0.0
+        for r, f in zip(v.itertuples(), fmts):
+            if f is None:
+                continue
+            s1 = np.sqrt(fs ** 2 + 9.0 / (r.n1 + n0))
+            s2 = np.sqrt(fs ** 2 + 9.0 / (r.n2 + n0))
+            pw, dist = win_prob(r.mu1, r.mu2, s1, s2, f, lp, want_dist=True)
+            ll += np.log(max(dist["score"].get((int(r.p1_score), int(r.p2_score)), 1e-9), 1e-9))
+            pw = min(max(pw, 1e-6), 1 - 1e-6)
+            lw += np.log(pw if r.y == 1 else 1 - pw)
+        rows.append({"k": k, "cv": cv, "form_sd": fs, "score_loglik": ll, "winner_loglik": lw, "n": len(v)})
+    g = pd.DataFrame(rows).sort_values("score_loglik", ascending=False)
+    b = g.iloc[0]
+    return LegParams(k=float(b.k), cv=float(b.cv)), float(b.form_sd), g
+
+
 def walk_forward_mu(df: pd.DataFrame, rp: RatingParams, offsets: dict | None = None) -> pd.DataFrame:
     R = Ratings(rp)
     off = offsets or {}
@@ -148,6 +177,9 @@ def main() -> None:
     ap.add_argument("--fit-max", type=int, default=1500)
     ap.add_argument("--no-event-offsets", action="store_true")
     ap.add_argument("--tag", default="")
+    ap.add_argument("--fit-mode", choices=["score", "averages"], default="score",
+                    help="score: fit leg cv/k and form_sd jointly by the pre-match likelihood of "
+                         "exact final scores (default); averages: leg model from in-match averages")
     a = ap.parse_args()
     cutoff = pd.Timestamp(a.test_from)
     REP.mkdir(exist_ok=True)
@@ -168,20 +200,25 @@ def main() -> None:
     train = w[w.date < cutoff]
     offsets = {} if a.no_event_offsets else event_offsets(train)
     info["event_offsets"] = offsets
-    leg, leg_grid = fit_leg_params(train, a.fit_max)
+    leg, leg_grid = fit_leg_params(train, a.fit_max) if a.fit_mode == "averages" else (LegParams(), pd.DataFrame())
     rp, rat_grid = tune_ratings(w, cutoff, offsets)
 
     wf = walk_forward_mu(w, rp, offsets)
     tr = wf[(wf.date < cutoff) & (wf.n1 >= 5) & (wf.n2 >= 5)]
     resid = np.concatenate([tr.p1_avg - tr.mu1, tr.p2_avg - tr.mu2])
     info["residual_sd_of_averages"] = float(np.std(resid))
+    if a.fit_mode == "score":
+        val = wf[(wf.date >= cutoff - pd.Timedelta(days=730)) & (wf.date < cutoff)]
+        leg, rp.form_sd, jg = fit_score_likelihood(val, rp.n0)
+        jg.to_csv(REP / "joint_fit_grid.csv", index=False)
+        info["fit_mode"] = "score"
     # form_sd is chosen for prediction: best log loss on pre-cutoff matches.
     # (The raw residual sd overstates it: in-match averages are noisy and
     # partly driven by the result itself, which made the model underconfident.)
     val = wf[(wf.date >= cutoff - pd.Timedelta(days=730)) & (wf.date < cutoff) & wf.score_consistent]
     vf = [D.match_format(r) for r in val.itertuples()]
     fs_rows = []
-    for fs in [2.0, 3.0, 4.0, 5.0]:
+    for fs in ([] if a.fit_mode == "score" else [2.0, 3.0, 4.0, 5.0]):
         ps, ys = [], []
         for r, f in zip(val.itertuples(), vf):
             if f is None:
@@ -190,9 +227,10 @@ def main() -> None:
             s2 = np.sqrt(fs ** 2 + 9.0 / (r.n2 + rp.n0))
             ps.append(win_prob(r.mu1, r.mu2, s1, s2, f, leg)); ys.append(r.y)
         fs_rows.append({"form_sd": fs, **score(ys, ps)})
-    fsg = pd.DataFrame(fs_rows).sort_values("logloss")
-    fsg.to_csv(REP / "form_sd_grid.csv", index=False)
-    rp.form_sd = float(fsg.iloc[0].form_sd)
+    if fs_rows:
+        fsg = pd.DataFrame(fs_rows).sort_values("logloss")
+        fsg.to_csv(REP / "form_sd_grid.csv", index=False)
+        rp.form_sd = float(fsg.iloc[0].form_sd)
 
     test = wf[wf.date >= cutoff].copy()
     test = test[test.score_consistent]

@@ -29,7 +29,7 @@ answers with a bot check is dropped, not worked around.
 | Dataset | Rows | Span | Notes |
 |---|---|---|---|
 | Wikipedia brackets | 8,971 matches from 228 event pages; 6,356 usable after cleaning | Dec 2015 to Dec 2026 | main loss: Players Championship series pages have no dates in round labels (about 1,450 floor matches, fixable) |
-| Kalshi `KXDARTSMATCH` | 2,050 contracts = 1,025 matches, 48,131 trades, 98 order-book snapshots | Dec 2025 onward | median 831 contracts traded per match before the start |
+| Kalshi `KXDARTSMATCH` | 2,050 contracts = 1,025 matches, 48,131 trades, 98 order-book snapshots | 28 Sep 2026 onward | pre-match volume: 45% MODUS Super Series, 41% World Championship, 7% Grand Slam, 6% Players Championship Finals; floor Players Championship events are listed but trade almost nothing before the start |
 | Kalshi `KXPDCDARTS` | 18 contracts (2027 World Championship winner) | current | |
 | OddsPortal | see `reports/data_consistency.md` | 2019 onward | latest page of each tournament-season |
 
