@@ -1,3 +1,3 @@
-history --no-floor
+history --no-floor --only-gradable
 55
-Wed Dec 16 23:40:49 UTC 2026
+Wed Dec 16 23:41:32 UTC 2026

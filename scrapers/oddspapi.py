@@ -181,7 +181,8 @@ ODDS_COLS = ["fixtureId", "book", "marketId", "outcomeId", "playerId", "open_pri
              "close_price", "close_ts", "close_limit", "n_pre"]
 
 
-def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool = True) -> None:
+def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool = True,
+            only_gradable: bool = False) -> None:
     t0 = time.time()
     fx = list(csv.DictReader(open(OUT / "fixtures.csv")))
     done_path, odds_path = OUT / "history_done.csv", OUT / "odds_compact.csv"
@@ -191,7 +192,11 @@ def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool 
     todo = [f for f in fx if f["fixtureId"] not in done and not SKIP_TOURNAMENT.search(f["tournamentName"] or "")]
     if not include_floor:
         todo = [f for f in todo if _priority(f["tournamentName"]) < len(PRIORITY) - 1]
-    todo.sort(key=lambda f: (_priority(f["tournamentName"]), f["startTime"]), reverse=False)
+    if only_gradable:
+        # Wikipedia has no dated, formatted 2026 results for these, so they cannot be scored
+        todo = [f for f in todo if not re.search(r"UK Open|Premier League|World Masters",
+                                                 f["tournamentName"] or "")]
+    todo.sort(key=lambda f: f["startTime"], reverse=True)   # newest first
     print(len(todo), "fixtures to fetch;", len(done), "already done", flush=True)
     new_odds = not odds_path.exists()
     new_done = not done_path.exists()
@@ -244,6 +249,7 @@ def main() -> None:
     ap.add_argument("cmd", choices=["probe", "fixtures", "history"])
     ap.add_argument("--max-minutes", type=float, default=55)
     ap.add_argument("--no-floor", action="store_true")
+    ap.add_argument("--only-gradable", action="store_true")
     a = ap.parse_args()
     api = Api()
     if a.cmd == "probe":
@@ -251,7 +257,7 @@ def main() -> None:
     elif a.cmd == "fixtures":
         fixtures(api)
     else:
-        history(api, a.max_minutes, include_floor=not a.no_floor)
+        history(api, a.max_minutes, include_floor=not a.no_floor, only_gradable=a.only_gradable)
 
 
 if __name__ == "__main__":
