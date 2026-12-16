@@ -1,0 +1,41 @@
+name: oddspapi
+# Pulls OddsPapi darts data with the ODDSPAPI_API_KEY repo secret.
+# The key is passed by environment only and never written to the repo.
+on:
+  push:
+    paths: ["jobs/oddspapi.trigger"]
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: "probe | fixtures | history"
+        default: "history"
+permissions:
+  contents: write
+concurrency: {group: oddspapi, cancel-in-progress: false}
+jobs:
+  oddspapi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: run
+        continue-on-error: true
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: |
+          CMD="${{ github.event.inputs.cmd }}"
+          if [ -z "$CMD" ]; then CMD="$(head -1 jobs/oddspapi.trigger)"; fi
+          for c in $CMD; do python scrapers/oddspapi.py $c; done
+      - name: commit data
+        if: always()
+        run: |
+          git config user.name "darts-bot"
+          git config user.email "darts-bot@users.noreply.github.com"
+          mkdir -p data/raw/oddspapi && touch data/raw/oddspapi/.keep
+          git add data/raw/oddspapi
+          git commit -m "data: oddspapi $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git pull --rebase
+          git push
