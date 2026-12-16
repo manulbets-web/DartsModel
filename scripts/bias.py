@@ -104,50 +104,40 @@ def prepare_op() -> pd.DataFrame:
 
 
 def kalshi_section() -> str:
-    mpath = D.RAW / "kalshi" / "markets.csv"
-    tpath = D.RAW / "kalshi" / "trades.csv"
-    if not mpath.exists():
+    """Kalshi KXDARTSMATCH: favourite-longshot and open-vs-close, one row per match."""
+    if not (D.RAW / "kalshi" / "trades.csv").exists():
         return "No Kalshi data yet.\n"
-    m = pd.read_csv(mpath)
-    out = [f"Kalshi markets collected: {len(m)} "
-           f"({', '.join(f'{k}: {v}' for k, v in m.series_ticker.value_counts().items())}).\n"]
-    mm = m[m.series_ticker == "KXDARTSMATCH"].copy()
-    if not len(mm) or not tpath.exists():
-        return "\n".join(out) + "\n"
-    t = pd.read_csv(tpath)
-    price_col = "yes_price" if "yes_price" in t else [c for c in t.columns if "yes_price" in c][0]
-    t["price"] = pd.to_numeric(t[price_col], errors="coerce")
-    if t.price.max() > 1.5:
-        t["price"] = t.price / 100.0
-    size_col = "count" if "count" in t else [c for c in t.columns if c.startswith("count")][0]
-    t["size"] = pd.to_numeric(t[size_col], errors="coerce").fillna(1)
-    t["ts"] = pd.to_datetime(t.created_time, utc=True, errors="coerce")
-    res = mm[mm.result.isin(["yes", "no"])].copy()
-    res["y"] = (res.result == "yes").astype(int)
-    rows = []
-    for r in res.itertuples():
-        tt = t[t.ticker == r.ticker].sort_values("ts")
-        if len(tt) < 3:
-            continue
-        # pre-match proxy: VWAP of the first 70% of the market's traded volume,
-        # which keeps in-play trades (that converge to 0/1) mostly out.
-        cum = tt["size"].cumsum() / tt["size"].sum()
-        pre = tt[cum <= 0.7]
-        if len(pre) == 0:
-            continue
-        vwap = float((pre.price * pre["size"]).sum() / pre["size"].sum())
-        rows.append({"ticker": r.ticker, "event": r.event_ticker, "p": vwap, "y": r.y,
-                     "contracts": float(tt["size"].sum())})
-    k = pd.DataFrame(rows)
+    from darts import kalshi as K
+    k = K.load_matches()
+    k = k[k.y.notna() & k.close_p.notna() & ~k.suspect & k.liquid].copy()
+    out = [f"Settled Kalshi matches with >=50 contracts traded before the session start "
+           f"(in-play leakage removed): **{len(k)}**.\n"]
     if not len(k):
-        return "\n".join(out) + "\nNo settled Kalshi match markets with trades yet.\n"
-    k.to_csv(REP / "kalshi_match_prices.csv", index=False)
-    k["bin"] = pd.cut(k.p, [0, .2, .4, .6, .8, 1.0], include_lowest=True)
-    cal = k.groupby("bin", observed=True).agg(n=("y", "size"), price=("p", "mean"), actual=("y", "mean"))
-    out.append(f"Settled KXDARTSMATCH contracts with trades: {len(k)} "
-               f"(median {k.contracts.median():.0f} contracts traded each).\n")
-    out.append("Price vs result (each contract is one side of a match):\n")
-    out.append(cal.round(3).to_markdown())
+        return "\n".join(out)
+    rows = []
+    for col in ["open_p", "close_p"]:
+        fav1 = k[col] >= 0.5
+        p_fav = np.where(fav1, k[col], 1 - k[col])
+        y_fav = np.where(fav1, k.y, 1 - k.y)
+        t = pd.DataFrame({"p": p_fav, "y": y_fav})
+        t["bin"] = pd.cut(t.p, [0.5, 0.6, 0.7, 0.8, 0.9, 1.0], include_lowest=True)
+        for b, g in t.groupby("bin", observed=True):
+            rows.append({"price": col.replace("_p", ""), "favourite_bin": str(b), "n": len(g),
+                         "price_mean": g.p.mean(), "actual": g.y.mean(),
+                         "edge": g.y.mean() - g.p.mean(),
+                         "z": (g.y - g.p).sum() / np.sqrt((g.p * (1 - g.p)).sum()),
+                         "roi_fav_at_price": (g.y / g.p - 1).mean()})
+        rows.append({"price": col.replace("_p", ""), "favourite_bin": "all", "n": len(t),
+                     "price_mean": t.p.mean(), "actual": t.y.mean(), "edge": t.y.mean() - t.p.mean(),
+                     "z": (t.y - t.p).sum() / np.sqrt((t.p * (1 - t.p)).sum()),
+                     "roi_fav_at_price": (t.y / t.p - 1).mean()})
+    tab = pd.DataFrame(rows).round(4)
+    tab.to_csv(REP / "bias_kalshi.csv", index=False)
+    out.append("Favourite win rate vs price (ROI ignores Kalshi fees):\n")
+    out.append(tab.to_markdown(index=False))
+    mv = k.close_p - k.open_p
+    out.append(f"\nOpen to close: mean absolute move {mv.abs().mean():.3f}; "
+               f"Brier open {((k.open_p - k.y) ** 2).mean():.4f} vs close {((k.close_p - k.y) ** 2).mean():.4f}.")
     return "\n".join(out) + "\n"
 
 

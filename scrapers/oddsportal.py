@@ -168,22 +168,36 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--parse-only", nargs="*")
     ap.add_argument("--max-pages", type=int, default=2000)
+    ap.add_argument("--max-minutes", type=float, default=45.0)
     a = ap.parse_args()
     rows: list[dict] = []
     if a.parse_only is not None:
         for p in a.parse_only:
             rows += parse_page(open(p, encoding="utf-8").read(), "local", "local", p)
     else:
+        import time
+        t0 = time.time()
         http = Http(delay=2.0)
         targets = discover(http)
-        print(len(targets), "tournament-season pages")
-        for slug, url in targets[: a.max_pages]:
+        print(len(targets), "tournament-season pages", flush=True)
+        for i, (slug, url) in enumerate(targets[: a.max_pages]):
+            if (time.time() - t0) / 60 > a.max_minutes:
+                print("time budget reached after", i, "pages", flush=True)
+                break
             season = url.rstrip("/").split("/")[-2]
             try:
                 rows += parse_page(http.get(url).text, slug, season, url)
             except Blocked as e:
-                print("blocked, stopping:", e)
+                print("blocked, stopping:", e, flush=True)
                 break
+            if i % 25 == 0:
+                _write(rows)
+                print(i, "pages,", len(rows), "rows", flush=True)
+    n = _write(rows)
+    print(n, "matches ->", OUT)
+
+
+def _write(rows: list[dict]) -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     seen, uniq = set(), []
     for r in rows:
@@ -196,7 +210,7 @@ def main() -> None:
         w = csv.DictWriter(f, fieldnames=COLS)
         w.writeheader()
         w.writerows(uniq)
-    print(len(uniq), "matches ->", OUT)
+    return len(uniq)
 
 
 if __name__ == "__main__":

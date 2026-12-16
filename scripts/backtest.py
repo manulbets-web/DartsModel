@@ -174,7 +174,25 @@ def main() -> None:
     wf = walk_forward_mu(w, rp, offsets)
     tr = wf[(wf.date < cutoff) & (wf.n1 >= 5) & (wf.n2 >= 5)]
     resid = np.concatenate([tr.p1_avg - tr.mu1, tr.p2_avg - tr.mu2])
-    rp.form_sd = float(np.std(resid))
+    info["residual_sd_of_averages"] = float(np.std(resid))
+    # form_sd is chosen for prediction: best log loss on pre-cutoff matches.
+    # (The raw residual sd overstates it: in-match averages are noisy and
+    # partly driven by the result itself, which made the model underconfident.)
+    val = wf[(wf.date >= cutoff - pd.Timedelta(days=730)) & (wf.date < cutoff) & wf.score_consistent]
+    vf = [D.match_format(r) for r in val.itertuples()]
+    fs_rows = []
+    for fs in [2.0, 3.0, 4.0, 5.0]:
+        ps, ys = [], []
+        for r, f in zip(val.itertuples(), vf):
+            if f is None:
+                continue
+            s1 = np.sqrt(fs ** 2 + 9.0 / (r.n1 + rp.n0))
+            s2 = np.sqrt(fs ** 2 + 9.0 / (r.n2 + rp.n0))
+            ps.append(win_prob(r.mu1, r.mu2, s1, s2, f, leg)); ys.append(r.y)
+        fs_rows.append({"form_sd": fs, **score(ys, ps)})
+    fsg = pd.DataFrame(fs_rows).sort_values("logloss")
+    fsg.to_csv(REP / "form_sd_grid.csv", index=False)
+    rp.form_sd = float(fsg.iloc[0].form_sd)
 
     test = wf[wf.date >= cutoff].copy()
     test = test[test.score_consistent]

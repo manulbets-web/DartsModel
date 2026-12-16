@@ -38,7 +38,7 @@ jobs:
       - name: oddsportal
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'oddsportal')
-        run: python scrapers/oddsportal.py
+        run: python scrapers/oddsportal.py --max-minutes 45
       - name: kalshi
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'kalshi')
