@@ -36,7 +36,7 @@ import requests
 BASE = "https://api.oddspapi.io/v4"
 OUT = pathlib.Path("data/raw/oddspapi")
 DARTS = 19
-BOOKS = "pinnacle,bet365,fanduel"
+BOOKS = "bet365,fanduel,betfair-ex"  # Pinnacle has no darts history on OddsPapi
 SKIP_TOURNAMENT = re.compile(r"modus|women|youth|junior|wdf|bdo|senior|development|challenge|"
                              r"exhibition|home tour|legends|world cup of darts", re.I)
 

@@ -29,7 +29,9 @@ jobs:
           CMD="${{ github.event.inputs.cmd }}"
           if [ -z "$CMD" ]; then CMD="$(head -1 jobs/oddspapi.trigger)"; fi
           MAXMIN="$(sed -n 2p jobs/oddspapi.trigger | grep -oE '^[0-9]+$' || true)"
-          for c in $CMD; do python scrapers/oddspapi.py $c --max-minutes ${MAXMIN:-55}; done
+          # line 1 of the trigger: one or more invocations separated by ';'
+          IFS=';' read -ra RUNS <<< "$CMD"
+          for c in "${RUNS[@]}"; do python scrapers/oddspapi.py $c --max-minutes ${MAXMIN:-55}; done
       - name: commit data
         if: always()
         run: |
