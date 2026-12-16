@@ -114,7 +114,7 @@ def parse_page(html: str, tournament: str, season: str, url: str,
 SKIP = re.compile(r"modus|home-tour|exhibition|remote|senior|women|wdf|bdo|night-at|"
                   r"challenge|development|youth|junior|legends|nordic-darts|super-series|"
                   r"winmau|lakeside|world-cup-of-darts|league-of-legends")
-MIN_SEASON = 2019
+MIN_SEASON = 2021
 
 
 def _season_ok(season_slug: str) -> bool:
@@ -177,7 +177,7 @@ def main() -> None:
     else:
         import time
         t0 = time.time()
-        http = Http(delay=2.0)
+        http = Http(delay=4.0, max_429=1)
         targets = discover(http)
         print(len(targets), "tournament-season pages", flush=True)
         for i, (slug, url) in enumerate(targets[: a.max_pages]):
