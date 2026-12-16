@@ -78,9 +78,12 @@ class Api:
 
 
 def account_summary(a: Api) -> dict:
+    """Plan and usage only (no ids, keys or contact details)."""
     acc = a.get("/account")
-    keep = {k: v for k, v in acc.items() if not re.search(r"key|token|email|secret", k, re.I)}
-    return keep
+    sub = (acc.get("subscriptions") or [{}])[0]
+    return {"plan": sub.get("plan"), "request_limit": sub.get("request_limit"),
+            "request_count": sub.get("request_count"), "valid_from": sub.get("valid_from"),
+            "n_bookmakers": len(sub.get("bookmakers") or {})}
 
 
 def probe(a: Api) -> None:
@@ -106,13 +109,140 @@ def probe(a: Api) -> None:
     print("account:", json.dumps(account_summary(a))[:400])
 
 
+FIX_COLS = ["fixtureId", "tournamentId", "tournamentName", "startTime", "trueStartTime", "statusId",
+            "participant1Id", "participant1Name", "participant2Id", "participant2Name", "betradarId"]
+
+
+def fixtures(a: Api, start: str = "2026-01-01") -> None:
+    """Every finished darts fixture since `start`, in 9-day windows (1 quota request each)."""
+    path = OUT / "fixtures.csv"
+    seen = {}
+    if path.exists():
+        for r in csv.DictReader(open(path)):
+            seen[r["fixtureId"]] = r
+        start = max(r["startTime"] for r in seen.values())[:10] if seen else start
+    t = dt.datetime.fromisoformat(start).replace(tzinfo=dt.timezone.utc)
+    end = dt.datetime.now(dt.timezone.utc)
+    n_req = 0
+    while t < end:
+        t2 = min(t + dt.timedelta(days=9), end)
+        fx = a.get("/fixtures", sportId=DARTS, statusId=2,
+                   **{"from": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "to": t2.strftime("%Y-%m-%dT%H:%M:%SZ")})
+        n_req += 1
+        for f in fx:
+            f["betradarId"] = (f.get("externalProviders") or {}).get("betradarId")
+            seen[f["fixtureId"]] = {c: f.get(c) for c in FIX_COLS}
+        t = t2
+    OUT.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=FIX_COLS)
+        w.writeheader()
+        w.writerows(sorted(seen.values(), key=lambda r: r["startTime"]))
+    print(len(seen), "finished fixtures;", n_req, "quota requests used")
+    (OUT / "account.json").write_text(json.dumps(account_summary(a), indent=1))
+
+
+PRIORITY = [r"World Championship", r"Premier League", r"World Matchplay|World Grand Prix|Grand Slam|"
+            r"UK Open|European Championship|World Masters|Players Championship Finals",
+            r"European Tour|Darts Open|Darts Trophy|Darts Grand Prix|Darts Championship|International",
+            r"World Series|Darts Masters|Finals", r"Players Championship"]
+
+
+def _priority(name: str) -> int:
+    for i, rx in enumerate(PRIORITY):
+        if re.search(rx, name or ""):
+            return i
+    return len(PRIORITY)
+
+
+def reduce_history(h: dict, start_iso: str) -> list[dict]:
+    """Open / close / count per (book, market, outcome) from a historical-odds payload."""
+    start = dt.datetime.fromisoformat(start_iso.replace("Z", "+00:00"))
+    rows = []
+    for book, bd in (h.get("bookmakers") or {}).items():
+        for mid, md in (bd.get("markets") or {}).items():
+            for oid, od in (md.get("outcomes") or {}).items():
+                for pid, snaps in (od.get("players") or {}).items():
+                    snaps = sorted((x for x in snaps if x.get("price")), key=lambda x: x["createdAt"])
+                    pre = [x for x in snaps if dt.datetime.fromisoformat(
+                        x["createdAt"].replace("Z", "+00:00")) < start]
+                    act = [x for x in pre if x.get("active", True)]
+                    if not act:
+                        continue
+                    op, cl = act[0], act[-1]
+                    rows.append({"book": book, "marketId": mid, "outcomeId": oid, "playerId": pid,
+                                 "open_price": op["price"], "open_ts": op["createdAt"],
+                                 "close_price": cl["price"], "close_ts": cl["createdAt"],
+                                 "close_limit": cl.get("limit"), "n_pre": len(pre)})
+    return rows
+
+
+ODDS_COLS = ["fixtureId", "book", "marketId", "outcomeId", "playerId", "open_price", "open_ts",
+             "close_price", "close_ts", "close_limit", "n_pre"]
+
+
+def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool = True) -> None:
+    t0 = time.time()
+    fx = list(csv.DictReader(open(OUT / "fixtures.csv")))
+    done_path, odds_path = OUT / "history_done.csv", OUT / "odds_compact.csv"
+    done = set()
+    if done_path.exists():
+        done = {r["fixtureId"] for r in csv.DictReader(open(done_path))}
+    todo = [f for f in fx if f["fixtureId"] not in done and not SKIP_TOURNAMENT.search(f["tournamentName"] or "")]
+    if not include_floor:
+        todo = [f for f in todo if _priority(f["tournamentName"]) < len(PRIORITY) - 1]
+    todo.sort(key=lambda f: (_priority(f["tournamentName"]), f["startTime"]), reverse=False)
+    print(len(todo), "fixtures to fetch;", len(done), "already done", flush=True)
+    new_odds = not odds_path.exists()
+    new_done = not done_path.exists()
+    with open(odds_path, "a", newline="", encoding="utf-8") as fo, \
+            open(done_path, "a", newline="", encoding="utf-8") as fd:
+        wo = csv.DictWriter(fo, fieldnames=ODDS_COLS)
+        wd = csv.DictWriter(fd, fieldnames=["fixtureId", "n_rows", "status"])
+        if new_odds:
+            wo.writeheader()
+        if new_done:
+            wd.writeheader()
+        n = 0
+        for f in todo:
+            if (time.time() - t0) / 60 > max_minutes:
+                print("time budget reached", flush=True)
+                break
+            try:
+                h = a.get("/historical-odds", cooldown=5.5, fixtureId=f["fixtureId"], bookmakers=books)
+                sample = OUT / "history_sample.json"
+                if not sample.exists():
+                    sample.write_text(json.dumps(h)[:2_000_000])
+                rows = reduce_history(h, f["trueStartTime"] or f["startTime"])
+                for r in rows:
+                    wo.writerow({"fixtureId": f["fixtureId"], **r})
+                wd.writerow({"fixtureId": f["fixtureId"], "n_rows": len(rows), "status": "ok"})
+            except RuntimeError as e:
+                msg = str(e)
+                print("error:", msg[:200], flush=True)
+                if "quota" in msg or "401" in msg or "403" in msg:
+                    break
+                wd.writerow({"fixtureId": f["fixtureId"], "n_rows": 0, "status": msg[:80]})
+            n += 1
+            if n % 50 == 0:
+                fo.flush(); fd.flush()
+                print(n, "fixtures fetched", flush=True)
+    print(n, "fixtures fetched this run", flush=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["probe", "fixtures", "history"])
+    ap.add_argument("--max-minutes", type=float, default=55)
+    ap.add_argument("--no-floor", action="store_true")
     a = ap.parse_args()
     api = Api()
     if a.cmd == "probe":
         probe(api)
+    elif a.cmd == "fixtures":
+        fixtures(api)
+    else:
+        history(api, a.max_minutes, include_floor=not a.no_floor)
 
 
 if __name__ == "__main__":

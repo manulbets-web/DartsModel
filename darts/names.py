@@ -8,7 +8,7 @@ gives an initial.
 import re
 import unicodedata
 
-_SPLIT = re.compile(r"[\s\-_.']+")
+_SPLIT = re.compile(r"[\s\-_.',]+")
 
 
 def ascii_fold(s: str) -> str:
