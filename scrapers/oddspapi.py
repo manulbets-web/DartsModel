@@ -36,7 +36,7 @@ import requests
 BASE = "https://api.oddspapi.io/v4"
 OUT = pathlib.Path("data/raw/oddspapi")
 DARTS = 19
-BOOKS = "bet365,fanduel,betfair-ex"  # Pinnacle has no darts history on OddsPapi
+BOOKS = "bet365,fanduel,draftkings"  # Pinnacle has no darts history; Betfair needs one outcome per call
 SKIP_TOURNAMENT = re.compile(r"modus|women|youth|junior|wdf|bdo|senior|development|challenge|"
                              r"exhibition|home tour|legends|world cup of darts", re.I)
 
@@ -204,6 +204,7 @@ def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool 
         if new_done:
             wd.writeheader()
         n = 0
+        bad_param = 0
         for f in todo:
             if (time.time() - t0) / 60 > max_minutes:
                 print("time budget reached", flush=True)
@@ -217,11 +218,19 @@ def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool 
                 for r in rows:
                     wo.writerow({"fixtureId": f["fixtureId"], **r})
                 wd.writerow({"fixtureId": f["fixtureId"], "n_rows": len(rows), "status": "ok"})
+                bad_param = 0
             except RuntimeError as e:
                 msg = str(e)
                 print("error:", msg[:200], flush=True)
                 if "quota" in msg or "401" in msg or "403" in msg:
                     break
+                if "-> 400" in msg:
+                    # a bad request is our bug, not the fixture's: stop early, don't mark done
+                    bad_param += 1
+                    if bad_param >= 3:
+                        print("stopping: repeated 400 INVALID_PARAMETER", flush=True)
+                        break
+                    continue
                 wd.writerow({"fixtureId": f["fixtureId"], "n_rows": 0, "status": msg[:80]})
             n += 1
             if n % 50 == 0:
