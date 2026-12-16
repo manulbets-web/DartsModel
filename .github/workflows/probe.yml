@@ -1,0 +1,25 @@
+name: probe-sources
+on:
+  push:
+    paths: ["jobs/probe.trigger"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python scrapers/probe.py jobs/probe_urls.txt
+      - name: commit probe results
+        run: |
+          git config user.name "darts-bot"
+          git config user.email "darts-bot@users.noreply.github.com"
+          git add data/probe
+          git commit -m "probe: source reachability $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git pull --rebase
+          git push

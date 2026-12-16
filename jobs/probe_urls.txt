@@ -1,0 +1,22 @@
+# odds: BetExplorer (closing average odds)
+https://www.betexplorer.com/darts/
+https://www.betexplorer.com/darts/world/pdc-world-championship/results/
+https://www.betexplorer.com/darts/world/pdc-world-championship-2025/results/
+https://www.betexplorer.com/darts/world/pdc-world-championship/archive/
+https://www.betexplorer.com/darts/world/world-matchplay/results/
+https://www.betexplorer.com/darts/world/players-championship-29/results/
+# odds: OddsPortal
+https://www.oddsportal.com/darts/world/pdc-world-championship/results/
+# Kalshi public market data
+https://api.elections.kalshi.com/trade-api/v2/series?category=Sports
+https://api.elections.kalshi.com/trade-api/v2/events?status=open&limit=200&with_nested_markets=false
+# match results with averages: Wikipedia (majors)
+https://en.wikipedia.org/w/api.php?action=parse&page=2026_PDC_World_Darts_Championship&prop=wikitext&format=json
+https://en.wikipedia.org/w/api.php?action=parse&page=2026_World_Matchplay&prop=wikitext&format=json
+# Sofascore (stats per match)
+https://api.sofascore.com/api/v1/sport/darts/scheduled-events/2026-12-14
+# stat sites (status only)
+https://www.dartsdatabase.co.uk/display-event.php?eid=25855
+https://dartsorakel.com/
+https://www.flashscore.com/darts/
+https://www.pdc.tv/scores/results
