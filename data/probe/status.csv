@@ -1,0 +1,17 @@
+url,status,bytes,cf_challenge,content_type,file
+https://www.betexplorer.com/darts/,404,0,False,,16110311b4.html
+https://www.betexplorer.com/darts/world/pdc-world-championship/results/,404,0,False,,e12f202e96.html
+https://www.betexplorer.com/darts/world/pdc-world-championship-2025/results/,404,0,False,,0b58d6fff7.html
+https://www.betexplorer.com/darts/world/pdc-world-championship/archive/,404,0,False,,0f26e5198b.html
+https://www.betexplorer.com/darts/world/world-matchplay/results/,404,0,False,,2d6e5bd213.html
+https://www.betexplorer.com/darts/world/players-championship-29/results/,404,0,False,,c5e2f43a96.html
+https://www.oddsportal.com/darts/world/pdc-world-championship/results/,200,1082597,False,text/html; charset=utf-8,97eb3be100.html
+https://api.elections.kalshi.com/trade-api/v2/series?category=Sports,200,7057507,False,application/json,ccb8cb620b.json
+https://api.elections.kalshi.com/trade-api/v2/events?status=open&limit=200&with_nested_markets=false,200,147321,False,application/json,011a1fcefc.json
+https://en.wikipedia.org/w/api.php?action=parse&page=2026_PDC_World_Darts_Championship&prop=wikitext&format=json,200,237563,False,application/json; charset=utf-8,1e98bbfa20.json
+https://en.wikipedia.org/w/api.php?action=parse&page=2026_World_Matchplay&prop=wikitext&format=json,200,75922,False,application/json; charset=utf-8,8858edff52.json
+https://api.sofascore.com/api/v1/sport/darts/scheduled-events/2026-12-14,403,48,False,application/json,a7e8da7255.json
+https://www.dartsdatabase.co.uk/display-event.php?eid=25855,403,5452,True,text/html; charset=UTF-8,f716d39b8d.html
+https://dartsorakel.com/,403,5298,True,text/html; charset=UTF-8,1d8a6be475.html
+https://www.flashscore.com/darts/,200,593779,False,text/html; charset=UTF-8,dc8c4fe323.html
+https://www.pdc.tv/scores/results,200,70529,False,text/html,12d72f3cfe.html
