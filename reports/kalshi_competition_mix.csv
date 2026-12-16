@@ -1,8 +1,8 @@
-competition,matches,median_prematch_contracts,total_prematch_contracts,liquid,share_of_prematch_volume
-MODUS Super Series,649,46.01,307983.25,320,0.451
-PDC World Championship,77,130.05,279185.78,42,0.408
-Grand Slam,62,237.34,50607.09,38,0.074
-Players Championship Finals,52,408.42,38096.64,46,0.056
-European Championship,31,145.48,6179.27,27,0.009
-other,32,1.005,1450.21,8,0.002
-Players Championship (floor),122,0.0,0.0,0,0.0
+competition,matches,median_prematch_contracts,prematch_contracts,share
+MODUS Super Series,649,46.01,307983.25,0.451
+PDC World Championship,77,130.05,279185.78,0.408
+Grand Slam,62,237.34,50607.09,0.074
+Players Championship Finals,52,408.42,38096.64,0.056
+European Championship,31,145.48,6179.27,0.009
+other,32,1.005,1450.21,0.002
+Players Championship (floor),122,0.0,0.0,0.0

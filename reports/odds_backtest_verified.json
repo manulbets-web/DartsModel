@@ -1,0 +1,55 @@
+{
+  "n": 971,
+  "model": {
+    "n": 971,
+    "logloss": 0.6072982475207294,
+    "brier": 0.2105406009596726
+  },
+  "close": {
+    "n": 971,
+    "logloss": 0.595211712494727,
+    "brier": 0.20522617852766653
+  },
+  "info_beyond_close": {
+    "b_close": 0.988,
+    "b_model_minus_close": 0.19,
+    "se": [
+      0.107,
+      0.202
+    ]
+  },
+  "corr_logit": 0.886,
+  "mae_prob": 0.0703,
+  "blend": {
+    "0": 0.59521,
+    "0.1": 0.59466,
+    "0.2": 0.59447,
+    "0.3": 0.59466
+  },
+  "deriv": {
+    "legs": {
+      "n": 670,
+      "total_pred": 13.63,
+      "total_act": 13.74,
+      "over_pred": 0.495,
+      "over_act": 0.512,
+      "over_z": 0.87,
+      "cover_pred": 0.597,
+      "cover_act": 0.609,
+      "cover_z": 0.64,
+      "pit_sd": 0.275
+    },
+    "sets": {
+      "n": 301,
+      "total_pred": 4.45,
+      "total_act": 4.38,
+      "over_pred": 0.486,
+      "over_act": 0.455,
+      "over_z": -1.1,
+      "cover_pred": 0.521,
+      "cover_act": 0.495,
+      "cover_z": -0.93,
+      "pit_sd": 0.268
+    }
+  }
+}
