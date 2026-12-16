@@ -1,0 +1,51 @@
+name: scrape-data
+# Runs the three scrapers on GitHub's runners (they reach sites this repo's
+# development sandbox cannot) and commits the raw data back to the repo.
+on:
+  push:
+    paths: ["jobs/scrape.trigger"]
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "space-separated: wikipedia oddsportal kalshi"
+        default: "wikipedia oddsportal kalshi"
+  # Uncomment to snapshot Kalshi order books every 2 hours (uses Actions minutes)
+  # schedule:
+  #   - cron: "17 */2 * * *"
+permissions:
+  contents: write
+concurrency: {group: scrape, cancel-in-progress: false}
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: pick sources
+        id: src
+        run: |
+          S="${{ github.event.inputs.sources }}"
+          if [ -z "$S" ] && [ -f jobs/scrape.trigger ]; then S="$(grep -oE 'wikipedia|oddsportal|kalshi' jobs/scrape.trigger | tr '\n' ' ')"; fi
+          if [ -z "$S" ]; then S="wikipedia oddsportal kalshi"; fi
+          echo "sources=$S" >> "$GITHUB_OUTPUT"
+      - name: wikipedia
+        if: contains(steps.src.outputs.sources, 'wikipedia')
+        run: python scrapers/wikipedia.py
+      - name: oddsportal
+        if: contains(steps.src.outputs.sources, 'oddsportal')
+        run: python scrapers/oddsportal.py
+      - name: kalshi
+        if: contains(steps.src.outputs.sources, 'kalshi')
+        run: python scrapers/kalshi.py --orderbooks
+      - name: commit data
+        if: always()
+        run: |
+          git config user.name "darts-bot"
+          git config user.email "darts-bot@users.noreply.github.com"
+          git add data/raw
+          git commit -m "data: scrape $(date -u +%FT%TZ) [${{ steps.src.outputs.sources }}]" || echo "nothing to commit"
+          git pull --rebase
+          git push
