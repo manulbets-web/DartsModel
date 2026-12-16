@@ -17,7 +17,7 @@ resellers. Statisticians then rebuild public databases from it:
 | **Flashscore / Sofascore** | results, live scores, some match stats | licensed feeds | signed feed / 403 from data centres: not used |
 | **OddsPortal** | results + average closing odds per match, per book on match pages | aggregates bookmaker prices | server-rendered season pages: **used** (latest page per season) |
 | **Kalshi** | match markets `KXDARTSMATCH`, tournament winners `KXPDCDARTS`, trades, order books | exchange | public API: **used** |
-| **OddsPapi** | per-book odds timelines incl. handicaps, total legs, most 180s, Betfair, Pinnacle | aggregator API | free key needed (`ODDSPAPI_API_KEY`) |
+| **OddsPapi** | per-book odds timelines: winner, leg/set handicaps, total legs/sets, most 180s, odd/even | aggregator API | **used**: key in repo secret `ODDSPAPI_API_KEY`, `.github/workflows/oddspapi.yml` |
 | Sportradar, Statscore, Statorium, Podium | full official feeds | commercial APIs | paid |
 
 All scraping runs on GitHub's runners (`.github/workflows/scrape.yml`):
@@ -58,3 +58,25 @@ Headline checks:
 * **Kalshi timestamps**: `occurrence_datetime` is the expected settlement
   time, not the start; the scheduled session start is in the event ticker
   (US Eastern). Pre-match prices use trades up to 10 minutes before that.
+
+## OddsPapi details (free plan)
+
+* Quota: 250 requests a month (`/v4/account` shows usage; resets on the 1st).
+  `/fixtures`, `/markets`, `/tournaments`, `/odds-by-tournaments` cost 1 each;
+  `/historical-odds` is free but needs 5 s between calls, takes at most 3
+  bookmakers, works only on finished fixtures, and goes back to early 2026.
+* Darts markets (sport 19): 191 winner, 193 most 180s (3-way with tie),
+  196-1949 total legs at lines 3.5-14, 1950-1999 leg handicap at -6 to +6,
+  19100 odd/even. No total sets, set handicap, correct score or total 180s
+  as separate markets.
+* **Units:** "Total Legs" and "Leg Handicap" carry the match's own unit for
+  bet365 (set handicaps and set totals in World Championship matches) but true
+  legs for FanDuel in sets matches. `scripts/derivatives_vs_books.py` detects
+  the unit per book and fixture from the line range.
+* Pinnacle has no darts history on OddsPapi; we pull bet365, FanDuel and the
+  Betfair exchange. The live board also uses DraftKings.
+* Names come as "Surname, First"; the odds feed gives participant ids only,
+  so the board takes names from `/fixtures?tournamentId=`.
+* 2026 coverage: 8,111 finished darts fixtures listed (5,037 MODUS, 1,389
+  floor Players Championship, the rest TV, European Tour, Premier League,
+  World Series and others).
