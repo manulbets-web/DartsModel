@@ -1,0 +1,35 @@
+name: board
+# Prices upcoming matches against current book lines (3 OddsPapi quota requests per run).
+on:
+  push:
+    paths: ["jobs/board.trigger"]
+  workflow_dispatch: {}
+  # Uncomment for twice-daily boards during an event (6 quota requests/day):
+  # schedule:
+  #   - cron: "41 10,17 * * *"
+permissions:
+  contents: write
+concurrency: {group: board, cancel-in-progress: false}
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: board
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python scripts/board.py $(head -1 jobs/board.trigger)
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "darts-bot"
+          git config user.email "darts-bot@users.noreply.github.com"
+          mkdir -p reports/board && touch reports/board/.keep
+          git add reports/board
+          git commit -m "board $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git pull --rebase
+          git push
