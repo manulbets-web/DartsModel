@@ -73,7 +73,7 @@ def collect(api: Api, tournament: int) -> pd.DataFrame:
     for bk in BOOKS:
         data = api.get("/odds-by-tournaments", tournamentIds=tournament, bookmaker=bk)
         for f in data:
-            if f.get("statusId") != 0:
+            if f.get("statusId") not in (0, None):
                 continue
             bo = (f.get("bookmakerOdds") or {}).get(bk) or {}
             for mid, md in (bo.get("markets") or {}).items():
@@ -99,6 +99,8 @@ def main() -> None:
     raw = collect(api, a.tournament)
     if not len(raw):
         print("no upcoming fixtures with odds"); return
+    raw.to_csv(REP / "raw_latest.csv", index=False)
+    print(len(raw), "prices;", raw.fixtureId.nunique(), "fixtures;", raw.book.value_counts().to_dict())
     mk = json.load(open(D.RAW / "oddspapi" / "markets_darts.json"))
     meta = {o["outcomeId"]: (m["marketId"], m["marketType"], float(m["handicap"]), i)
             for m in mk for i, o in enumerate(m["outcomes"])}
@@ -115,12 +117,14 @@ def main() -> None:
         mu1, n1 = R.rating(full_key(p1), today)
         mu2, n2 = R.rating(full_key(p2), today)
         if n1 < 1 or n2 < 1:
+            print(f"skip {p1} v {p2}: no rating ({n1:.1f}, {n2:.1f})")
             continue
         mu1 += off; mu2 += off
         sd = np.sqrt(rp.form_sd ** 2 + 9.0 / (0.5 * (n1 + n2) + rp.n0))
         p_mod = win_prob(mu1, mu2, sd, sd, fmt, leg)
         ml = g[g.marketId == 191].pivot_table(index="book", columns="side_idx", values="price")
         if ml.shape[1] < 2:
+            print(f"skip {p1} v {p2}: no two-way moneyline ({ml.shape})")
             continue
         p_mkt = float(np.median([devig_power(x, y)[0] for x, y in zip(ml[0], ml[1])]))
         p_pin = float(inv_logit(MARKET_WEIGHT * logit(p_mkt) + (1 - MARKET_WEIGHT) * logit(p_mod)))
@@ -160,6 +164,8 @@ def main() -> None:
                         "price": r.price, "fair_p": q, "ev": q * r.price - 1, "unit": "",
                         "backtested": False})
     b = pd.DataFrame(out)
+    if not len(b):
+        print("nothing priced"); return
     ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%MZ")
     b.to_csv(REP / f"board_{ts}.csv", index=False)
     top = b[(b.book != "model") & (b.ev > 0.03) & b.backtested.fillna(False).astype(bool)]
