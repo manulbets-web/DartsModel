@@ -32,12 +32,15 @@ jobs:
           if [ -z "$S" ]; then S="wikipedia oddsportal kalshi"; fi
           echo "sources=$S" >> "$GITHUB_OUTPUT"
       - name: wikipedia
+        continue-on-error: true
         if: contains(steps.src.outputs.sources, 'wikipedia')
         run: python scrapers/wikipedia.py
       - name: oddsportal
+        continue-on-error: true
         if: contains(steps.src.outputs.sources, 'oddsportal')
         run: python scrapers/oddsportal.py
       - name: kalshi
+        continue-on-error: true
         if: contains(steps.src.outputs.sources, 'kalshi')
         run: python scrapers/kalshi.py --orderbooks
       - name: commit data
@@ -45,6 +48,7 @@ jobs:
         run: |
           git config user.name "darts-bot"
           git config user.email "darts-bot@users.noreply.github.com"
+          mkdir -p data/raw && touch data/raw/.keep
           git add data/raw
           git commit -m "data: scrape $(date -u +%FT%TZ) [${{ steps.src.outputs.sources }}]" || echo "nothing to commit"
           git pull --rebase

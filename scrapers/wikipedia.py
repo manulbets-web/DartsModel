@@ -20,7 +20,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from darts.http import Http  # noqa: E402
+from darts.http import BOT_UA, Http  # noqa: E402
 
 API = "https://en.wikipedia.org/w/api.php"
 RAW = pathlib.Path("data/raw/wikipedia")
@@ -126,18 +126,25 @@ def parse_wikitext(title: str, text: str) -> list[dict]:
     return rows
 
 
+EVENT_TITLE = re.compile(r"^(20(1[6-9]|2\d)) ")
+SKIP_TITLE = re.compile(r"WDF|BDO|Women|Youth|Senior|Lakeside|World Cup of Darts|Development Tour|"
+                        r"Challenge Tour|ranking|Order of Merit|season|list of|statistics", re.I)
+
+
 def search_titles(http: Http) -> list[str]:
-    titles, offset = [], 0
-    while True:
-        r = http.get(API, params={
-            "action": "query", "list": "search", "format": "json", "srnamespace": 0,
-            "srlimit": 500, "sroffset": offset,
-            "srsearch": 'insource:"PDCFlag" insource:"avg="'}).json()
-        titles += [x["title"] for x in r["query"]["search"]]
-        if "continue" not in r:
-            break
-        offset = r["continue"]["sroffset"]
-    return sorted(set(titles))
+    """Articles that use the PDC flag template or the DartsRankings module."""
+    titles = set()
+    for src in ("Template:PDCFlag", "Module:DartsRankings"):
+        cont = {}
+        while True:
+            r = http.get(API, params={
+                "action": "query", "list": "embeddedin", "eititle": src, "einamespace": 0,
+                "eilimit": 500, "format": "json", **cont}).json()
+            titles |= {x["title"] for x in r.get("query", {}).get("embeddedin", [])}
+            if "continue" not in r:
+                break
+            cont = {"eicontinue": r["continue"]["eicontinue"]}
+    return sorted(t for t in titles if EVENT_TITLE.match(t) and not SKIP_TITLE.search(t))
 
 
 def fetch_pages(http: Http, titles: list[str]) -> dict[str, str]:
@@ -178,9 +185,9 @@ def main() -> None:
         write_rows(rows)
         print(len(rows), "matches")
         return
-    http = Http(delay=1.0)
+    http = Http(delay=1.0, ua=BOT_UA)
     titles = search_titles(http)
-    print(len(titles), "pages use DartsRankings with averages")
+    print(len(titles), "event pages use the PDC flag template")
     pages = fetch_pages(http, titles)
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / "titles.json").write_text(json.dumps(titles, indent=0))

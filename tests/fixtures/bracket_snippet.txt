@@ -1,0 +1,16 @@
+{{32TeamBracket
+| RD1='''First round''' ''(best of 19 legs)''<br>18–20 July
+| RD1-seed01 = 1
+| RD1-team01 = {{PDCFlag|Luke Littler|avg=109.53}}
+| RD1-score01= 10
+| RD1-seed02 =
+| RD1-team02 = {{PDCFlag|Niko Springer|avg=97.65}}
+| RD1-score02= 6
+| RD1-seed03 = 16
+| RD1-team03 = {{#invoke:DartsRankings|PDCFlag|Nathan Aspinall|avg=105.32}}
+| RD1-score03= 10
+| RD1-seed04 =
+| RD1-team04 = {{PDCFlag|Joe Cullen|avg=95.79}}
+| RD1-score04= 5
+}}
+
