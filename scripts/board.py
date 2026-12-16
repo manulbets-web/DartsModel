@@ -69,11 +69,14 @@ def load_model():
 
 
 def collect(api: Api, tournament: int) -> pd.DataFrame:
+    """Prices for upcoming fixtures, with names from /fixtures (the odds feed has ids only)."""
+    names = {f["fixtureId"]: f for f in api.get("/fixtures", tournamentId=tournament)}
     rows = []
     for bk in BOOKS:
         data = api.get("/odds-by-tournaments", tournamentIds=tournament, bookmaker=bk)
         for f in data:
-            if f.get("statusId") not in (0, None):
+            fx = names.get(f["fixtureId"], {})
+            if fx.get("statusId", f.get("statusId")) not in (0, None):
                 continue
             bo = (f.get("bookmakerOdds") or {}).get(bk) or {}
             for mid, md in (bo.get("markets") or {}).items():
@@ -81,8 +84,9 @@ def collect(api: Api, tournament: int) -> pd.DataFrame:
                     for pid, pl in (od.get("players") or {}).items():
                         if not pl.get("active", True) or not pl.get("price"):
                             continue
-                        rows.append({"fixtureId": f["fixtureId"], "start": f["startTime"],
-                                     "p1": f.get("participant1Name"), "p2": f.get("participant2Name"),
+                        rows.append({"fixtureId": f["fixtureId"],
+                                     "start": fx.get("startTime") or f.get("startTime"),
+                                     "p1": fx.get("participant1Name"), "p2": fx.get("participant2Name"),
                                      "book": bk, "marketId": int(mid), "outcomeId": int(oid),
                                      "price": float(pl["price"])})
     return pd.DataFrame(rows)
