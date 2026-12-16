@@ -16,7 +16,7 @@ def ascii_fold(s: str) -> str:
 
 
 def tokens(name: str) -> frozenset:
-    name = ascii_fold(name or "").lower()
+    name = ascii_fold((name or "").replace("\u2019", "'").replace("\u2018", "'")).lower()
     toks = [t for t in _SPLIT.split(name) if t and not t.isdigit()]
     return frozenset(toks)
 
