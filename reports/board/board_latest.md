@@ -1,23 +1,301 @@
-# Board 20261216T2251Z (tournament 616)
+# Board 20261217T0236Z
 
-26 upcoming matches; 646 book prices.
+10 upcoming matches (PDC World Championship); 266 book prices; 10 new picks logged. Times are US Eastern.
 
-Lines with model EV above 3% (backtested line types only):
+## Log tier: legs-format handicaps and totals with model EV above 3%
 
-| start                     | p1                | p2             | book       | side                     |   price |   fair_p |    ev |
-|:--------------------------|:------------------|:---------------|:-----------|:-------------------------|--------:|---------:|------:|
-| 2026-12-20 12:30:00+00:00 | Littler, Luke     | Sevada, Adam   | bet365     | Sevada, Adam +2.5 sets   |    4    |    0.367 | 0.466 |
-| 2026-12-20 12:30:00+00:00 | Littler, Luke     | Sevada, Adam   | draftkings | over 3.5 sets            |    4    |    0.362 | 0.447 |
-| 2026-12-20 12:30:00+00:00 | Littler, Luke     | Sevada, Adam   | draftkings | Sevada, Adam +2.5 sets   |    3.8  |    0.367 | 0.393 |
-| 2026-12-20 12:30:00+00:00 | Anderson, Gary    | Smith, Michael | draftkings | Anderson, Gary -2.5 sets |    6    |    0.196 | 0.175 |
-| 2026-12-20 12:30:00+00:00 | Littler, Luke     | Sevada, Adam   | bet365     | Sevada, Adam +1.5 sets   |   10    |    0.113 | 0.134 |
-| 2026-12-18 13:45:00+00:00 | Joyce, Ryan       | Weber, Leon    | bet365     | Weber, Leon +1.5 sets    |    3.25 |    0.328 | 0.067 |
-| 2026-12-20 12:30:00+00:00 | Anderson, Gary    | Smith, Michael | draftkings | Anderson, Gary +1.5 sets |    1.4  |    0.76  | 0.064 |
-| 2026-12-20 12:30:00+00:00 | Nijman, Wessel    | Hopp, Max      | draftkings | over 4.5 sets            |    4.3  |    0.245 | 0.052 |
-| 2026-12-18 13:45:00+00:00 | Joyce, Ryan       | Weber, Leon    | draftkings | Joyce, Ryan -2.5 sets    |    2.75 |    0.382 | 0.051 |
-| 2026-12-17 21:15:00+00:00 | Price, Gerwyn     | Smith, Raymond | draftkings | over 4.5 sets            |    4.5  |    0.233 | 0.05  |
-| 2026-12-19 12:45:00+00:00 | Veenstra, Richard | Leung, Man Lok | draftkings | Leung, Man Lok -1.5 sets |    4.3  |    0.243 | 0.043 |
-| 2026-12-20 12:30:00+00:00 | Zonneveld, Niels  | Nebrida, Paolo | draftkings | over 4.5 sets            |    4.5  |    0.231 | 0.04  |
-| 2026-12-20 12:30:00+00:00 | Gawlas, Adam      | Manby, Charlie | draftkings | Manby, Charlie -1.5 sets |    2.05 |    0.507 | 0.04  |
-| 2026-12-18 14:45:00+00:00 | Wright, Peter     | Coates, Henry  | draftkings | over 4.5 sets            |    3.2  |    0.324 | 0.035 |
-| 2026-12-20 12:30:00+00:00 | Nijman, Wessel    | Hopp, Max      | draftkings | Hopp, Max +1.5 sets      |    3.05 |    0.338 | 0.032 |
+(the line types where the market-pinned model beat the books' closing prices in the 2026 backtest)
+
+| start_et         |   p1 |   p2 |   format |   book |   side |   price |   fair_p |   ev |
+|:-----------------|-----:|-----:|---------:|-------:|-------:|--------:|---------:|-----:|
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 16:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Thu 17 Dec 17:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 08:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 09:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 10:45 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 14:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+| Fri 18 Dec 15:15 |  nan |  nan |      nan |    nan |    nan |     nan |      nan |  nan |
+
+## Watch only: sets matches and rounds whose format could not be told
+
+| start_et         | p1            | p2             | format          | book       | side                     |   price |   fair_p |    ev |
+|:-----------------|:--------------|:---------------|:----------------|:-----------|:-------------------------|--------:|---------:|------:|
+| Fri 18 Dec 08:45 | Joyce, Ryan   | Weber, Leon    | first to 3 sets | bet365     | Weber, Leon +1.5 sets    |   3.250 |    0.337 | 0.095 |
+| Thu 17 Dec 16:15 | Price, Gerwyn | Smith, Raymond | first to 3 sets | draftkings | over 4.5 sets            |   4.500 |    0.240 | 0.082 |
+| Fri 18 Dec 09:45 | Wright, Peter | Coates, Henry  | first to 3 sets | draftkings | Wright, Peter -1.5 sets  |   4.900 |    0.217 | 0.066 |
+| Thu 17 Dec 16:15 | Price, Gerwyn | Smith, Raymond | first to 3 sets | bet365     | Smith, Raymond +1.5 sets |   3.250 |    0.327 | 0.063 |
+| Thu 17 Dec 16:15 | Price, Gerwyn | Smith, Raymond | first to 3 sets | draftkings | Smith, Raymond +1.5 sets |   3.200 |    0.327 | 0.047 |
+| Thu 17 Dec 16:15 | Price, Gerwyn | Smith, Raymond | first to 3 sets | draftkings | over 3.5 sets            |   1.769 |    0.592 | 0.046 |
+| Fri 18 Dec 09:45 | Wright, Peter | Coates, Henry  | first to 3 sets | draftkings | over 4.5 sets            |   3.200 |    0.325 | 0.041 |
+| Fri 18 Dec 08:45 | Joyce, Ryan   | Weber, Leon    | first to 3 sets | bet365     | Weber, Leon +2.5 sets    |   1.660 |    0.626 | 0.039 |
+| Fri 18 Dec 09:45 | Wright, Peter | Coates, Henry  | first to 3 sets | draftkings | Wright, Peter +2.5 sets  |   1.323 |    0.781 | 0.034 |
+| Thu 17 Dec 16:15 | Price, Gerwyn | Smith, Raymond | first to 3 sets | bet365     | Smith, Raymond +2.5 sets |   1.660 |    0.621 | 0.031 |
