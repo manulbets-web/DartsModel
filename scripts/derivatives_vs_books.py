@@ -97,8 +97,10 @@ def main() -> None:
     # ---- parent price per fixture (oriented to Wikipedia p1) ----
     ml = odds[odds.marketId == 191].copy()
     ml["p_close"] = two_way(ml, "close_price")
-    p1_rows = ml[ml.side_idx == 0].dropna(subset=["p_close"])
-    parent = p1_rows.groupby("fixtureId").p_close.median()
+    ml["p_open"] = two_way(ml, "open_price")
+    p1_rows = ml[ml.side_idx == 0]
+    parent = p1_rows.dropna(subset=["p_close"]).groupby("fixtureId").p_close.median()
+    parent_open = p1_rows.dropna(subset=["p_open"]).groupby("fixtureId").p_open.median()
 
     rows = []
     for fid, g in odds.groupby("fixtureId"):
@@ -109,12 +111,15 @@ def main() -> None:
         if fmt is None or pd.isna(w.get("mu1")):
             continue
         flip = bool(g.flip.iloc[0])
-        p_mkt = parent[fid] if not flip else 1 - parent[fid]          # wiki p1
         p_mod = w.p_model
-        p_pin = float(inv_logit(MARKET_WEIGHT * logit(p_mkt) + (1 - MARKET_WEIGHT) * logit(p_mod)))
         sd = np.sqrt(rp.form_sd ** 2 + 9.0 / (0.5 * (w.n1 + w.n2) + rp.n0))
-        _, dist = fit_to_market(p_pin, w.mu1, w.mu2, sd, fmt, leg)
-        sc = dist["score"]
+        dists = {}
+        for when, par in (("close", parent), ("open", parent_open)):
+            if fid not in par.index:
+                continue
+            p_mkt = par[fid] if not flip else 1 - par[fid]          # wiki p1
+            p_pin = float(inv_logit(MARKET_WEIGHT * logit(p_mkt) + (1 - MARKET_WEIGHT) * logit(p_mod)))
+            dists[when] = fit_to_market(p_pin, w.mu1, w.mu2, sd, fmt, leg)[1]["score"]
         a1, a2 = int(w.p1_score), int(w.p2_score)
         der = g[g.marketType.isin(["spreads", "totals"])].copy()
         if fmt.unit == "sets":
@@ -138,9 +143,18 @@ def main() -> None:
         q = 1 / der.close_price
         ssum = q.groupby([der.book, der.marketId]).transform("sum")
         cnt = q.groupby([der.book, der.marketId]).transform("size")
-        der = der[(cnt == 2) & (ssum > 0.98) & (ssum < 1.30)]
+        der = der[(cnt == 2) & (ssum > 0.98) & (ssum < 1.30)].copy()
+        # the same check on the opening quotes; rows with a bad opening pair keep
+        # their closing price but lose the opening one
+        qo = 1 / der.open_price
+        osum = qo.groupby([der.book, der.marketId]).transform("sum")
+        der["open_ok"] = (osum > 0.98) & (osum < 1.30)
         for r in der.itertuples():
-            line = float(r.line)
+          line = float(r.line)
+          for when in ("open", "close"):
+            if when not in dists:
+                continue
+            sc = dists[when]
             if r.marketType == "spreads":
                 # outcome '1' = OddsPapi participant1 with handicap `line`; '2' = participant2 with -line
                 op_p1_side = r.side_idx == 0
@@ -161,7 +175,9 @@ def main() -> None:
                 kind = "total_over" if over else "total_under"
             pl = max(1 - pw - pp, 0.0)
             res = 1 if act > 0 else (0 if act == 0 else -1)
-            for when in ("open", "close"):
+            if when == "open" and not r.open_ok:
+                continue
+            if True:
                 o = getattr(r, f"{when}_price")
                 rows.append({"fixtureId": fid, "tournament": r.tournament, "unit": fmt.unit,
                              "book": r.book, "marketType": r.marketType, "kind": kind, "line": line,

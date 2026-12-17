@@ -32,17 +32,17 @@ Joined fixtures: 468; derivative prices (close): 9790 (bet365: 7250, draftkings:
 
 ## Model picks (one row per book line and side with EV above the threshold)
 
-| price   |   ev_threshold |   bets |   fixtures |   mean_ev |    roi |   win_rate_ex_push |
-|:--------|---------------:|-------:|-----------:|----------:|-------:|-------------------:|
-| open    |           0    |    945 |        286 |    0.2262 | 0.2268 |             0.5058 |
-| open    |           0.03 |    618 |        219 |    0.3394 | 0.3287 |             0.4806 |
-| open    |           0.06 |    422 |        167 |    0.4765 | 0.4214 |             0.4645 |
-| open    |           0.1  |    302 |        130 |    0.6344 | 0.5575 |             0.4868 |
-| close   |           0    |    743 |        240 |    0.0863 | 0.0989 |             0.502  |
-| close   |           0.03 |    463 |        170 |    0.1308 | 0.0974 |             0.4471 |
-| close   |           0.06 |    310 |        123 |    0.1733 | 0.1049 |             0.4323 |
-| close   |           0.1  |    204 |         88 |    0.2228 | 0.1472 |             0.4265 |
+| price   |   ev_threshold |   bets |   fixtures |   mean_ev |     roi |   win_rate_ex_push |
+|:--------|---------------:|-------:|-----------:|----------:|--------:|-------------------:|
+| open    |           0    |    439 |        171 |    0.0584 |  0.0383 |             0.4806 |
+| open    |           0.03 |    250 |        105 |    0.0935 | -0.0706 |             0.416  |
+| open    |           0.06 |    149 |         70 |    0.1269 | -0.187  |             0.3557 |
+| open    |           0.1  |     77 |         41 |    0.1749 | -0.3468 |             0.2857 |
+| close   |           0    |    743 |        240 |    0.0863 |  0.0989 |             0.502  |
+| close   |           0.03 |    463 |        170 |    0.1308 |  0.0974 |             0.4471 |
+| close   |           0.06 |    310 |        123 |    0.1733 |  0.1049 |             0.4323 |
+| close   |           0.1  |    204 |         88 |    0.2228 |  0.1472 |             0.4265 |
 
 ## Line movement on the model's +3% EV picks at the open
 
-618 picks; the book's probability for the picked side rose by +0.047 on average from open to close; it moved towards the model on 63% and away on 15% (unchanged 22%).
+250 picks; the book's probability for the picked side rose by -0.011 on average from open to close; it moved towards the model on 22% and away on 39% (unchanged 39%).

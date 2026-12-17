@@ -160,7 +160,9 @@ def main() -> None:
                         "market": r.marketType, "line": r.line, "side": side, "price": r.price,
                         "fair_p": pw / (pw + pl) if pw + pl else np.nan,
                         "ev": pw * (r.price - 1) - pl, "unit": unit,
-                        "backtested": unit == fmt.unit})
+                        # recommended only where the backtest shows the pinned model beating
+                        # the books' closing prices: legs-format matches (handicaps, totals)
+                        "backtested": (unit == fmt.unit) and fmt.unit == "legs"})
         for r in g[g.marketId == 193].itertuples():
             q = [o180["most_a"], o180["most_tie"], o180["most_b"]][r.side_idx]
             out.append({"fixtureId": fid, "start": start, "p1": p1, "p2": p2, "book": r.book,
@@ -174,11 +176,17 @@ def main() -> None:
     b.to_csv(REP / f"board_{ts}.csv", index=False)
     top = b[(b.book != "model") & (b.ev > 0.03) & b.backtested.fillna(False).astype(bool)]
     top = top.sort_values("ev", ascending=False)
+    watch = b[(b.book != "model") & (b.ev > 0.03) & ~b.backtested.fillna(False).astype(bool)
+              & (b.market != "most_180s")].sort_values("ev", ascending=False).head(15)
+    cols = ["start", "p1", "p2", "book", "side", "price", "fair_p", "ev"]
     lines = [f"# Board {ts} (tournament {a.tournament})\n",
              f"{b.fixtureId.nunique()} upcoming matches; {len(b[b.book != 'model'])} book prices.\n",
-             "Lines with model EV above 3% (backtested line types only):\n",
-             top[["start", "p1", "p2", "book", "side", "price", "fair_p", "ev"]].round(3).to_markdown(index=False)
-             if len(top) else "_none_"]
+             "## Recommended: legs-format handicaps and totals with model EV above 3%\n",
+             "(the line types where the market-pinned model beat the books' closing prices in "
+             "the 2026 backtest)\n",
+             top[cols].to_markdown(index=False) if len(top) else "_none_",
+             "\n## Watch only: sets-format lines (model was less accurate than bet365 here)\n",
+             watch[cols].to_markdown(index=False) if len(watch) else "_none_"]
     (REP / "board_latest.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
