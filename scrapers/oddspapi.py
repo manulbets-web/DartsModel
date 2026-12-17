@@ -244,9 +244,36 @@ def history(a: Api, max_minutes: float, books: str = BOOKS, include_floor: bool 
     print(n, "fixtures fetched this run", flush=True)
 
 
+def results_probe(a: Api) -> None:
+    """3 quota requests: /settlements and /scores for the latest finished fixture with
+    odds, and an unfiltered /fixtures window (does it return finished and upcoming?)."""
+    fx = [f for f in csv.DictReader(open(OUT / "fixtures.csv"))
+          if not SKIP_TOURNAMENT.search(f["tournamentName"] or "")]
+    fid = fx[-1]["fixtureId"]
+    out = {"fixtureId": fid}
+    for path in ("/settlements", "/scores"):
+        try:
+            out[path] = a.get(path, fixtureId=fid)
+        except RuntimeError as e:
+            out[path] = {"error": str(e)[:300]}
+    now = dt.datetime.now(dt.timezone.utc)
+    try:
+        w = a.get("/fixtures", sportId=DARTS, **{
+            "from": (now - dt.timedelta(hours=14)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "to": (now + dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")})
+        out["/fixtures window"] = {"n": len(w), "status": sorted({(f.get("statusId"), f.get("statusName"))
+                                                                  for f in w}, key=str),
+                                   "sample": w[:3]}
+    except RuntimeError as e:
+        out["/fixtures window"] = {"error": str(e)[:300]}
+    (OUT / "results_probe.json").write_text(json.dumps(out, indent=1)[:400_000])
+    (OUT / "account.json").write_text(json.dumps(account_summary(a), indent=1))
+    print(json.dumps(out)[:3000])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["probe", "fixtures", "history"])
+    ap.add_argument("cmd", choices=["probe", "fixtures", "history", "results-probe"])
     ap.add_argument("--max-minutes", type=float, default=55)
     ap.add_argument("--no-floor", action="store_true")
     ap.add_argument("--only-gradable", action="store_true")
@@ -254,6 +281,8 @@ def main() -> None:
     api = Api()
     if a.cmd == "probe":
         probe(api)
+    elif a.cmd == "results-probe":
+        results_probe(api)
     elif a.cmd == "fixtures":
         fixtures(api)
     else:
