@@ -1,0 +1,69 @@
+start,end,event,kind,where,tz,sessions,times,format,format_rule,model,source
+2026-12-17,2026-12-19,World Championship: Round 1,wc,"Alexandra Palace, London",Europe/London,"*=12:30,19:00",confirmed,bo5 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2026-12-20,2026-12-23,World Championship: Round 2,wc,"Alexandra Palace, London",Europe/London,"*=12:30,19:00",confirmed,bo5 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2026-12-27,2026-12-29,World Championship: Round 3,wc,"Alexandra Palace, London",Europe/London,"*=12:30,19:00",confirmed,bo7 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2026-12-29,2026-12-30,World Championship: Round 4,wc,"Alexandra Palace, London",Europe/London,"0=19:00;1=12:30,19:00",confirmed,bo7 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2027-01-01,2027-01-01,World Championship: Quarter-finals,wc,"Alexandra Palace, London",Europe/London,"*=12:30,19:00",confirmed,bo9 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2027-01-02,2027-01-02,World Championship: Semi-finals,wc,"Alexandra Palace, London",Europe/London,"*=19:30",confirmed,bo11 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2027-01-03,2027-01-03,World Championship: Final,wc,"Alexandra Palace, London",Europe/London,"*=20:00",confirmed,bo13 sets,wc,watch,bet365 News daily schedule (30 Nov 2026)
+2027-01-14,2027-01-15,Bahrain Darts Masters (World Series),worldseries,Bahrain,Asia/Bahrain,,tbc,bo11-15 legs,worldseries,log,News of Bahrain / GDN (Oct 2026)
+2027-01-22,2027-01-23,Dubai Darts Masters (World Series),worldseries,"Coca-Cola Arena, Dubai",Asia/Dubai,,tbc,bo11-15 legs,worldseries,log,Platinumlist ticket listing
+2027-01-27,2027-01-31,World Masters,masters,"Arena MK, Milton Keynes",Europe/London,"0=12:00;1=19:00;2=19:00;3=13:00,19:00;4=13:00,19:00",pattern,sets of 3 legs,none,sets,PDC 2027 calendar (Sky Sports)
+2027-02-04,2027-02-04,Premier League Night 1,premier,"OVO Hydro, Glasgow",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-02-08,2027-02-09,Players Championship 1-2,protour,Milton Keynes,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-02-11,2027-02-11,Premier League Night 2,premier,"Uber Arena, Berlin",Europe/Berlin,"*=20:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-02-12,2027-02-14,European Tour 1,eurotour,Kiel,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-02-16,2027-02-17,Players Championship 3-4,protour,Wigan,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-02-18,2027-02-18,Premier League Night 3,premier,"Utilita Arena, Newcastle",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-02-19,2027-02-21,European Tour 2,eurotour,Krakow,Europe/Warsaw,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-02-23,2027-02-24,Players Championship 5-6,protour,Wigan,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-02-25,2027-02-25,Premier League Night 4,premier,"The O2 Belfast, Belfast",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-02-26,2027-02-28,European Tour 3,eurotour,Riesa,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-03-04,2027-03-04,Premier League Night 5,premier,"Utilita Arena, Cardiff",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-03-05,2027-03-07,UK Open,ukopen,"Butlin's, Minehead",Europe/London,,tbc,bo11-21 legs,manual,manual,Sky Sports 2027 schedule
+2027-03-11,2027-03-11,Premier League Night 6,premier,"Motorpoint Arena, Nottingham",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-03-15,2027-03-16,Players Championship 7-8,protour,Leicester,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-03-18,2027-03-18,Premier League Night 7,premier,"3Arena, Dublin",Europe/Dublin,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-03-19,2027-03-21,European Tour 4,eurotour,"Liévin, France",Europe/Paris,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-03-25,2027-03-25,Premier League Night 8,premier,"AFAS Dome, Antwerp",Europe/Brussels,"*=20:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-03-27,2027-03-29,European Tour 5,eurotour,Munich,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-04-01,2027-04-01,Premier League Night 9,premier,"Brighton Centre, Brighton",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-04-02,2027-04-04,European Tour 6,eurotour,Sindelfingen,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-04-08,2027-04-08,Premier League Night 10,premier,"AO Arena, Manchester",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-04-12,2027-04-13,Players Championship 9-10,protour,Wigan,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-04-15,2027-04-15,Premier League Night 11,premier,"Rotterdam Ahoy, Rotterdam",Europe/Amsterdam,"*=20:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-04-16,2027-04-18,European Tour 7,eurotour,Göttingen,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-04-20,2027-04-21,Players Championship 11-12,protour,Leicester,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-04-22,2027-04-22,Premier League Night 12,premier,"M&S Bank Arena, Liverpool",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-04-29,2027-04-29,Premier League Night 13,premier,"Utilita Arena, Birmingham",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-05-03,2027-05-04,Players Championship 13-14,protour,Hildesheim,Europe/Berlin,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-05-06,2027-05-06,Premier League Night 14,premier,"First Direct Arena, Leeds",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-05-07,2027-05-09,European Tour 8,eurotour,Graz,Europe/Vienna,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-05-13,2027-05-13,Premier League Night 15,premier,"P&J Live, Aberdeen",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-05-17,2027-05-18,Players Championship 15-16,protour,Hildesheim,Europe/Berlin,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-05-20,2027-05-20,Premier League Night 16,premier,"Utilita Arena, Sheffield",Europe/London,"*=19:00",pattern,bo11 legs,legs6,log,Flashscore / Sky Sports (Sep 2026)
+2027-05-21,2027-05-23,European Tour 9,eurotour,Prague,Europe/Prague,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-05-27,2027-05-27,Premier League Finals Night,premier,"The O2, London",Europe/London,"*=19:00",pattern,bo19-21 legs,pl_finals,log,Flashscore / Sky Sports (Sep 2026)
+2027-05-31,2027-06-01,Players Championship 17-18,protour,Wigan,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-06-10,2027-06-13,World Cup of Darts,worldcup,Frankfurt,Europe/Berlin,,tbc,pairs,none,none,PDC 2027 calendar (Sky Sports)
+2027-06-15,2027-06-16,Players Championship 19-20,protour,Hildesheim,Europe/Berlin,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-06-18,2027-06-20,European Open (new),euro_open,Salzburg,Europe/Vienna,,tbc,TBC,none,none,PDC 2027 calendar (Sky Sports)
+2027-07-05,2027-07-06,Players Championship 21-22,protour,Leicester,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-07-09,2027-07-11,European Tour 10,eurotour,Leverkusen,Europe/Berlin,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-07-17,2027-07-25,World Matchplay,matchplay,"Winter Gardens, Blackpool",Europe/London,,tbc,bo19-35 legs,manual,manual,PDC 2027 calendar (Sky Sports)
+2027-07-27,2027-07-28,Players Championship 23-24,protour,Hildesheim,Europe/Berlin,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-08-24,2027-08-25,Players Championship 25-26,protour,Leicester,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-08-27,2027-08-29,European Tour 11,eurotour,Bratislava,Europe/Bratislava,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-09-03,2027-09-05,European Tour 12,eurotour,Ghent,Europe/Brussels,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-09-07,2027-09-08,Players Championship 27-28,protour,Leicester,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-09-10,2027-09-12,European Tour 13,eurotour,Basel,Europe/Zurich,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-09-16,2027-09-19,World Series of Darts Finals,wsfinals,Amsterdam,Europe/Amsterdam,,tbc,legs,manual,manual,Sky Sports 2027 schedule
+2027-09-21,2027-09-22,Players Championship 29-30,protour,Den Bosch,Europe/Amsterdam,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-09-27,2027-10-03,World Grand Prix,grandprix,"Mattioli Arena, Leicester",Europe/London,,tbc,sets (double in),none,sets,PDC 2027 calendar (Sky Sports)
+2027-10-05,2027-10-06,Players Championship 31-32,protour,Wigan,Europe/London,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-10-08,2027-10-10,European Tour 14,eurotour,Budapest,Europe/Budapest,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-10-15,2027-10-17,European Tour 15,eurotour,Maastricht,Europe/Amsterdam,"*=13:00,19:00;L=12:00,18:00",pattern,bo11-15 legs,eurotour,log,Sky Sports 2027 schedule
+2027-10-19,2027-10-20,Players Championship 33-34,protour,Maastricht,Europe/Amsterdam,,tbc,legs,none,none,Sky Sports 2027 schedule
+2027-10-26,2027-10-31,European Championship,euro_champ,Dortmund,Europe/Berlin,,tbc,legs,manual,manual,PDC 2027 calendar (Sky Sports)
+2027-11-06,2027-11-14,Grand Slam of Darts,grandslam,Wolverhampton,Europe/London,,tbc,legs,manual,manual,PDC 2027 calendar (Sky Sports)
+2027-11-26,2027-11-28,Players Championship Finals,pcf,"Butlin's, Minehead",Europe/London,,tbc,legs,manual,manual,PDC 2027 calendar (Sky Sports)

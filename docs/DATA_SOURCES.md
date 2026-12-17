@@ -61,7 +61,7 @@ Headline checks:
 
 ## OddsPapi details (free plan)
 
-* Quota: 250 requests a month (`/v4/account` shows usage; resets on the 1st).
+* Quota: 250 requests a month (`/v4/account` shows usage).
   `/fixtures`, `/markets`, `/tournaments`, `/odds-by-tournaments` cost 1 each;
   `/historical-odds` is free but needs 5 s between calls, takes at most 3
   bookmakers, works only on finished fixtures, and goes back to early 2026.
@@ -76,7 +76,16 @@ Headline checks:
 * Pinnacle has no darts history on OddsPapi; we pull bet365, FanDuel and the
   Betfair exchange. The live board also uses DraftKings.
 * Names come as "Surname, First"; the odds feed gives participant ids only,
-  so the board takes names from `/fixtures?tournamentId=`.
+  so the board takes names from `/fixtures` (a `from`/`to` window with no
+  status filter returns both upcoming and finished fixtures).
+* Results (checked Dec 2026, free plan): `/settlements?fixtureId=` gives each
+  outcome's result (WIN, LOSE, PUSH, HALFWIN, HALFLOSS, CANCELLED, UNDECIDED)
+  for every market, and `/scores?fixtureId=` gives the final score plus each
+  period (for a sets match, the legs of each set). Both cost 1 request per
+  fixture. `scripts/grade_picks.py` uses settlements, so picks are graded the
+  way the market itself settles. Probe output: `data/raw/oddspapi/results_probe.json`.
+* The monthly quota counts from the plan's start date (`valid_from` in
+  `/v4/account`), here the 16th.
 * 2026 coverage: 8,111 finished darts fixtures listed (5,037 MODUS, 1,389
   floor Players Championship, the rest TV, European Tour, Premier League,
   World Series and others).

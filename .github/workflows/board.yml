@@ -1,35 +1,62 @@
 name: board
-# Prices upcoming matches against current book lines (3 OddsPapi quota requests per run).
+# Grades logged picks, prices upcoming matches, logs new picks and refreshes the
+# README calendar. Runs only when started (no schedule): Actions -> board ->
+# Run workflow, or a push that changes jobs/board.trigger (its line 1 holds
+# extra arguments for scripts/board.py; blank = every calendar event in the
+# next 48 hours). Quota: 4 requests per board run plus 1 per newly finished
+# fixture with picks.
 on:
   push:
     paths: ["jobs/board.trigger"]
-  workflow_dispatch: {}
-  # Uncomment for twice-daily boards during an event (6 quota requests/day):
-  # schedule:
-  #   - cron: "41 10,17 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "board (grade, then price and log) or grade (grade only)"
+        default: "board"
+      args:
+        description: "extra arguments for scripts/board.py, e.g. --format 19 legs"
+        default: ""
 permissions:
   contents: write
 concurrency: {group: board, cancel-in-progress: false}
 jobs:
   board:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - name: board
+      - name: grade logged picks
+        continue-on-error: true
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
-        run: python scripts/board.py $(head -1 jobs/board.trigger)
+        run: python scripts/grade_picks.py
+      - name: board
+        if: github.event.inputs.mode != 'grade'
+        continue-on-error: true
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          ARGS_IN: ${{ github.event.inputs.args }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          ARGS="$ARGS_IN"
+          if [ "$EVENT" = "push" ]; then ARGS="$(head -1 jobs/board.trigger)"; fi
+          python scripts/board.py $ARGS
+      - name: report and calendar
+        if: always()
+        run: |
+          python scripts/grade_picks.py --report-only
+          python scripts/render_calendar.py
       - name: commit
         if: always()
         run: |
           git config user.name "darts-bot"
           git config user.email "darts-bot@users.noreply.github.com"
-          mkdir -p reports/board && touch reports/board/.keep
-          git add reports/board
+          mkdir -p reports/board logs && touch reports/board/.keep
+          git add reports/board reports/paper_trading.md README.md
+          [ -f logs/picks.csv ] && git add logs/picks.csv
           git commit -m "board $(date -u +%FT%TZ)" || echo "nothing to commit"
           git pull --rebase
           git push
