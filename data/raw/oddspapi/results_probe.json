@@ -1,0 +1,1075 @@
+{
+ "fixtureId": "id1900061677222382",
+ "/settlements": {
+  "fixtureId": "id1900061677222382",
+  "markets": {
+   "191": {
+    "outcomes": {
+     "191": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "192": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "193": {
+    "outcomes": {
+     "193": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "194": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "195": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "196": {
+    "outcomes": {
+     "196": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "197": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "198": {
+    "outcomes": {
+     "198": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "199": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1910": {
+    "outcomes": {
+     "1910": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1911": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1912": {
+    "outcomes": {
+     "1912": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1913": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1914": {
+    "outcomes": {
+     "1914": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1915": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1916": {
+    "outcomes": {
+     "1916": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1917": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1918": {
+    "outcomes": {
+     "1918": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1919": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1920": {
+    "outcomes": {
+     "1920": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1921": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1922": {
+    "outcomes": {
+     "1922": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1923": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1924": {
+    "outcomes": {
+     "1924": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1925": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1926": {
+    "outcomes": {
+     "1926": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1927": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1928": {
+    "outcomes": {
+     "1928": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1929": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1930": {
+    "outcomes": {
+     "1930": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1931": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1932": {
+    "outcomes": {
+     "1932": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1933": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1934": {
+    "outcomes": {
+     "1934": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1935": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1936": {
+    "outcomes": {
+     "1936": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1937": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1938": {
+    "outcomes": {
+     "1938": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1939": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1940": {
+    "outcomes": {
+     "1940": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1941": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1942": {
+    "outcomes": {
+     "1942": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1943": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1944": {
+    "outcomes": {
+     "1944": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1945": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1946": {
+    "outcomes": {
+     "1946": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1947": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1948": {
+    "outcomes": {
+     "1948": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1949": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1950": {
+    "outcomes": {
+     "1950": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1951": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1952": {
+    "outcomes": {
+     "1952": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1953": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1954": {
+    "outcomes": {
+     "1954": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1955": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1956": {
+    "outcomes": {
+     "1956": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1957": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1958": {
+    "outcomes": {
+     "1958": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1959": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1960": {
+    "outcomes": {
+     "1960": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     },
+     "1961": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     }
+    }
+   },
+   "1962": {
+    "outcomes": {
+     "1962": {
+      "players": {
+       "0": {
+        "result": "PUSH"
+       }
+      }
+     },
+     "1963": {
+      "players": {
+       "0": {
+        "result": "PUSH"
+       }
+      }
+     }
+    }
+   },
+   "1964": {
+    "outcomes": {
+     "1964": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1965": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1966": {
+    "outcomes": {
+     "1966": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1967": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1968": {
+    "outcomes": {
+     "1968": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1969": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1970": {
+    "outcomes": {
+     "1970": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1971": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1972": {
+    "outcomes": {
+     "1972": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1973": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1974": {
+    "outcomes": {
+     "1974": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1975": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1976": {
+    "outcomes": {
+     "1976": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1977": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1978": {
+    "outcomes": {
+     "1978": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1979": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1980": {
+    "outcomes": {
+     "1980": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1981": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1982": {
+    "outcomes": {
+     "1982": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1983": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1984": {
+    "outcomes": {
+     "1984": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1985": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1986": {
+    "outcomes": {
+     "1986": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1987": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1988": {
+    "outcomes": {
+     "1988": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1989": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1990": {
+    "outcomes": {
+     "1990": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1991": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1992": {
+    "outcomes": {
+     "1992": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1993": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1994": {
+    "outcomes": {
+     "1994": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1995": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1996": {
+    "outcomes": {
+     "1996": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1997": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "1998": {
+    "outcomes": {
+     "1998": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "1999": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   },
+   "19100": {
+    "outcomes": {
+     "19100": {
+      "players": {
+       "0": {
+        "result": "WIN"
+       }
+      }
+     },
+     "19101": {
+      "players": {
+       "0": {
+        "result": "LOSE"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "/scores": {
+  "fixtureId": "id1900061677222382",
+  "scores": {
+   "periods": {
+    "p1": {
+     "participant1Score": 3,
+     "participant2Score": 0,
+     "updatedAt": "2026-12-16T21:13:04.287163+00:00",
+     "startedAt": null
+    },
+    "p2": {
+     "participant1Score": 3,
+     "participant2Score": 2,
+     "updatedAt": "2026-12-16T21:26:22.327448+00:00",
+     "startedAt": null
+    },
+    "p3": {
+     "participant1Score": 3,
+     "participant2Score": 0,
+     "updatedAt": "2026-12-16T21:35:08.567955+00:00",
+     "startedAt": null
+    },
+    "result": {
+     "participant1Score": 3,
+     "participant2Score": 0,
+     "updatedAt": "2026-12-16T21:35:08.567955+00:00",
+     "startedAt": null
+    }
+   }
+  }
+ },
+ "/fixtures window": {
+  "n": 79,
+  "status": [
+   [
+    0,
+    "Upcoming"
+   ],
+   [
+    2,
+    "Finished"
+   ]
+  ],
+  "sample": [
+   {
+    "fixtureId": "id1903399477708966",
+    "participant1Id": 862095,
+    "participant2Id": 1137351,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 2,
+    "hasOdds": false,
+    "startTime": "2026-12-16T12:35:00.000Z",
+    "trueStartTime": "2026-12-16T12:35:43.000Z",
+    "trueEndTime": "2026-12-16T12:51:02.000Z",
+    "updatedAt": "2026-12-16T12:51:04.030Z",
+    "externalProviders": {
+     "betradarId": 77708966,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21277753,
+     "txoddsId": null,
+     "sofascoreId": 17753273,
+     "betgeniusId": 14816217,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Finished",
+    "participant1Name": "Hyde, Lorraine",
+    "participant1ShortName": "Hyde, Lorraine",
+    "participant1Abbr": "HYD",
+    "participant2Name": "Viinikainen, Kirsi",
+    "participant2ShortName": "Viinikainen, Kirsi",
+    "participant2Abbr": "VII",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222484",
+    "participant1Id": 761300,
+    "participant2Id": 39330,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 2,
+    "hasOdds": false,
+    "startTime": "2026-12-16T12:50:00.000Z",
+    "trueStartTime": "2026-12-16T12:48:42.000Z",
+    "trueEndTime": "2026-12-16T13:37:49.000Z",
+    "updatedAt": "2026-12-16T13:37:51.213Z",
+    "externalProviders": {
+     "betradarId": 77222484,
+     "mollybetId": "2026-12-16,10037653,10059064",
+     "opticoddsId": "202612162EEBA26A",
+     "lsportsId": 21103098,
+     "txoddsId": null,
+     "sofascoreId": 17642437,
+     "betgeniusId": 14764010,
+     "flashscoreId": "zkfQEpqn",
+     "pinnacleId": 1642177797,
+     "oddinId": null
+    },
+    "statusName": "Finished",
+    "participant1Name": "Bialecki, Sebastian",
+    "participant1ShortName": "Bialecki, Sebastian",
+    "participant1Abbr": "BIA",
+    "participant2Name": "Perez, Christian",
+    "participant2ShortName": "Perez, Christian",
+    "participant2Abbr": "PER",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477708968",
+    "participant1Id": 443390,
+    "participant2Id": 1303254,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 2,
+    "hasOdds": false,
+    "startTime": "2026-12-16T12:55:00.000Z",
+    "trueStartTime": "2026-12-16T12:56:02.000Z",
+    "trueEndTime": "2026-12-16T13:06:35.000Z",
+    "updatedAt": "2026-12-16T13:06:36.575Z",
+    "externalProviders": {
+     "betradarId": 77708968,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21277350,
+     "txoddsId": null,
+     "sofascoreId": 17753274,
+     "betgeniusId": 14816218,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Finished",
+    "participant1Name": "O'Sullivan, Rhian",
+    "participant1ShortName": "O'Sullivan, Rhian",
+    "participant1Abbr": "O'S",
+    "participant2Name": "Feiertag, Tracy",
+    "participant2ShortName": "Feiertag, Tracy",
+    "participant2Abbr": "FEI",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   }
+  ]
+ }
+}
