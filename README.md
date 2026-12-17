@@ -26,6 +26,9 @@ three-dart averages ─► player ratings ─► leg race (visits to finish)
 | `scripts/derivative_check.py` | are totals and handicaps calibrated, not just the winner? |
 | `scripts/consistency.py` | cross-source consistency report |
 | `scripts/price_match.py` | price the full market board for one match (optionally blended with market odds) |
+| `scrapers/oddspapi.py` | OddsPapi: darts fixtures and per-book odds history (bet365, FanDuel, DraftKings), reduced to open/close per line |
+| `scripts/derivatives_vs_books.py`, `scripts/derivatives_stats.py` | book handicap/total lines vs the pinned model vs results, with clustered significance tests |
+| `scripts/board.py` | live board: upcoming matches' book lines vs the model (`.github/workflows/board.yml`, 4 quota requests per run) |
 | `docs/` | data sources, market hierarchy, model design, results |
 | `reports/` | generated backtest and bias output |
 | `.github/workflows/` | `scrape.yml` (data), `probe.yml` (source reachability) |
@@ -53,10 +56,19 @@ See `docs/RESULTS.md`. In short: calibrated out of sample (log loss 0.612 on
 4,339 matches since 2023); the book close is sharper on the winner (0.595 vs
 0.607); with the moneyline pinned to the close, handicaps and totals are
 calibrated to within sampling error; big favourites (80-90%) look overpriced
-in closing lines.
+in closing lines. Against bet365, DraftKings and FanDuel closing handicap
+lines (2026), the market-pinned model is significantly more accurate in
+legs formats but not in sets formats; picks are positive but not yet
+significant (section 6 of RESULTS).
 
-## Optional: OddsPapi
+## OddsPapi
 
-Per-book odds timelines (opening to closing, including handicaps, total legs
-and most 180s) need a free OddsPapi key. Add it as the repository secret
-`ODDSPAPI_API_KEY`; the scraper for it is the next piece to add.
+The key lives in the repository secret `ODDSPAPI_API_KEY` and is only passed
+to workflows by environment. Free plan: 250 quota requests a month;
+historical odds are free but 5 s apart. Workflows:
+
+* `oddspapi.yml`: line 1 of `jobs/oddspapi.trigger` is the command
+  (`fixtures`, `history --no-floor --only-gradable`), line 2 the minute budget.
+  History resumes where it stopped (`data/raw/oddspapi/history_done.csv`).
+* `board.yml`: prices upcoming matches; uncomment its schedule for twice-daily
+  boards during an event. It recommends legs-format lines only.

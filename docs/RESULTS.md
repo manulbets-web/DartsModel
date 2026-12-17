@@ -126,14 +126,79 @@ median overround 5.3%. Full tables: `reports/bias.md`.
   measurable bias as favourites or as underdogs.
 * First-listed player: -0.9 points (z = -1.3), nothing.
 
-## 6. What this means for betting
+## 6. Book derivative lines vs the model (OddsPapi, Mar-Dec 2026)
+
+`scripts/derivatives_vs_books.py` and `scripts/derivatives_stats.py`;
+tables in `reports/derivatives_vs_books.md` and `reports/derivatives_stats.md`.
+
+Data: bet365, DraftKings and FanDuel opening and closing prices for every
+handicap and total line on 922 PDC fixtures (TV events, European Tour, World
+Series, World Championship), 771 of which join a graded Wikipedia result;
+11,110 closing line-sides. Cleaning that mattered:
+
+* OddsPapi files set and leg lines under the same "Leg Handicap" / "Total
+  Legs" markets; FanDuel's lines in sets matches are legs, bet365's are sets.
+  Leg lines in sets matches cannot be graded (Wikipedia has set scores) and
+  are dropped.
+* Some "pairs" are not complementary: bet365's two "win 6-0" bets appear as
+  the two sides of a -5.5 handicap; FanDuel files something as "total legs
+  4.0" in first-to-6 matches. Only genuine two-way pairs (implied sum 0.98 to
+  1.30, both at open and at close) and lines inside the possible score range
+  are kept. Before this, picks showed impossible returns (+80% to +300%).
+* Opening prices are compared with the model pinned to the *opening*
+  moneyline; pinning to the closing moneyline leaked information and made the
+  model look like it predicted line moves (79%) when it does not (52%).
+
+**Accuracy at the close** (model pinned to the closing moneyline, 80% market
+/ 20% model, vs the book's own closing price on the same line; gain = Brier
+book - Brier model, fixture-clustered bootstrap):
+
+| book, market (legs format) | lines | gain | 90% CI | P(gain <= 0) |
+|---|---|---|---|---|
+| bet365 handicaps | 4,020 | +0.0028 | +0.0012 to +0.0045 | 0.002 |
+| bet365 totals | 3,254 | +0.0014 | +0.0005 to +0.0025 | 0.004 |
+| DraftKings handicaps | 654 | +0.0060 | +0.0015 to +0.0103 | 0.015 |
+| FanDuel handicaps | 1,136 | +0.0051 | +0.0006 to +0.0096 | 0.035 |
+| DraftKings totals | 1,256 | -0.0001 | -0.0017 to +0.0015 | 0.52 |
+| bet365 handicaps, **sets** (World Ch.) | 428 | -0.0041 | -0.0091 to +0.0005 | 0.93 |
+
+So in legs formats the model prices handicaps (and bet365 totals) more
+accurately than the books do, by a small margin; in sets matches it does not.
+Calibration: the model is within one standard error on every side and line
+type; books slightly underprice the side receiving legs on alternate
+handicaps (75.4% priced, 76.3% won, z = 1.8).
+
+**Returns** (one unit per line-side with model EV above the threshold):
+
+| bet at | subset | EV > | bets | fixtures | ROI | 90% CI | P(ROI <= 0) |
+|---|---|---|---|---|---|---|---|
+| close | legs format | 3% | 460 | 180 | +11.1% | -7.0% to +28.6% | 0.16 |
+| close | legs, alternate lines | 3% | 284 | 123 | +17.4% | -6.8% to +44.1% | 0.13 |
+| close | legs, main lines | 3% | 176 | 112 | +0.9% | -15.7% to +16.7% | 0.46 |
+| close | sets format | 3% | 49 | 27 | -26.7% | -58.3% to +9.1% | 0.90 |
+| open | legs format | 3% | 218 | 90 | -1.0% | -24.2% to +22.8% | 0.53 |
+| open | sets format | 3% | 50 | 26 | -57.5% | -74.8% to -35.9% | 1.00 |
+
+**Line movement** (open-pinned model gap of more than 2 points vs the open
+to close move): no general signal (52% of fixtures towards the model, 90% CI
+48-56%; correlation 0.03). bet365 lines did drift towards the model (61%, CI
+56-67%), FanDuel's away from it (33%, CI 28-38%).
+
+## 7. What this means for betting
 
 1. The moneyline is efficient at the close; the model is a ruler check, not
-   the edge. Use the sharp close (or Kalshi when liquid) as the parent price.
-2. The edge candidates are (a) derivatives (handicaps, totals, correct score,
-   180s) that books price off their own heuristics, which the pinned model
-   now prices coherently, and (b) the 80-90% favourite zone and early Kalshi
-   prices. Both need forward collection: OddsPapi for book derivative
-   history, the Kalshi order-book schedule for opening liquidity.
-3. Before staking on 180s markets, replace the 180-rate prior with player
-   180 rates (Darts Orakel licence or OddsPapi most-180s history).
+   the edge. Use the market close as the parent price.
+2. Derivatives in **legs formats** (European Tour, Premier League, Matchplay,
+   Grand Slam, Players Championship Finals): the pinned model is measurably
+   more accurate than bet365, DraftKings and FanDuel on handicaps. The best
+   candidate is bet365 alternate handicaps near the start (+17% in the
+   backtest, not yet significant). Paper-trade this forward before staking.
+3. **Sets formats (World Championship, Grand Prix):** no edge; the model was
+   less accurate than bet365 and its picks lost. Don't bet its World
+   Championship handicap or total "edges", including large underdog +2.5
+   sets prices against heavy favourites.
+4. Opening derivative prices: no edge once stale or mismatched quotes are
+   removed; large model-book gaps at the open are mostly model error.
+5. Before staking on 180s markets, replace the 180-rate prior with player
+   180 rates; OddsPapi has most-180s prices but not the 180 counts needed to
+   grade them.
