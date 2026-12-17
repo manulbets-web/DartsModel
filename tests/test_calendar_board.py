@@ -122,14 +122,34 @@ def test_grade_rows():
     rows = pd.DataFrame({"book": ["bet365"] * 4, "outcomeId": [10, 11, 20, 30], "price": [2.0, 1.9, 2.2, 1.8],
                          "result": None, "pnl": None, "graded_at": None, "close_price": None,
                          "close_fair_p": None, "clv": None, "ev_close": None})
-    res = {10: "WIN", 11: "LOSE", 20: "PUSH", 30: "UNDECIDED"}
+    res = {0: "WIN", 1: "LOSE", 2: "PUSH", 3: None}
     closes = {("bet365", 10): 1.8, ("bet365", 11): 2.0}
     out = G.grade_rows(rows, res, closes, {10: 11, 11: 10}, "now")
     assert out.pnl.tolist()[:3] == [1.0, -1.0, 0.0]
-    assert pd.isna(out.result.iloc[3])                   # undecided waits
+    assert pd.isna(out.result.iloc[3])                   # unfinished waits
     assert out.clv.iloc[0] == pytest.approx(2.0 / 1.8 - 1, abs=1e-4)
     fair = (1 / 1.8) / (1 / 1.8 + 1 / 2.0)
     assert out.ev_close.iloc[0] == pytest.approx(fair * 2.0 - 1, abs=1e-4)
+
+
+def test_results_from_scores_in_each_unit():
+    # Humphries 3-0 Bates in sets, 9-2 in legs (sets 3-0, 3-2, 3-0)
+    s = {"scores": {"periods": {"p1": {"participant1Score": 3, "participant2Score": 0},
+                                "p2": {"participant1Score": 3, "participant2Score": 2},
+                                "p3": {"participant1Score": 3, "participant2Score": 0},
+                                "result": {"participant1Score": 3, "participant2Score": 0}}}}
+    final, legs = G.parse_scores(s)
+    assert final == (3, 0) and legs == (9, 2)
+    base = {"p1": "Humphries, Luke", "p2": "Bates, Owen", "format": "first to 3 sets"}
+    def r(side, unit, **kw):
+        return pd.Series({**base, "side": side, "unit": unit, "pick_side": None, "pick_line": None, **kw})
+    assert G.result_from_score(r("over 3.5 sets", "sets"), final, legs) == "LOSE"
+    assert G.result_from_score(r("over 10.5 legs", "legs"), final, legs) == "WIN"   # FanDuel leg line
+    assert G.result_from_score(r("Bates, Owen +2.5 sets", "sets"), final, legs) == "LOSE"
+    assert G.result_from_score(r("Bates, Owen +7.0 legs", "legs"), final, legs) == "PUSH"
+    assert G.result_from_score(r("x", "legs", pick_side="p1", pick_line=-6.5), final, legs) == "WIN"
+    # unfinished: nobody has reached 3 sets
+    assert G.result_from_score(r("over 3.5 sets", "sets"), (2, 1), (8, 5)) is None
 
 
 def test_settlement_parse():

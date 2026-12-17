@@ -82,8 +82,12 @@ Headline checks:
   outcome's result (WIN, LOSE, PUSH, HALFWIN, HALFLOSS, CANCELLED, UNDECIDED)
   for every market, and `/scores?fixtureId=` gives the final score plus each
   period (for a sets match, the legs of each set). Both cost 1 request per
-  fixture. `scripts/grade_picks.py` uses settlements, so picks are graded the
-  way the market itself settles. Probe output: `data/raw/oddspapi/results_probe.json`.
+  fixture. Settlements of "Total Legs" and "Leg Handicap" use the match's unit:
+  in a World Championship match won 3-0 in sets (9-2 in legs), "over 3.5" was
+  settled as a loss, i.e. on sets. That is right for bet365's set lines but
+  wrong for FanDuel's leg lines in the same match, so `scripts/grade_picks.py`
+  settles each pick from the score in its own unit and uses settlements only as
+  a fallback. Probe output: `data/raw/oddspapi/results_probe.json`.
 * The monthly quota counts from the plan's start date (`valid_from` in
   `/v4/account`), here the 16th.
 * 2026 coverage: 8,111 finished darts fixtures listed (5,037 MODUS, 1,389

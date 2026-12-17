@@ -119,12 +119,12 @@ the running record is in [`reports/paper_trading.md`](reports/paper_trading.md).
   model beat the books' closes in the 2026 backtest. Tier `watch` holds the
   rest (sets matches, rounds whose format could not be told) and is reported
   separately.
-* **How it grades:** after a match, OddsPapi's settlement of each outcome gives
-  the result (win, lose, push, half win/loss), and its odds history gives the
-  book's closing price, so each pick gets its profit and its closing-line
-  value. Settlements cost one quota request per fixture: `log` picks are
-  graded first, and `watch` picks only while more than 60 requests of the
-  month's 250 remain.
+* **How it grades:** after a match, OddsPapi's final score settles each pick
+  in its own unit (set lines and leg lines alike), and its odds history gives
+  the book's closing price, so each pick gets its profit and its closing-line
+  value. Scores cost one quota request per fixture: `log` picks are graded
+  first, and `watch` picks only while more than 60 requests of the month's 250
+  remain.
 * **Cost per run:** 4 quota requests for the board plus one per newly finished
   fixture with picks.
 

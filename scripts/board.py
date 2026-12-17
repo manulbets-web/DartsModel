@@ -56,7 +56,7 @@ MARKET_WEIGHT = 0.8
 EV_MIN = 0.03
 PICK_COLS = ["pick_id", "logged_at", "minutes_to_start", "fixtureId", "tournamentId", "tournament",
              "event", "start", "p1", "p2", "format", "book", "marketId", "outcomeId", "market", "line",
-             "side", "unit", "price", "fair_p", "ev", "tier",
+             "side", "pick_side", "pick_line", "unit", "price", "fair_p", "ev", "tier",
              "close_price", "close_fair_p", "clv", "ev_close", "result", "pnl", "graded_at"]
 
 
@@ -171,16 +171,19 @@ def price_lines(g: pd.DataFrame, fmt: Format, dist: dict, p1: str, p2: str) -> l
             pw = sum(p for (x, y), p in sc.items() if sgn * (x - y) + h > 0)
             pp = sum(p for (x, y), p in sc.items() if sgn * (x - y) + h == 0)
             side = f"{p1 if r.side_idx == 0 else p2} {h:+g} {unit}"
+            pick_side, pick_line = ("p1" if r.side_idx == 0 else "p2"), h
         else:
             over = r.side_idx == 0
             pw = sum(p for (x, y), p in sc.items() if ((x + y) > r.line) == over and (x + y) != r.line)
             pp = sum(p for (x, y), p in sc.items() if (x + y) == r.line)
             side = f"{'over' if over else 'under'} {r.line:g} {unit}"
+            pick_side, pick_line = ("over" if over else "under"), r.line
         pl = max(1 - pw - pp, 0)
         if pw < 1e-9 or pl < 1e-9:
             continue        # no possible score decides this line (e.g. "total legs 4.0" in a first to 6)
         out.append({"book": r.book, "marketId": r.marketId, "outcomeId": r.outcomeId,
-                    "market": r.marketType, "line": r.line, "side": side, "price": r.price,
+                    "market": r.marketType, "line": r.line, "side": side, "pick_side": pick_side,
+                    "pick_line": pick_line, "price": r.price,
                     "fair_p": pw / (pw + pl), "ev": pw * (r.price - 1) - pl, "unit": unit})
     return out
 
@@ -212,8 +215,29 @@ def log_picks(b: pd.DataFrame, now: pd.Timestamp, path: pathlib.Path = LOG) -> i
         if col not in c:
             c[col] = np.nan
     path.parent.mkdir(parents=True, exist_ok=True)
-    c[PICK_COLS].to_csv(path, mode="a", header=not path.exists(), index=False)
+    full = pd.concat([old.reindex(columns=PICK_COLS), c[PICK_COLS]], ignore_index=True) if len(old) else c[PICK_COLS]
+    full.to_csv(path, index=False)
     return len(c)
+
+
+def board_markdown(b: pd.DataFrame, ts: str, n_new: int) -> str:
+    b = b.copy()
+    b["start_et"] = pd.to_datetime(b.start, utc=True).dt.tz_convert("America/New_York").dt.strftime("%a %d %b %H:%M")
+    bt = b.backtested.fillna(False).astype(bool)
+    top = b[(b.book != "model") & (b.ev > EV_MIN) & bt].sort_values("ev", ascending=False)
+    watch = b[(b.book != "model") & (b.ev > EV_MIN) & ~bt & (b.market != "most_180s")] \
+        .sort_values("ev", ascending=False).head(15)
+    cols = ["start_et", "p1", "p2", "format", "book", "side", "price", "fair_p", "ev"]
+    lines = [f"# Board {ts}\n",
+             f"{b.fixtureId.nunique()} upcoming matches ({', '.join(sorted(b.tournament.unique()))}); "
+             f"{len(b[b.book != 'model'])} book prices; {n_new} new picks logged. Times are US Eastern.\n",
+             "## Log tier: legs-format handicaps and totals with model EV above 3%\n",
+             "(the line types where the market-pinned model beat the books' closing prices in "
+             "the 2026 backtest)\n",
+             top[cols].to_markdown(index=False, floatfmt=".3f") if len(top) else "_none_",
+             "\n## Watch only: sets matches and rounds whose format could not be told\n",
+             watch[cols].to_markdown(index=False, floatfmt=".3f") if len(watch) else "_none_"]
+    return "\n".join(lines) + "\n"
 
 
 def main() -> None:
@@ -298,24 +322,9 @@ def main() -> None:
     ts = now.strftime("%Y%m%dT%H%MZ")
     b.to_csv(REP / f"board_{ts}.csv", index=False)
     n_new = 0 if a.no_log else log_picks(b, now)
-    bt = b.backtested.fillna(False).astype(bool)
-    top = b[(b.book != "model") & (b.ev > EV_MIN) & bt].sort_values("ev", ascending=False)
-    watch = b[(b.book != "model") & (b.ev > EV_MIN) & ~bt & (b.market != "most_180s")] \
-        .sort_values("ev", ascending=False).head(15)
-    b["start_et"] = pd.to_datetime(b.start, utc=True).dt.tz_convert("America/New_York").dt.strftime("%a %d %b %H:%M")
-    top = top.assign(start_et=b.start_et); watch = watch.assign(start_et=b.start_et)
-    cols = ["start_et", "p1", "p2", "format", "book", "side", "price", "fair_p", "ev"]
-    lines = [f"# Board {ts}\n",
-             f"{b.fixtureId.nunique()} upcoming matches ({', '.join(sorted(b.tournament.unique()))}); "
-             f"{len(b[b.book != 'model'])} book prices; {n_new} new picks logged. Times are US Eastern.\n",
-             "## Log tier: legs-format handicaps and totals with model EV above 3%\n",
-             "(the line types where the market-pinned model beat the books' closing prices in "
-             "the 2026 backtest)\n",
-             top[cols].to_markdown(index=False, floatfmt=".3f") if len(top) else "_none_",
-             "\n## Watch only: sets matches and rounds whose format could not be told\n",
-             watch[cols].to_markdown(index=False, floatfmt=".3f") if len(watch) else "_none_"]
-    (REP / "board_latest.md").write_text("\n".join(lines) + "\n")
-    print("\n".join(lines))
+    text = board_markdown(b, ts, n_new)
+    (REP / "board_latest.md").write_text(text)
+    print(text)
 
 
 if __name__ == "__main__":

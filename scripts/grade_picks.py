@@ -1,8 +1,13 @@
 """Grade logged picks (logs/picks.csv) and write reports/paper_trading.md.
 
 For each fixture with ungraded picks that started at least 3 hours ago:
-  * /v4/settlements (1 quota request): how OddsPapi settled every outcome
-    (WIN, LOSE, PUSH, HALFWIN, HALFLOSS, CANCELLED; UNDECIDED waits for a later run)
+  * /v4/scores (1 quota request): the final score in the match's unit and, for
+    sets matches, the legs of each set. Each pick is settled from it in its own
+    unit. (OddsPapi's /v4/settlements settles "Leg Handicap" and "Total Legs" in
+    the match's unit, i.e. in sets at the World Championship, which is wrong for
+    FanDuel's leg-unit lines there; it is only a fallback when no score comes
+    back, and only for lines in the match's unit.) A score whose winner has not
+    reached the target is treated as unfinished and retried on a later run.
   * /v4/historical-odds (free, 5 s apart): each book's last pre-start price, so a
     pick gets its closing-line value and its EV at the no-vig closing price
 
@@ -17,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import sys
 
 import numpy as np
@@ -53,13 +59,59 @@ def parse_settlements(s: dict) -> dict[int, str]:
     return res
 
 
-def grade_rows(rows: pd.DataFrame, results: dict[int, str], closes: dict[tuple[str, int], float],
+def parse_scores(s: dict) -> tuple[tuple[int, int] | None, tuple[int, int] | None]:
+    """(final score in the match's unit, legs summed over periods) from /v4/scores."""
+    per = ((s.get("scores") or {}).get("periods") or {})
+    res = per.get("result")
+    if not res or res.get("participant1Score") is None:
+        return None, None
+    final = (int(res["participant1Score"]), int(res["participant2Score"]))
+    sets = [v for k, v in per.items() if k != "result" and v.get("participant1Score") is not None]
+    legs = (sum(int(v["participant1Score"]) for v in sets), sum(int(v["participant2Score"]) for v in sets)) \
+        if sets else None
+    return final, legs
+
+
+def pick_side_line(r) -> tuple[str | None, float | None]:
+    """(p1 | p2 | over | under, line from the backed side's view); parsed from the
+    side text for picks logged before those columns existed."""
+    if isinstance(r.get("pick_side"), str) and pd.notna(r.get("pick_line")):
+        return r["pick_side"], float(r["pick_line"])
+    m = re.match(r"^(over|under) ([\d.]+) ", str(r["side"]))
+    if m:
+        return m.group(1), float(m.group(2))
+    m = re.match(r"^(.*) ([+-][\d.]+) (?:sets|legs)$", str(r["side"]))
+    if m:
+        who = "p1" if m.group(1) == r["p1"] else "p2" if m.group(1) == r["p2"] else None
+        return who, float(m.group(2))
+    return None, None
+
+
+def result_from_score(r, final, legs) -> str | None:
+    """WIN / LOSE / PUSH for one pick, or None when the score cannot settle it."""
+    fm = re.match(r"first to (\d+) (sets|legs)", str(r["format"]))
+    if final is None or not fm:
+        return None
+    first_to, match_unit = int(fm.group(1)), fm.group(2)
+    if max(final) < first_to:
+        return None                                       # not finished
+    score = final if r["unit"] == match_unit else legs if r["unit"] == "legs" else None
+    side, line = pick_side_line(r)
+    if score is None or side is None:
+        return None
+    a, b = score
+    v = {"p1": a - b + line, "p2": b - a + line, "over": a + b - line, "under": line - a - b}[side]
+    return "WIN" if v > 0 else "LOSE" if v < 0 else "PUSH"
+
+
+def grade_rows(rows: pd.DataFrame, results: dict, closes: dict[tuple[str, int], float],
                partner: dict[int, int], when: str) -> pd.DataFrame:
-    """Fill result, pnl and closing-line columns for the picks of one fixture."""
+    """Fill result, pnl and closing-line columns for the picks of one fixture.
+    `results` maps each row's index to WIN / LOSE / PUSH / ...; rows missing wait."""
     rows = rows.copy()
     for i, r in rows.iterrows():
         oid = int(r.outcomeId)
-        res = results.get(oid)
+        res = results.get(i)
         if res is None or res not in PNL:
             continue
         price = float(r.price)
@@ -94,20 +146,27 @@ def grade(api: Api, picks: pd.DataFrame, max_settle: int, reserve: int, grace_h:
     used = 0
     for fid, o in order.iterrows():
         if used >= max_settle:
-            print("settlement cap reached"); break
+            print("per-run request cap reached"); break
         if not o.has_log and left - used <= reserve:
             print(f"quota reserve: {left - used} left, watch-tier picks wait"); break
+        rows = picks[picks.fixtureId == fid]
         try:
-            results = parse_settlements(api.get("/settlements", fixtureId=fid))
+            final, legs = parse_scores(api.get("/scores", fixtureId=fid))
+            used += 1
+            results = {i: result_from_score(r, final, legs) for i, r in rows.iterrows()}
+            if final is None:
+                # no score: fall back to settlements, for lines in the match's own unit only
+                st = parse_settlements(api.get("/settlements", fixtureId=fid))
+                used += 1
+                unit = rows["format"].str.extract(r"(sets|legs)$")[0]
+                results = {i: st.get(int(r.outcomeId)) for i, r in rows.iterrows() if r["unit"] == unit[i]}
         except RuntimeError as e:
-            print("settlements error:", str(e)[:200])
+            print("scores error:", str(e)[:200])
             if "quota" in str(e):
                 break
             continue
-        used += 1
-        rows = picks[picks.fixtureId == fid]
-        if not any(results.get(int(x)) in PNL for x in rows.outcomeId):
-            print(fid, "not settled yet"); continue
+        if not any(v in PNL for v in results.values()):
+            print(fid, "not finished yet"); continue
         closes = {}
         try:
             books = ",".join(sorted(rows.book.unique()))
@@ -117,9 +176,14 @@ def grade(api: Api, picks: pd.DataFrame, max_settle: int, reserve: int, grace_h:
                       for x in reduce_history(h, cutoff)}
         except RuntimeError as e:
             print("history error:", str(e)[:200])
-        picks.loc[rows.index] = grade_rows(rows, results, closes, partner, when)
-        print(fid, "graded", len(rows), "picks")
-    print(used, "settlement requests used;", left - used, "left this month")
+        g = grade_rows(rows, results, closes, partner, when)
+        # the match is over but the score cannot settle these (e.g. no set breakdown
+        # for a leg line): close them out instead of paying to retry every run
+        stuck = g.result.isna()
+        g.loc[stuck, ["result", "graded_at"]] = ["NO_SCORE", when]
+        picks.loc[rows.index] = g
+        print(fid, "graded", int((~stuck).sum()), "picks;", int(stuck.sum()), "without a usable score")
+    print(used, "quota requests used for results;", left - used, "left this month")
     return picks
 
 
@@ -133,9 +197,9 @@ def _boot_roi(g: pd.DataFrame, n: int = 2000, seed: int = 7) -> tuple[float, flo
 
 
 def summary_row(label: str, g: pd.DataFrame) -> dict:
-    d = g[g.graded_at.notna()]
+    d = g[g.graded_at.notna() & g.pnl.notna()]
     res = d.result.value_counts()
-    row = {"": label, "picks": len(g), "graded": len(d), "pending": len(g) - len(d),
+    row = {"": label, "picks": len(g), "graded": len(d), "pending": int(g.graded_at.isna().sum()),
            "W-L-P": f"{res.get('WIN', 0) + res.get('HALFWIN', 0)}-{res.get('LOSE', 0) + res.get('HALFLOSS', 0)}-"
                     f"{res.get('PUSH', 0) + res.get('CANCELLED', 0)}",
            "profit (u)": round(d.pnl.sum(), 2) if len(d) else 0.0,
@@ -188,7 +252,7 @@ def report(picks: pd.DataFrame) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--report-only", action="store_true")
-    ap.add_argument("--max-settle", type=int, default=40, help="settlement requests per run")
+    ap.add_argument("--max-settle", type=int, default=40, help="result requests per run")
     ap.add_argument("--reserve", type=int, default=60, help="quota kept back from watch-tier grading")
     ap.add_argument("--grace-hours", type=float, default=3.0)
     a = ap.parse_args()
