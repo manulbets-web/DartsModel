@@ -131,6 +131,14 @@ def main() -> None:
             der = der[[(b, m) not in bad for b, m in zip(der.book, der.marketType)]]
         der["p_book_close"] = two_way(der, "close_price")
         der["p_book_open"] = two_way(der, "open_price")
+        # Keep genuine two-way pairs only: both sides quoted and implied probabilities
+        # summing to 1 plus a normal margin. This drops one-sided quotes (orientation
+        # unverifiable) and pseudo-pairs such as bet365's two "win 6-0" bets filed as
+        # the two sides of a -5.5 handicap (implied sum ~0.07).
+        q = 1 / der.close_price
+        ssum = q.groupby([der.book, der.marketId]).transform("sum")
+        cnt = q.groupby([der.book, der.marketId]).transform("size")
+        der = der[(cnt == 2) & (ssum > 0.98) & (ssum < 1.30)]
         for r in der.itertuples():
             line = float(r.line)
             if r.marketType == "spreads":
@@ -163,6 +171,20 @@ def main() -> None:
                              "ev": pw * (o - 1) - pl, "result": res,
                              "ret": (o - 1) if res == 1 else (0.0 if res == 0 else -1.0)})
     d = pd.DataFrame(rows)
+    # A line whose outcome no possible score can change (e.g. FanDuel's "total
+    # legs 4.0" in a first-to-6 match) is not the market it is filed under.
+    n0 = len(d)
+    d = d[(d.p_model_win + d.p_model_push > 1e-6) & (d.p_model_win < 1 - 1e-6)].copy()
+    d = d.groupby(["fixtureId", "book", "marketType", "line", "when"]).filter(lambda g: len(g) == 2) \
+        if False else d
+    print(f"dropped {n0 - len(d)} rows on lines outside the possible scores")
+    # main line = the line of each (fixture, book, market type) priced closest to 50/50
+    cl = d[d.when == "close"].dropna(subset=["p_book"])
+    cl = cl.assign(dist=(cl.p_book - 0.5).abs())
+    main = cl.loc[cl.groupby(["fixtureId", "book", "marketType"]).dist.idxmin(), ["fixtureId", "book", "marketType", "line"]]
+    main["is_main"] = True
+    d = d.merge(main, on=["fixtureId", "book", "marketType", "line"], how="left")
+    d["is_main"] = d.is_main.fillna(False).astype(bool)
     d.to_csv(REP / "derivatives_vs_books.csv", index=False)
     report(d)
 
@@ -176,14 +198,14 @@ def report(d: pd.DataFrame) -> None:
 
     def z(y, p):
         return (y - p).sum() / np.sqrt((p * (1 - p)).sum())
-    cal = nz.groupby(["kind"]).apply(lambda g: pd.Series({
+    cal = nz.groupby(["kind", "is_main"]).apply(lambda g: pd.Series({
         "n": len(g), "book_p": g.p_book.mean(), "model_p": g.p_model_cond.mean(),
         "win_rate": (g.result == 1).mean(), "z_book": z((g.result == 1).astype(float), g.p_book),
         "z_model": z((g.result == 1).astype(float), g.p_model_cond.clip(1e-6, 1 - 1e-6)),
         "roi_close": g.ret.mean()}), include_groups=False).round(4)
-    out.append("## Calibration by side (close, pushes excluded)\n")
+    out.append("## Calibration by side, main vs alternate lines (close, pushes excluded)\n")
     out.append(cal.to_markdown())
-    bk = nz.groupby(["book", "marketType"]).apply(lambda g: pd.Series({
+    bk = nz.groupby(["book", "marketType", "unit"]).apply(lambda g: pd.Series({
         "n": len(g), "book_brier": ((g.result == 1) - g.p_book).pow(2).mean(),
         "model_brier": ((g.result == 1) - g.p_model_cond).pow(2).mean(),
         "roi_close_all": g.ret.mean()}), include_groups=False).round(4)
