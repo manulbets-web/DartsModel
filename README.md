@@ -13,7 +13,7 @@ three-dart averages ─► player ratings ─► leg race (visits to finish)
 ## Upcoming events
 
 <!-- calendar:start -->
-_Updated Thu 17 Dec 2026. Start times are the first match of each session; ET is US Eastern._
+_Updated Fri 18 Dec 2026. Start times are the first match of each session; ET is US Eastern._
 
 | Dates | Event | Where | Format | Starts (ET) | Starts (UK) | Board |
 |---|---|---|---|---|---|---|
