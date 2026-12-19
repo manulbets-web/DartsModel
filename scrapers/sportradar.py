@@ -25,6 +25,7 @@ import time
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 OUT = ROOT / "data" / "raw" / "sportradar"
 BASE = "https://api.sportradar.com/darts/trial/v2/en"
 LEDGER = OUT / "requests.json"
@@ -220,12 +221,14 @@ def main() -> None:
                         done = [x for x in json.load(open(f)).get("summaries", []) if x.get("sport_event_status", {}).get("status") == "closed"]
                         print("shape of one finished match:"); describe((done or [{}])[-1], limit=6)
         elif a.cmd == "timelines":
+            from darts.timeline import parse
+            (OUT / "darts").mkdir(exist_ok=True)
             ids = [x.strip() for x in open(ROOT / "jobs" / "sportradar_timelines.txt") if x.strip() and not x.startswith("#")]
             for i in ids:
-                f = OUT / "timelines" / f"{slug(i)}.json"
-                if not f.exists():
-                    save(f"timelines/{slug(i)}.json", api.get(f"sport_events/{i}/timeline.json"))
-            print(len(list((OUT / "timelines").glob("*.json"))), "timelines on disk")
+                f = OUT / "darts" / f"{slug(i)}.csv.gz"
+                if not f.exists():                       # the raw JSON (100 KB a match) is not kept, only one row per dart
+                    parse(api.get(f"sport_events/{i}/timeline.json")).to_csv(f, index=False)
+            print(len(list((OUT / "darts").glob("*.csv.gz"))), "matches with dart-by-dart rows on disk")
     except Budget as e:
         print("stopped:", e)
     finally:
