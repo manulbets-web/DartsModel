@@ -48,35 +48,34 @@ main line" edge, as in the CBB and MLB engines.
 | Most / total 180s | none free | OddsPapi market 193; other 180 props only from screenshots (logs/prop_quotes.csv) |
 | Checkout, 9-darter | none | screenshots only (logs/prop_quotes.csv) |
 
-## Prop fair odds (added 19 Dec 2026)
+## Prop fair odds (19 Dec 2026)
 
 `scripts/props_sheet.py` prices the props for every match on a board and writes
-[reports/board/props_latest.md](../reports/board/props_latest.md); the board runs it each time. The pricing is in
-`darts/props.py`. Three levels of trust:
+[reports/board/props_latest.md](../reports/board/props_latest.md); the board runs it each time. Pricing is in
+`darts/props.py`, rates in `darts/nightly.py`, combination specials in `darts/specials.py`.
+180, checkout, bullseye and nine-dart rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.
 
 | Part | Markets | Built from | Checked how |
 |---|---|---|---|
 | Match model | correct score, first set winner and score, first leg | the leg model pinned to the blended moneyline, as on the board | same engine as the backtested handicaps and totals; these exact markets have no price history |
-| 180s | total, each player's, most (3-way), first 180 | rate per visit = a x exp(b x (rating - 100) + player effect), fitted to 698 matches of bet365, DraftKings and FanDuel most-180s closes (`scripts/fit_180s.py`, [reports/props_180.md](../reports/props_180.md)) | held out by date, the gap to the books' no-vig price falls from 6.1 to 4.5 points with player effects; the level is set to 0.45 180s per leg, the rate at this World Championship's first round |
-| Checkouts | highest checkout, 170, 100+ checkouts, first-leg checkout | P(checkout above x) per leg won, from 659 player-tournament rows of 2008-2014 majors on Wikipedia (`scrapers/wikipedia_stats.py`, `scripts/fit_props.py`): a player's highest checkout over n legs won is the largest of n draws | nothing to test against; the 170 rate is raised to 11 in 2,028 legs (2025/26 World Championship), three times the old rate |
+| 180s | total, each player's, most (3-way), first 180, first leg, first set | each player's 180s per visit, 2024-26 with the latest season weighted most (2026 rate = 0.77 x 2025 + 0.16 x 2024 over 244 players), shrunk to the rate his rating implies; real visits per leg are 0.88 of the leg model's | independent of book prices. Against 698 matches of bet365, DraftKings and FanDuel most-180s closes the mean gap is 4.5 points (6.1 from ratings alone; 4.5 held out for effects fitted to the books themselves, `scripts/fit_180s.py`). Level: 0.437 180s a leg predicted for this World Championship against 0.45 seen |
+| Checkouts | highest checkout, 100+ checkouts, first-leg checkout | league share of leg-winning checkouts at each value (590,015 legs since 2024), tilted 2.6% per point of average for finishes of 60 and up | the tilt comes from 659 player-tournament rows of 2008-2014 majors (`scripts/fit_props.py`) and the two sources agree at a 92 average (11.0% of legs won with 100+). No per-match history to test against |
+| Rare events | 170 finish, nine-darter, bullseye finish | 0.77 170s and 0.117 nine-darters per 100 180s on television 2024-26; each player's share of winning doubles on the bull (league 3.5%) | none |
+| Specials | any combination of winner, first 180, most 180s, 180 counts, 100+ checkouts, highest checkout, bullseye finish, 180 in every set | 200,000 simulated matches played leg by leg from the same inputs (`darts/specials.py`) | the simulation reproduces the sheet's single-market prices to within half a point; the combinations themselves are untested |
 
 Things to know before reading a gap as an edge:
 
-* The 180 model is fitted to book prices, so it cannot show the books are wrong about who hits more. What it adds is
-  coherence: one rate per player prices the total, both player lines, most 180s and first 180 together.
-* Two independent sources agree on how 180s rise with scoring: 5.5% per point of average from the book prices, 5.4%
-  from single-match rows in the old tournament tables. Given the average a player actually throws, the count is
-  Poisson; the spread used comes from form on the night.
-* A player with fewer than four priced matches has no player effect and is rated on average alone.
-* Books take about 6% on two-way props and 10% to 19% on three-way and correct-score markets.
-* Not priced: nine-dart finish, first dart of the match, combination specials.
+* Nothing here has a results history. The quote logs are the only test, and they need final match stats to grade.
+* Books take about 6% on two-way props, 10% to 19% on three-way and correct-score markets, and on the 72 specials
+  logged on 19 Dec DraftKings' prices summed to 1.15 to 1.41 times the model's.
+* A player with few tracked visits is priced mostly from his rating; the sheet flags thin history.
+* Simplifications in the simulation: 50/50 on who throws first, visits per leg independent of who wins it, deciding-set
+  rules ignored.
+* Not priced: first dart of the match (no data).
 
-Prices seen at a book go in `logs/prop_quotes.csv` (from screenshots; no feed carries these markets) and
-`python scripts/props_sheet.py --score` fills the model's fair chance and EV into
-[reports/prop_quotes.md](../reports/prop_quotes.md). That file is the only forward test these markets have.
-
-A screen recording works as well as screenshots: frames are pulled where the screen is still and read by eye
-(19 Dec: a 2.5 minute recording of three matches gave 99 prices). A match the board skips because a player has no
-rating can still be scored: `python scripts/props_sheet.py --manual ID P1 P2 WIN_P1 FORMAT EVENT START` prices it
-from a win chance given by hand (the book's no-vig moneyline) into `reports/board/props_manual.csv`. Treat those
-as rough: the unrated player is assumed average for their rating on 180s and checkouts.
+Prices seen at a book go in `logs/prop_quotes.csv` and `logs/special_quotes.csv` (from screenshots or a screen
+recording; no feed carries these markets). `python scripts/props_sheet.py --score` and
+`python scripts/specials_quotes.py` fill the model's fair chance and EV into
+[reports/prop_quotes.md](../reports/prop_quotes.md) and [reports/special_quotes.md](../reports/special_quotes.md).
+A match the board skips because a player has no rating can still be scored:
+`python scripts/props_sheet.py --manual ID P1 P2 WIN_P1 FORMAT EVENT START` prices it from a win chance given by hand.

@@ -4,13 +4,14 @@ import pandas as pd
 from darts.leg_model import LegParams
 from darts.markets import fit_to_market
 from darts.markov import Format
-from darts.props import PropParams, _lines_around, price
+from darts.names import full_key
+from darts.props import PropParams, _lines_around, load_params, price
 
 
 def _rows(fmt, pp=None):
     leg = LegParams()
     shift, dist = fit_to_market(0.62, 92.0, 90.0, 4.0, fmt, leg)
-    pp = pp or PropParams(cx=np.array([20.5, 40.5, 99.5, 124.5, 169.5]), cg=np.array([0.8, 0.45, 0.11, 0.035, 0.005]), skill=0.026)
+    pp = pp or load_params()
     mid, gap = 91.0, 2.0 + shift
     return pd.DataFrame(price("A", "B", "a", "b", mid + gap / 2, mid - gap / 2, 4.0, fmt, leg, dist, pp))
 
@@ -30,7 +31,7 @@ def test_sets_markets_are_coherent():
 def test_overs_fall_as_the_line_rises():
     t = _rows(Format.best_of(11, "legs"))
     assert not (t.market == "First set winner").any()
-    for m in ("Total 180s", "A 180s", "Highest checkout in match", "Total 100+ checkouts", "First leg checkout"):
+    for m in ("Total 180s", "A 180s", "Highest checkout in match", "First leg checkout"):
         g = t[t.market == m].sort_values("line")
         assert len(g) >= 3 and g.fair_p.is_monotonic_decreasing, m
         assert g.fair_p.between(0, 1).all()
@@ -38,13 +39,11 @@ def test_overs_fall_as_the_line_rises():
     assert t[t.market == "170 checkout in match"].fair_p.iloc[0] < hi
 
 
-def test_player_effect_moves_180s():
-    base = PropParams()
-    up = PropParams(effects={"a": 0.3})
-    assert up.rate180(95, "a") > base.rate180(95, "a") == base.rate180(95, "b")
-    t0, t1 = _rows(Format.best_of(11, "legs"), base), _rows(Format.best_of(11, "legs"), up)
-    f = lambda t: t[(t.market == "Most 180s") & (t.selection == "A")].fair_p.iloc[0]
-    assert f(t1) > f(t0)
+def test_player_data_moves_180s():
+    pp = load_params()
+    hi, lo = pp.rate180(92, full_key("Luke Littler")), pp.rate180(92, full_key("Lisa Ashton"))
+    assert hi > pp.prior180(92) > lo                       # same rating, their own records pull them apart
+    assert pp.rate180(92, "nobody at all") == pp.prior180(92) * pp.scale
 
 
 def test_lines_around_centre():

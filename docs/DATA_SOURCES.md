@@ -100,6 +100,7 @@ Nothing free and licensed gives 180s or checkouts per match.
 
 | Source | What it has | Usable? |
 |---|---|---|
+| **Darts Nightly open data** (github.com/nightlydata-official/darts-analytics-open-data, CC BY 4.0, weekly) | per player per season since 2024: visits by scoring band including 180s, legs, doubles by target including the bull; league checkouts at every score left; legs by dart count (nine-darters); per tournament 180s, 170s, nine-darters | **yes, the main source since 19 Dec.** Snapshot in `data/raw/dartsnightly/` (see SOURCE.txt). Aggregates only: no per-match rows, so nothing can be graded from it |
 | Wikipedia per-player tournament tables | legs won and lost, 100+, 140+, 180s, highest checkout, average for each player at a tournament | yes: 681 rows from 17 pages, all 2008-2014 majors (`scrapers/wikipedia_stats.py`, `data/raw/wikipedia_stats/tables.jsonl`). Later pages dropped the table |
 | OddsPapi most-180s prices (market 193) | three-way closes from bet365, DraftKings, FanDuel for 698 joined matches | yes: the 180 model is fitted to them |
 | Sportradar Darts API | every match: averages, 180s, 140+, 100+, highest checkout, checkout %, 100+ checkout count; three seasons back | the real source. Paid; a trial key is the cheapest way to get per-match history |

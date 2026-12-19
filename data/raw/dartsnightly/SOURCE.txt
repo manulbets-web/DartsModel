@@ -1,0 +1,1 @@
+Source: Darts Nightly, dartsnightly.com (github.com/nightlydata-official/darts-analytics-open-data), CC BY 4.0. Snapshot of commit 8d130bc, 2026-12-17. Tables are Darts Nightly's derived aggregates; figures in this repo built on them are adapted from Darts Nightly.

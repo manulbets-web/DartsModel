@@ -254,5 +254,12 @@
   "model_180s_per_leg": 0.427,
   "anchor": 0.45
  },
- "level_scale": 1.053
+ "level_scale": 1.053,
+ "data_level_scale": 1.0,
+ "data_level_note": "With real visits per leg (0.88 of the leg model's) the players' own rates give 0.437 180s a leg for this World Championship's priced matches against 0.45 seen over 56 matches; no event factor applied",
+ "data_rates_gap_points": {
+  "rating_only": 6.13,
+  "player_data_all": 4.45,
+  "player_data_last_210": 5.1
+ }
 }

@@ -1,17 +1,20 @@
 """Fair prices for the prop markets books hang on a darts match.
 
 Everything is priced from one picture of the match: the leg model pinned to the blended
-moneyline (as on the board), a 180 rate per visit and a checkout distribution per leg won.
+moneyline (as on the board), a 180 rate per visit for each player and a checkout distribution.
 
   from the leg model alone      correct score, first set winner and score, first leg
-  180 model (reports/props_180.json, fitted to books' most-180s prices; scripts/fit_180s.py)
-                                total 180s, each player's 180s, most 180s, first 180
-  checkout curve (reports/props_checkout.json, 2008-2014 tournament tables; scripts/fit_props.py)
-                                highest checkout, a 170 finish, 100+ checkouts, first-leg checkout
+  180s                          each player's own 180s per visit from Darts Nightly's open data
+                                (darts/nightly.py), shrunk to the rate his rating implies;
+                                total, player, most, first 180, first leg, first set
+  checkouts                     league share of checkouts at each value (Darts Nightly, throw-by-throw
+                                since 2024), tilted by the player's level; highest checkout, 100+,
+                                first leg; 170s, bullseye finishes and nine-darters from their
+                                televised rates per 180
 
-`grade` on each row says how far to trust it: "model" (same engine as the backtested lines),
-"fitted to books" (180s) or "rough" (checkouts: old data, no per-match history to test against).
-Not priced: nine-dart finish and first dart of the match (no data), and combination specials.
+`grade` says how far to trust a row: "model" (same engine as the backtested lines), "player data"
+(180s) or "rough" (checkouts and nine-darters: league rates, no per-match history to test against).
+Not priced: first dart of the match (no data) and combination specials (darts/specials.py is next).
 """
 from __future__ import annotations
 
@@ -22,6 +25,7 @@ from dataclasses import dataclass, field
 import numpy as np
 from scipy.stats import binom, nbinom
 
+from . import nightly as N
 from .leg_model import LegParams, expected_visits, hold_break
 from .markov import Format, _r, _set_dist
 from .ratings import _GH_W, _GH_X
@@ -30,45 +34,44 @@ REP = pathlib.Path(__file__).resolve().parents[1] / "reports"
 MAX_N = 60
 
 
+K170_PER_180 = 0.0077      # 170 finishes per 180 thrown, televised events 2024-26 (tournament-editions)
+K9_PER_180 = 0.00117       # nine-dart legs per 180 thrown, same events
+VISIT_FACTOR = 0.88        # real visits per leg over the leg model's (4.86 against 5.53, 61 rated players, 2026)
+REF_AVG = 83.4             # level at which the league checkout shares apply: at 92 they give the 11.0%
+                           # of legs won with a 100+ finish seen in the 2008-2014 majors tables
+
+
 @dataclass
 class PropParams:
-    a: float = 0.07
-    b: float = 0.065
-    size: float = 12.0
-    scale: float = 1.0
-    effects: dict = field(default_factory=dict)
-    cx: np.ndarray | None = None
-    cg: np.ndarray | None = None
-    ref_avg: float = 92.0
-    skill: float = 0.0
-    fitted_180: bool = False
+    a: float = 0.07            # 180s per visit at a 100 rating (prior for players with little data)
+    b: float = 0.055           # log slope per rating point
+    scale: float = 1.0         # event level factor (World Championship first round ran below the players' usual)
+    skill: float = 0.0263      # log slope of P(checkout above x) per point of average, for x of 60 and more
+    cdf: np.ndarray | None = None
+
+    def prior180(self, rating: float) -> float:
+        return float(self.a * np.exp(self.b * (rating - 100.0)))
 
     def rate180(self, rating: float, pid: str | None = None) -> float:
-        return float(min(self.a * self.scale * np.exp(self.b * (rating - 100.0) + self.effects.get(pid, 0.0)), 0.5))
+        return float(min(self.scale * N.rate180(pid, self.prior180(rating)), 0.5))
 
     def checkout_above(self, x: float, avg: float) -> float:
         """P(a leg-winning checkout is above x) for a player of this average."""
-        if self.cx is None:
-            return float("nan")
-        g = float(np.exp(np.interp(x, self.cx, np.log(self.cg))))
+        g = float(self.cdf[int(np.floor(x)) + 1:].sum()) if x < 170 else 0.0
         w = float(np.clip((x - 40.0) / 20.0, 0.0, 1.0))
-        return float(np.clip(g * np.exp(self.skill * w * (avg - self.ref_avg)), 1e-6, 0.97))
+        return float(np.clip(g * np.exp(self.skill * w * (avg - REF_AVG)), 1e-7, 0.97))
 
 
 def load_params() -> PropParams:
-    pp = PropParams()
+    pp = PropParams(cdf=N.checkout_pmf())
     f = REP / "props_180.json"
     if f.exists():
         j = json.load(open(f))
-        pp.a, pp.b, pp.size = j["a"], j["b"], j["size"]
-        pp.scale = j.get("level_scale", 1.0)
-        pp.effects = j.get("player_effect", {})
-        pp.fitted_180 = True
+        pp.a, pp.b = j["a"], j["b"]
+        pp.scale = j.get("data_level_scale", 1.0)
     f = REP / "props_checkout.json"
     if f.exists():
-        j = json.load(open(f))
-        pp.cx, pp.cg = np.array(j["x"]), np.array(j["g0"])
-        pp.ref_avg, pp.skill = j["ref_avg"], j["skill"]
+        pp.skill = json.load(open(f)).get("skill", pp.skill)
     return pp
 
 
@@ -127,14 +130,14 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
     add("First leg winner", p1, first_leg, "model"); add("First leg winner", p2, 1 - first_leg, "model")
 
     # ---- 180s ------------------------------------------------------------------------
-    g180 = "fitted to books" if pp.fitted_180 else "rough"
+    g180 = "player data"
     ra, rb = pp.rate180(a_mu, id1), pp.rate180(b_mu, id2)
     # Spread of the count. Given the average a player actually throws, single-match 180 counts in the
     # 2008-2014 tables are Poisson (variance 0.89 of Poisson, 255 matches), so the extra spread is the
     # player's form on the night: a rate that moves exp(b x form) has CV about b x sd.  The size fitted
     # to books' tie prices (near Poisson) is not used: de-vigging overstates the long-priced tie.
     size = float(np.clip(1.0 / max((pp.b * sd) ** 2, 1e-6), 6.0, 200.0))
-    ea, eb = expected_visits(a_mu, b_mu, leg)
+    ea, eb = (VISIT_FACTOR * v for v in expected_visits(a_mu, b_mu, leg))
     n = np.arange(MAX_N + 1)
     by_total: dict = {}
     for (la, lb), p in dist["legs"].items():
@@ -166,29 +169,46 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
             fs_tot += p * np.convolve(nbinom.pmf(n, size, size / (size + ra * ea * L)), nbinom.pmf(n, size, size / (size + rb * eb * L)))
         add_overs("First set 180s", fs_tot, g180)
     mean_a, mean_b = float((n * fa_m).sum()), float((n * fb_m).sum())
-
     # ---- checkouts -------------------------------------------------------------------
-    if pp.cx is not None:
-        joint = dist["legs"]
+    joint = dist["legs"]
+    ela = sum(p * la for (la, lb), p in joint.items()); elb = sum(p * lb for (la, lb), p in joint.items())
+    # a player's 170s follow his 180s: K170 per 180 on television, spread over the legs he wins
+    p170 = (K170_PER_180 * mean_a / max(ela, 1e-9), K170_PER_180 * mean_b / max(elb, 1e-9))
 
-        def highest_over(x):
-            ga, gb = pp.checkout_above(x, a_mu), pp.checkout_above(x, b_mu)
-            return 1 - sum(p * (1 - ga) ** la * (1 - gb) ** lb for (la, lb), p in joint.items())
-        for ln in (100.5, 110.5, 120.5, 124.5, 130.5, 140.5, 150.5):
-            add("Highest checkout in match", "over", highest_over(ln), "rough", ln)
-        add("170 checkout in match", "yes", highest_over(169.5), "rough")
-        ga, gb = pp.checkout_above(99.5, a_mu), pp.checkout_above(99.5, b_mu)
-        maxl = max(max(k) for k in joint) + 1
-        k = np.arange(2 * maxl + 1)
-        pmf = np.zeros(2 * maxl + 1)
-        for (la, lb), p in joint.items():
-            pmf[:la + lb + 1] += p * np.convolve(binom.pmf(np.arange(la + 1), la, ga), binom.pmf(np.arange(lb + 1), lb, gb))
-        add_overs("Total 100+ checkouts", pmf, "rough")
-        for name, g_, idx in ((p1, ga, 0), (p2, gb, 1)):
-            none_ = sum(p * (1 - g_) ** kk[idx] for kk, p in joint.items())
-            add(f"{name} 100+ checkout", "yes", 1 - none_, "rough")
-        for ln in (40.5, 50.5, 60.5):
-            add("First leg checkout", "over", first_leg * pp.checkout_above(ln, a_mu) + (1 - first_leg) * pp.checkout_above(ln, b_mu), "rough", ln)
+    def above(x, who):
+        avg = a_mu if who == 0 else b_mu
+        g = pp.checkout_above(x, avg)
+        if x > 140.5:                                   # tail raised to the televised 170 rate
+            top = max(p170[who], pp.checkout_above(169.5, avg))
+            g140 = pp.checkout_above(140.5, avg)
+            w = min((x - 140.5) / 29.0, 1.0)
+            g = max(g, float(np.exp((1 - w) * np.log(g140) + w * np.log(top))))
+        return g
+
+    def highest_over(x):
+        ga, gb = above(x, 0), above(x, 1)
+        return 1 - sum(p * (1 - ga) ** la * (1 - gb) ** lb for (la, lb), p in joint.items())
+    for ln in (100.5, 110.5, 120.5, 124.5, 130.5, 140.5, 150.5):
+        add("Highest checkout in match", "over", highest_over(ln), "rough", ln, show=ln in (110.5, 120.5, 130.5))
+    add("170 checkout in match", "yes", highest_over(169.5), "rough")
+    ga, gb = above(99.5, 0), above(99.5, 1)
+    maxl = max(max(k) for k in joint) + 1
+    pmf = np.zeros(2 * maxl + 1)
+    pa_n, pb_n = np.zeros(maxl + 1), np.zeros(maxl + 1)          # each player's count of 100+ checkouts
+    for (la, lb), p in joint.items():
+        fa_, fb_ = binom.pmf(np.arange(la + 1), la, ga), binom.pmf(np.arange(lb + 1), lb, gb)
+        pmf[:la + lb + 1] += p * np.convolve(fa_, fb_)
+        pa_n[:la + 1] += p * fa_; pb_n[:lb + 1] += p * fb_
+    add_overs("Total 100+ checkouts", pmf, "rough")
+    for name, f_ in ((p1, pa_n), (p2, pb_n)):
+        add(f"{name} 100+ checkouts", "1 or more", 1 - f_[0], "rough")
+        add(f"{name} 100+ checkouts", "2 or more", 1 - f_[0] - f_[1], "rough")
+    for ln in (40.5, 50.5, 60.5):
+        add("First leg checkout", "over", first_leg * above(ln, 0) + (1 - first_leg) * above(ln, 1), "rough", ln, show=ln == 40.5)
+    ba, bb = N.bull_share(id1), N.bull_share(id2)
+    for name, sh, idx in ((p1, ba, 0), (p2, bb, 1)):
+        add(f"{name} bullseye finish", "1 or more", 1 - sum(p * (1 - sh) ** k[idx] for k, p in joint.items()), "rough")
+    add("Nine-dart finish", "yes", 1 - float(np.exp(-K9_PER_180 * (mean_a + mean_b))), "rough")
     for r in rows:
         r.update({"exp_180s_p1": mean_a, "exp_180s_p2": mean_b})
     return rows

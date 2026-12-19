@@ -1,0 +1,78 @@
+# Combination specials seen at books
+
+72 specials logged from screenshots and recordings, priced by simulating each match leg by leg (darts/specials.py). Nothing here is a pick: the simulation is untested, and a book prices each special alone with a wide margin. Rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.
+
+| Match             | Special                                                    | Odds   | Book %   | Fair %   | EV     | Result   |
+|:------------------|:-----------------------------------------------------------|:-------|:---------|:---------|:-------|:---------|
+| Veenstra v Leung  | Match treble: Veenstra wins, highest checkout, most 180s   | +250   | 28.6%    | 18.1%    | -36.5% |          |
+| Veenstra v Leung  | Match treble: Leung wins, highest checkout, most 180s      | +900   | 10.0%    | 10.9%    | +8.9%  |          |
+| Veenstra v Leung  | Veenstra to win & hit first 180                            | +150   | 40.0%    | 31.5%    | -21.2% |          |
+| Veenstra v Leung  | Veenstra 2+ 100+ checkouts                                 | +160   | 38.5%    | 23.2%    | -39.6% |          |
+| Veenstra v Leung  | Both players 3+ 180s                                       | +200   | 33.3%    | 31.1%    | -6.8%  |          |
+| Veenstra v Leung  | Veenstra to win & 2+ 100+ checkouts                        | +220   | 31.2%    | 17.0%    | -45.6% |          |
+| Veenstra v Leung  | Leung 2+ 100+ checkouts                                    | +300   | 25.0%    | 17.8%    | -28.7% |          |
+| Veenstra v Leung  | 6+ 180s & 3+ 100+ checkouts in match                       | +330   | 23.3%    | 13.8%    | -40.9% |          |
+| Veenstra v Leung  | Veenstra to win & over 3.5 180s & 1+ bullseye finish       | +350   | 22.2%    | 5.9%     | -73.4% |          |
+| Veenstra v Leung  | Leung to win & hit first 180                               | +400   | 20.0%    | 20.4%    | +2.0%  |          |
+| Veenstra v Leung  | Veenstra to win & over 3.5 180s & highest checkout         | +400   | 20.0%    | 13.3%    | -33.5% |          |
+| Veenstra v Leung  | Veenstra over 3.5 180s & 2+ 100+ checkouts                 | +450   | 18.2%    | 8.9%     | -50.9% |          |
+| Veenstra v Leung  | Leung over 2.5 180s & 2+ 100+ checkouts                    | +550   | 15.4%    | 10.8%    | -30.1% |          |
+| Veenstra v Leung  | Leung to win & 2+ 100+ checkouts                           | +550   | 15.4%    | 10.4%    | -32.4% |          |
+| Veenstra v Leung  | Leung to win & over 2.5 180s & highest checkout            | +650   | 13.3%    | 13.5%    | +1.2%  |          |
+| Veenstra v Leung  | Veenstra 180 in every set                                  | +800   | 11.1%    | 8.2%     | -26.6% |          |
+| Veenstra v Leung  | Both players 2+ 100+ checkouts                             | +900   | 10.0%    | 3.9%     | -60.5% |          |
+| Veenstra v Leung  | Veenstra to win & 180 in every set                         | +1000  | 9.1%     | 5.5%     | -39.7% |          |
+| Veenstra v Leung  | Leung 180 in every set                                     | +1200  | 7.7%     | 7.6%     | -0.7%  |          |
+| Veenstra v Leung  | Leung to win & over 2.5 180s & 1+ bullseye finish          | +1400  | 6.7%     | 7.5%     | +12.7% |          |
+| Veenstra v Leung  | Both players 1+ bullseye finish                            | +2200  | 4.3%     | 5.7%     | +31.8% |          |
+| Veenstra v Leung  | Leung to win & 180 in every set                            | +2800  | 3.4%     | 3.3%     | -3.3%  |          |
+| Veenstra v Leung  | Both players 180 in every set                              | +8000  | 1.2%     | 0.8%     | -37.1% |          |
+| Veenstra v Leung  | Both players 180 in every set & 2+ 100+ checkouts in match | +12000 | 0.8%     | 0.3%     | -58.9% |          |
+| Chisnall v Ashton | Match treble: Chisnall wins, highest checkout, most 180s   | -180   | 64.3%    | 54.6%    | -15.0% |          |
+| Chisnall v Ashton | Match treble: Ashton wins, highest checkout, most 180s     | +4000  | 2.4%     | 0.6%     | -76.1% |          |
+| Chisnall v Ashton | Chisnall to win & hit first 180                            | -250   | 71.4%    | 66.3%    | -7.1%  |          |
+| Chisnall v Ashton | Chisnall 2+ 100+ checkouts                                 | +175   | 36.4%    | 27.8%    | -23.5% |          |
+| Chisnall v Ashton | Chisnall to win & 2+ 100+ checkouts                        | +185   | 35.1%    | 25.5%    | -27.4% |          |
+| Chisnall v Ashton | Chisnall to win & over 3.5 180s & highest checkout         | +185   | 35.1%    | 34.8%    | -0.9%  |          |
+| Chisnall v Ashton | Chisnall 180 in every set                                  | +330   | 23.3%    | 22.3%    | -4.2%  |          |
+| Chisnall v Ashton | Chisnall to win & 180 in every set                         | +350   | 22.2%    | 20.4%    | -8.0%  |          |
+| Chisnall v Ashton | Chisnall over 3.5 180s & 2+ 100+ checkouts                 | +400   | 20.0%    | 16.0%    | -20.0% |          |
+| Chisnall v Ashton | Ashton over 1.5 180s & 1+ 100+ checkouts                   | +450   | 18.2%    | 15.8%    | -13.3% |          |
+| Chisnall v Ashton | 5+ 180s & 3+ 100+ checkouts in match                       | +550   | 15.4%    | 12.7%    | -17.7% |          |
+| Chisnall v Ashton | Both players 3+ 180s                                       | +700   | 12.5%    | 13.2%    | +5.4%  |          |
+| Chisnall v Ashton | Chisnall to win & over 3.5 180s & 1+ bullseye finish       | +900   | 10.0%    | 10.9%    | +9.2%  |          |
+| Chisnall v Ashton | Ashton 2+ 100+ checkouts                                   | +1000  | 9.1%     | 8.3%     | -9.2%  |          |
+| Chisnall v Ashton | Ashton to win & 1+ 100+ checkouts                          | +1000  | 9.1%     | 6.7%     | -26.3% |          |
+| Chisnall v Ashton | Ashton to win & hit first 180                              | +2200  | 4.3%     | 3.2%     | -26.8% |          |
+| Chisnall v Ashton | Ashton to win & over 1.5 180s & highest checkout           | +2200  | 4.3%     | 3.0%     | -30.6% |          |
+| Chisnall v Ashton | Both players 2+ 100+ checkouts                             | +2500  | 3.8%     | 2.4%     | -37.5% |          |
+| Chisnall v Ashton | Ashton 180 in every set                                    | +2800  | 3.4%     | 1.6%     | -53.1% |          |
+| Chisnall v Ashton | Both players 1+ bullseye finish                            | +5000  | 2.0%     | 3.4%     | +75.7% |          |
+| Chisnall v Ashton | Ashton to win & over 1.5 180s & 1+ bullseye finish         | +6500  | 1.5%     | 1.7%     | +14.9% |          |
+| Chisnall v Ashton | Both players 180 in every set                              | +9000  | 1.1%     | 0.4%     | -59.7% |          |
+| Chisnall v Ashton | Both players 180 in every set & 2+ 100+ checkouts in match | +15000 | 0.7%     | 0.2%     | -74.3% |          |
+| Chisnall v Ashton | Ashton to win & 180 in every set                           | +15000 | 0.7%     | 0.2%     | -75.7% |          |
+| Ratajski v Long   | Match treble: Ratajski wins, highest checkout, most 180s   | +200   | 33.3%    | 29.9%    | -10.3% |          |
+| Ratajski v Long   | Match treble: Long wins, highest checkout, most 180s       | +1300  | 7.1%     | 4.0%     | -44.6% |          |
+| Ratajski v Long   | Ratajski to win & hit first 180                            | +100   | 50.0%    | 44.9%    | -10.1% |          |
+| Ratajski v Long   | Ratajski 2+ 100+ checkouts                                 | +250   | 28.6%    | 31.0%    | +8.6%  |          |
+| Ratajski v Long   | Ratajski to win & 2+ 100+ checkouts                        | +275   | 26.7%    | 27.0%    | +1.4%  |          |
+| Ratajski v Long   | Ratajski to win & over 3.5 180s & highest checkout         | +275   | 26.7%    | 21.1%    | -21.0% |          |
+| Ratajski v Long   | Both players 4+ 180s                                       | +350   | 22.2%    | 13.1%    | -41.1% |          |
+| Ratajski v Long   | Long 2+ 100+ checkouts                                     | +500   | 16.7%    | 12.5%    | -25.2% |          |
+| Ratajski v Long   | Ratajski 180 in every set                                  | +500   | 16.7%    | 11.7%    | -29.7% |          |
+| Ratajski v Long   | 7+ 180s & 3+ 100+ checkouts in match                       | +500   | 16.7%    | 11.3%    | -32.2% |          |
+| Ratajski v Long   | Ratajski over 3.5 180s & 2+ 100+ checkouts                 | +550   | 15.4%    | 12.7%    | -17.7% |          |
+| Ratajski v Long   | Ratajski to win & 180 in every set                         | +600   | 14.3%    | 10.2%    | -28.6% |          |
+| Ratajski v Long   | Long 180 in every set                                      | +700   | 12.5%    | 7.7%     | -38.0% |          |
+| Ratajski v Long   | Long over 2.5 180s & 2+ 100+ checkouts                     | +700   | 12.5%    | 7.5%     | -39.6% |          |
+| Ratajski v Long   | Long to win & hit first 180                                | +700   | 12.5%    | 8.7%     | -30.4% |          |
+| Ratajski v Long   | Ratajski to win & over 3.5 180s & 1+ bullseye finish       | +750   | 11.8%    | 9.4%     | -20.5% |          |
+| Ratajski v Long   | Long to win & over 2.5 180s & highest checkout             | +800   | 11.1%    | 5.8%     | -47.5% |          |
+| Ratajski v Long   | Long to win & 2+ 100+ checkouts                            | +1200  | 7.7%     | 4.7%     | -38.9% |          |
+| Ratajski v Long   | Long to win & over 2.5 180s & 1+ bullseye finish           | +1800  | 5.3%     | 2.5%     | -52.1% |          |
+| Ratajski v Long   | Both players 1+ bullseye finish                            | +1800  | 5.3%     | 4.0%     | -23.6% |          |
+| Ratajski v Long   | Both players 2+ 100+ checkouts                             | +1800  | 5.3%     | 3.9%     | -25.2% |          |
+| Ratajski v Long   | Long to win & 180 in every set                             | +2800  | 3.4%     | 1.4%     | -59.1% |          |
+| Ratajski v Long   | Both players 180 in every set                              | +3500  | 2.8%     | 1.1%     | -61.7% |          |
+| Ratajski v Long   | Both players 180 in every set & 2+ 100+ checkouts in match | +8000  | 1.2%     | 0.5%     | -59.7% |          |
