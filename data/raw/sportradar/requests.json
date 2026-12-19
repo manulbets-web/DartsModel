@@ -85,5 +85,1211 @@
 "limit": 100
 },
 "status": 200
+},
+{
+"ts": "2026-12-19T17:41:17.609058+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:19.459043+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:21.239221+00:00",
+"path": "competitions/sr:competition:689/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:23.353577+00:00",
+"path": "seasons/sr:season:136262/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:25.563251+00:00",
+"path": "seasons/sr:season:126739/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:27.353812+00:00",
+"path": "competitions/sr:competition:751/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:29.538105+00:00",
+"path": "seasons/sr:season:136326/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:31.357171+00:00",
+"path": "seasons/sr:season:126757/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:33.161062+00:00",
+"path": "competitions/sr:competition:597/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:35.418372+00:00",
+"path": "seasons/sr:season:136410/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:37.727316+00:00",
+"path": "seasons/sr:season:126763/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:39.550933+00:00",
+"path": "competitions/sr:competition:27230/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:41.647567+00:00",
+"path": "seasons/sr:season:136126/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:43.642249+00:00",
+"path": "seasons/sr:season:136126/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:45.817921+00:00",
+"path": "seasons/sr:season:126709/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:47.868279+00:00",
+"path": "seasons/sr:season:126709/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:49.508229+00:00",
+"path": "competitions/sr:competition:53584/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:51.478982+00:00",
+"path": "seasons/sr:season:147074/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:53.326986+00:00",
+"path": "competitions/sr:competition:670/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:55.584296+00:00",
+"path": "seasons/sr:season:136128/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:41:57.691925+00:00",
+"path": "seasons/sr:season:136128/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:00.049301+00:00",
+"path": "seasons/sr:season:126711/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:03.335970+00:00",
+"path": "seasons/sr:season:126711/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:04.952817+00:00",
+"path": "competitions/sr:competition:592/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:06.960098+00:00",
+"path": "seasons/sr:season:136356/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:09.067821+00:00",
+"path": "seasons/sr:season:126761/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:10.719264+00:00",
+"path": "competitions/sr:competition:1283/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:12.495763+00:00",
+"path": "seasons/sr:season:63343/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:14.233316+00:00",
+"path": "seasons/sr:season:63341/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:15.916551+00:00",
+"path": "seasons/sr:season:8086/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:17.728162+00:00",
+"path": "competitions/sr:competition:1392/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:19.587066+00:00",
+"path": "seasons/sr:season:8998/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:21.659858+00:00",
+"path": "seasons/sr:season:7080/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:23.478413+00:00",
+"path": "competitions/sr:competition:1548/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:25.526513+00:00",
+"path": "seasons/sr:season:136017/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:27.716644+00:00",
+"path": "seasons/sr:season:126707/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:29.561531+00:00",
+"path": "competitions/sr:competition:1838/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:31.472176+00:00",
+"path": "seasons/sr:season:8768/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:33.295849+00:00",
+"path": "competitions/sr:competition:1856/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:35.067066+00:00",
+"path": "seasons/sr:season:8902/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:36.931429+00:00",
+"path": "competitions/sr:competition:24916/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:38.842104+00:00",
+"path": "seasons/sr:season:53724/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:40.855439+00:00",
+"path": "seasons/sr:season:53726/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:43.029985+00:00",
+"path": "seasons/sr:season:53754/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:44.946946+00:00",
+"path": "competitions/sr:competition:24956/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:46.959826+00:00",
+"path": "seasons/sr:season:65170/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:49.060571+00:00",
+"path": "seasons/sr:season:53766/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:50.717090+00:00",
+"path": "competitions/sr:competition:25469/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:52.799156+00:00",
+"path": "seasons/sr:season:136218/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:54.642218+00:00",
+"path": "seasons/sr:season:126733/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:56.498415+00:00",
+"path": "seasons/sr:season:116589/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:42:58.278816+00:00",
+"path": "competitions/sr:competition:25609/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:00.097891+00:00",
+"path": "seasons/sr:season:55457/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:01.932979+00:00",
+"path": "competitions/sr:competition:25811/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:03.900662+00:00",
+"path": "seasons/sr:season:55929/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:05.522241+00:00",
+"path": "competitions/sr:competition:25813/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:07.547653+00:00",
+"path": "seasons/sr:season:68608/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:09.548797+00:00",
+"path": "seasons/sr:season:55933/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:11.376137+00:00",
+"path": "competitions/sr:competition:25815/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:13.325865+00:00",
+"path": "seasons/sr:season:68610/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:15.212569+00:00",
+"path": "seasons/sr:season:55931/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:16.893648+00:00",
+"path": "competitions/sr:competition:29334/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:18.883902+00:00",
+"path": "seasons/sr:season:136266/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:20.741815+00:00",
+"path": "seasons/sr:season:126745/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:22.769196+00:00",
+"path": "seasons/sr:season:113611/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:24.379975+00:00",
+"path": "competitions/sr:competition:32025/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:26.164300+00:00",
+"path": "seasons/sr:season:108571/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:28.114529+00:00",
+"path": "seasons/sr:season:96687/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:29.744856+00:00",
+"path": "competitions/sr:competition:32027/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:31.682949+00:00",
+"path": "seasons/sr:season:96681/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:33.318989+00:00",
+"path": "competitions/sr:competition:37129/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:35.303801+00:00",
+"path": "seasons/sr:season:128001/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:37.400437+00:00",
+"path": "seasons/sr:season:114585/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:39.470747+00:00",
+"path": "seasons/sr:season:94829/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:41.217363+00:00",
+"path": "competitions/sr:competition:38051/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:43.062091+00:00",
+"path": "seasons/sr:season:136015/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:44.878798+00:00",
+"path": "seasons/sr:season:126703/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:46.711226+00:00",
+"path": "seasons/sr:season:114583/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:48.566506+00:00",
+"path": "competitions/sr:competition:39527/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:50.569648+00:00",
+"path": "seasons/sr:season:126735/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:52.560092+00:00",
+"path": "seasons/sr:season:116595/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:54.684811+00:00",
+"path": "seasons/sr:season:103993/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:56.398885+00:00",
+"path": "competitions/sr:competition:41889/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:43:58.455518+00:00",
+"path": "seasons/sr:season:136268/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:00.317561+00:00",
+"path": "seasons/sr:season:126743/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:02.401210+00:00",
+"path": "seasons/sr:season:113609/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:04.123212+00:00",
+"path": "competitions/sr:competition:49083/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:06.035828+00:00",
+"path": "seasons/sr:season:135897/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:07.690581+00:00",
+"path": "competitions/sr:competition:54398/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:09.227311+00:00",
+"path": "competitions/sr:competition:26750/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:11.204204+00:00",
+"path": "seasons/sr:season:136324/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:13.018159+00:00",
+"path": "seasons/sr:season:126751/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:14.843258+00:00",
+"path": "competitions/sr:competition:1744/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:16.842239+00:00",
+"path": "seasons/sr:season:136216/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:18.981647+00:00",
+"path": "seasons/sr:season:126731/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:20.809101+00:00",
+"path": "competitions/sr:competition:24407/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:23.022736+00:00",
+"path": "seasons/sr:season:110283/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:25.064292+00:00",
+"path": "seasons/sr:season:91961/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:26.778434+00:00",
+"path": "competitions/sr:competition:24409/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:28.937841+00:00",
+"path": "seasons/sr:season:136132/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:31.040456+00:00",
+"path": "seasons/sr:season:126719/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:32.755315+00:00",
+"path": "competitions/sr:competition:24411/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:34.770614+00:00",
+"path": "seasons/sr:season:136260/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:36.916827+00:00",
+"path": "seasons/sr:season:126727/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:39.032464+00:00",
+"path": "seasons/sr:season:116597/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:40.782209+00:00",
+"path": "competitions/sr:competition:24413/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:42.748293+00:00",
+"path": "seasons/sr:season:136136/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:44.557332+00:00",
+"path": "seasons/sr:season:126721/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:46.306498+00:00",
+"path": "competitions/sr:competition:24415/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:48.327819+00:00",
+"path": "seasons/sr:season:136134/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:55.247870+00:00",
+"path": "seasons/sr:season:126723/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:56.837329+00:00",
+"path": "competitions/sr:competition:24419/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:44:58.874102+00:00",
+"path": "seasons/sr:season:91963/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:01.304875+00:00",
+"path": "seasons/sr:season:87474/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:02.855101+00:00",
+"path": "seasons/sr:season:76347/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:04.487509+00:00",
+"path": "competitions/sr:competition:24421/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:06.846054+00:00",
+"path": "seasons/sr:season:54799/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:08.961314+00:00",
+"path": "seasons/sr:season:53898/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:10.585434+00:00",
+"path": "competitions/sr:competition:24423/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:12.735955+00:00",
+"path": "seasons/sr:season:107041/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:14.735319+00:00",
+"path": "seasons/sr:season:91957/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:16.871966+00:00",
+"path": "seasons/sr:season:70878/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:18.509715+00:00",
+"path": "competitions/sr:competition:24425/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:20.745011+00:00",
+"path": "seasons/sr:season:126759/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:22.719901+00:00",
+"path": "seasons/sr:season:116603/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:24.909002+00:00",
+"path": "seasons/sr:season:111724/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:26.450836+00:00",
+"path": "competitions/sr:competition:24427/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:28.589180+00:00",
+"path": "seasons/sr:season:136354/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:30.504214+00:00",
+"path": "seasons/sr:season:126725/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:32.021351+00:00",
+"path": "competitions/sr:competition:24429/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:33.986439+00:00",
+"path": "seasons/sr:season:136138/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:36.227953+00:00",
+"path": "seasons/sr:season:126717/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:37.933080+00:00",
+"path": "competitions/sr:competition:24431/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:40.146240+00:00",
+"path": "seasons/sr:season:136130/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:42.241495+00:00",
+"path": "seasons/sr:season:126715/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:44.090778+00:00",
+"path": "competitions/sr:competition:27727/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:46.124046+00:00",
+"path": "seasons/sr:season:68710/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:47.664587+00:00",
+"path": "competitions/sr:competition:27729/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:49.640544+00:00",
+"path": "seasons/sr:season:136320/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:51.797299+00:00",
+"path": "seasons/sr:season:126749/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:53.348271+00:00",
+"path": "competitions/sr:competition:31615/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:55.514525+00:00",
+"path": "seasons/sr:season:136318/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:57.540563+00:00",
+"path": "seasons/sr:season:126753/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:45:59.281842+00:00",
+"path": "competitions/sr:competition:31619/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:01.348292+00:00",
+"path": "seasons/sr:season:136448/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:03.346555+00:00",
+"path": "seasons/sr:season:126713/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:05.101236+00:00",
+"path": "competitions/sr:competition:38121/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:07.292975+00:00",
+"path": "seasons/sr:season:136212/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:09.491781+00:00",
+"path": "seasons/sr:season:126737/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:46:11.016566+00:00",
+"path": "competitions/sr:competition:41280/seasons.json",
+"params": {},
+"status": 200
 }
 ]
