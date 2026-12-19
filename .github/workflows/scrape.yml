@@ -28,13 +28,17 @@ jobs:
         id: src
         run: |
           S="${{ github.event.inputs.sources }}"
-          if [ -z "$S" ] && [ -f jobs/scrape.trigger ]; then S="$(grep -oE 'wikipedia|oddsportal|kalshi' jobs/scrape.trigger | tr '\n' ' ')"; fi
+          if [ -z "$S" ] && [ -f jobs/scrape.trigger ]; then S="$(grep -oE 'wikipedia|oddsportal|kalshi|statstables' jobs/scrape.trigger | tr '\n' ' ')"; fi
           if [ -z "$S" ]; then S="wikipedia oddsportal kalshi"; fi
           echo "sources=$S" >> "$GITHUB_OUTPUT"
       - name: wikipedia
         continue-on-error: true
-        if: contains(steps.src.outputs.sources, 'wikipedia')
+        if: contains(format(' {0} ', steps.src.outputs.sources), ' wikipedia ')
         run: python scrapers/wikipedia.py
+      - name: wikipedia statistics tables
+        continue-on-error: true
+        if: contains(steps.src.outputs.sources, 'statstables')
+        run: python scrapers/wikipedia_stats.py
       - name: oddsportal
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'oddsportal')
