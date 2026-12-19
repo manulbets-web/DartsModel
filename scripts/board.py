@@ -45,7 +45,7 @@ from darts.leg_model import LegParams  # noqa: E402
 from darts.markets import fit_to_market, oneeighties  # noqa: E402
 from darts.markov import Format  # noqa: E402
 from darts.names import full_key  # noqa: E402
-from darts.odds import devig_power, inv_logit, logit  # noqa: E402
+from darts.odds import american, devig_power, inv_logit, logit, pct  # noqa: E402
 from darts.ratings import RatingParams, Ratings, win_prob  # noqa: E402
 from scrapers.oddspapi import DARTS, SKIP_TOURNAMENT, Api  # noqa: E402
 
@@ -220,21 +220,14 @@ def log_picks(b: pd.DataFrame, now: pd.Timestamp, path: pathlib.Path = LOG) -> i
     return len(c)
 
 
-def american(decimal: float) -> str:
-    """Decimal odds as American: +300 for 4.00, -200 for 1.50."""
-    if not decimal or decimal <= 1:
-        return ""
-    return f"+{round((decimal - 1) * 100)}" if decimal >= 2 else f"-{round(100 / (decimal - 1))}"
-
-
 def _display(t: pd.DataFrame) -> pd.DataFrame:
     """The board's table as people read it: American odds and percentages (the CSVs keep decimal)."""
     return pd.DataFrame({
         "Start (ET)": t.start_et, "Player 1": t.p1, "Player 2": t.p2, "Format": t.format, "Book": t.book, "Bet": t.side,
         "Odds": t.price.map(american),
-        "Book %": (100 / t.price).map(lambda v: f"{v:.1f}%"),
-        "Fair %": (100 * t.fair_p).map(lambda v: f"{v:.1f}%"),
-        "EV": (100 * t.ev).map(lambda v: f"{v:+.1f}%"),
+        "Book %": (1 / t.price).map(pct),
+        "Fair %": t.fair_p.map(pct),
+        "EV": t.ev.map(lambda v: pct(v, signed=True)),
     })
 
 

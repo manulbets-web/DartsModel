@@ -30,6 +30,7 @@ import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from darts.odds import american, pct  # noqa: E402
 from scrapers.oddspapi import Api, account_summary, reduce_history  # noqa: E402
 
 LOG = ROOT / "logs" / "picks.csv"
@@ -218,6 +219,35 @@ def summary_row(label: str, g: pd.DataFrame) -> dict:
     return row
 
 
+def _start_et(start: pd.Series) -> pd.Series:
+    return pd.to_datetime(start, utc=True).dt.tz_convert("America/New_York").dt.strftime("%a %d %b %H:%M")
+
+
+def _units(v) -> str:
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return ""
+    return "" if x != x else f"{x:+.2f}"
+
+
+def _pending_table(t: pd.DataFrame) -> str:
+    return pd.DataFrame({
+        "Start (ET)": _start_et(t.start), "Player 1": t.p1, "Player 2": t.p2, "Book": t.book, "Bet": t.side,
+        "Odds": t.price.map(american), "Book %": (1 / t.price).map(pct), "Fair %": t.fair_p.map(pct),
+        "EV": t.ev.map(lambda v: pct(v, signed=True)), "Tier": t.tier,
+    }).to_markdown(index=False, disable_numparse=True, colalign=["left"] * 5 + ["right"] * 4 + ["left"])
+
+
+def _graded_table(t: pd.DataFrame) -> str:
+    return pd.DataFrame({
+        "Start (ET)": _start_et(t.start), "Player 1": t.p1, "Player 2": t.p2, "Book": t.book, "Bet": t.side,
+        "Odds": t.price.map(american), "Fair %": t.fair_p.map(pct), "Close": t.close_price.map(american),
+        "CLV": t.clv.map(lambda v: pct(v, signed=True)), "EV at close": t.ev_close.map(lambda v: pct(v, signed=True)),
+        "Tier": t.tier, "Result": t.result.fillna(""), "Profit (u)": t.pnl.map(_units),
+    }).to_markdown(index=False, disable_numparse=True, colalign=["left"] * 5 + ["right"] * 5 + ["left"] * 2 + ["right"])
+
+
 def report(picks: pd.DataFrame) -> str:
     now = pd.Timestamp.now(tz="America/New_York")
     lines = ["# Paper trading", "",
@@ -227,8 +257,10 @@ def report(picks: pd.DataFrame) -> str:
              "(legs-format lines with a known format); tier **watch** is everything else (sets matches, "
              "rounds whose format could not be told). Results are OddsPapi's settlements; the closing price "
              "is the book's last quote before the scheduled start.", "",
-             "CLV = price taken / closing price − 1. EV at no-vig close = closing probability (two-way, "
-             "margin removed proportionally) × price − 1: the expected return if the close is right.", ""]
+             "Odds are American. Book % is the chance the price implies, with the book's margin left in; "
+             "Fair % is the model's chance when the pick was logged. CLV = price taken / closing price − 1, "
+             "in decimal-odds terms. EV at close = closing probability (two-way, margin removed proportionally) "
+             "× price − 1: the expected return if the close is right. Profit is in units of 1 staked.", ""]
     if not len(picks):
         return "\n".join(lines + ["_No picks logged yet: run the `board` workflow during an event._", ""])
     rows = [summary_row(t, picks[picks.tier == t]) for t in ("log", "watch") if (picks.tier == t).any()]
@@ -238,14 +270,12 @@ def report(picks: pd.DataFrame) -> str:
         for col, title in (("book", "book"), ("market", "market"), ("event", "event")):
             t = [summary_row(str(k), g) for k, g in lg.groupby(col)]
             lines += [f"### Log tier by {title}", "", pd.DataFrame(t).to_markdown(index=False), ""]
-    cols = ["start", "p1", "p2", "book", "side", "price", "ev", "tier"]
     pend = picks[picks.graded_at.isna()].sort_values("start")
     if len(pend):
-        lines += [f"## Pending ({len(pend)})", "", pend[cols].head(30).to_markdown(index=False, floatfmt=".3f"), ""]
+        lines += [f"## Pending ({len(pend)})", "", _pending_table(pend.head(30)), ""]
     done = picks[picks.graded_at.notna()].sort_values("start", ascending=False)
     if len(done):
-        c2 = cols + ["close_price", "clv", "result", "pnl"]
-        lines += ["## Latest graded", "", done[c2].head(30).to_markdown(index=False, floatfmt=".3f"), ""]
+        lines += ["## Latest graded", "", _graded_table(done.head(30)), ""]
     return "\n".join(lines)
 
 

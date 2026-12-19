@@ -52,3 +52,25 @@ def to_american(p: float) -> str:
     if p <= 0 or p >= 1:
         return "n/a"
     return f"-{round(100 * p / (1 - p))}" if p >= 0.5 else f"+{round(100 * (1 - p) / p)}"
+
+
+def american(decimal: float) -> str:
+    """Decimal odds as American odds text: +300 for 4.00, -200 for 1.50, '' when not a price."""
+    try:
+        d = float(decimal)
+    except (TypeError, ValueError):
+        return ""
+    if not d > 1:
+        return ""
+    return f"+{round((d - 1) * 100)}" if d >= 2 else f"-{round(100 / (d - 1))}"
+
+
+def pct(p: float, signed: bool = False) -> str:
+    """A probability or return as percent text: 0.367 -> '36.7%', signed -> '+36.7%'; '' when missing."""
+    try:
+        v = float(p)
+    except (TypeError, ValueError):
+        return ""
+    if v != v:
+        return ""
+    return f"{100 * v:+.1f}%" if signed else f"{100 * v:.1f}%"
