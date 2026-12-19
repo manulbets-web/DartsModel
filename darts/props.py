@@ -102,9 +102,17 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
           leg: LegParams, dist: dict, pp: PropParams) -> list[dict]:
     rows: list[dict] = []
 
-    def add(market, selection, p, grade, line=None):
+    def add(market, selection, p, grade, line=None, show=True):
         if p is not None and np.isfinite(p):
-            rows.append({"market": market, "selection": selection, "line": line, "fair_p": float(p), "grade": grade})
+            rows.append({"market": market, "selection": selection, "line": line, "fair_p": float(p), "grade": grade, "show": show})
+
+    def add_overs(market, pmf, grade):
+        """Over prices at every half-point line between 2% and 98%; the sheet shows the three around even money."""
+        mid = set(_lines_around(pmf))
+        for k in range(len(pmf) - 1):
+            over = float(pmf[k + 1:].sum())
+            if 0.02 < over < 0.98 or (k + 0.5) in mid:
+                add(market, "over", over, grade, k + 0.5, show=(k + 0.5) in mid)
 
     # ---- leg model -------------------------------------------------------------------
     unit = fmt.unit
@@ -141,15 +149,22 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
         J = np.outer(fa, fb)
         most += p * np.array([np.tril(J, -1).sum(), np.trace(J), np.triu(J, 1).sum()])
         none += p * fa[0] * fb[0]
-    for ln in _lines_around(tot):
-        add("Total 180s", "over", tot[int(ln) + 1:].sum(), g180, ln)
+    add_overs("Total 180s", tot, g180)
     for name, f in ((p1, fa_m), (p2, fb_m)):
-        for ln in _lines_around(f):
-            add(f"{name} 180s", "over", f[int(ln) + 1:].sum(), g180, ln)
+        add_overs(f"{name} 180s", f, g180)
     add("Most 180s", p1, most[0], g180); add("Most 180s", "tie", most[1], g180); add("Most 180s", p2, most[2], g180)
     q = ra + rb - ra * rb
     first = ra * (1 - rb / 2) / q if q > 0 else 0.5            # visits alternate; 50/50 on who throws first
     add("First 180", p1, first, g180); add("First 180", p2, 1 - first, g180)
+    add("First leg 180", "yes", 1 - float(np.exp(-(ra * ea + rb * eb))), g180)
+    if fs:                                                  # 180s in the first set, over its length in legs
+        fs_tot = np.zeros(2 * MAX_N + 1)
+        by_len: dict = {}
+        for (x, y), p in fs.items():
+            by_len[x + y] = by_len.get(x + y, 0.0) + p
+        for L, p in by_len.items():
+            fs_tot += p * np.convolve(nbinom.pmf(n, size, size / (size + ra * ea * L)), nbinom.pmf(n, size, size / (size + rb * eb * L)))
+        add_overs("First set 180s", fs_tot, g180)
     mean_a, mean_b = float((n * fa_m).sum()), float((n * fb_m).sum())
 
     # ---- checkouts -------------------------------------------------------------------
@@ -159,7 +174,7 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
         def highest_over(x):
             ga, gb = pp.checkout_above(x, a_mu), pp.checkout_above(x, b_mu)
             return 1 - sum(p * (1 - ga) ** la * (1 - gb) ** lb for (la, lb), p in joint.items())
-        for ln in (100.5, 110.5, 120.5, 124.5, 130.5, 140.5):
+        for ln in (100.5, 110.5, 120.5, 124.5, 130.5, 140.5, 150.5):
             add("Highest checkout in match", "over", highest_over(ln), "rough", ln)
         add("170 checkout in match", "yes", highest_over(169.5), "rough")
         ga, gb = pp.checkout_above(99.5, a_mu), pp.checkout_above(99.5, b_mu)
@@ -168,8 +183,7 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
         pmf = np.zeros(2 * maxl + 1)
         for (la, lb), p in joint.items():
             pmf[:la + lb + 1] += p * np.convolve(binom.pmf(np.arange(la + 1), la, ga), binom.pmf(np.arange(lb + 1), lb, gb))
-        for ln in _lines_around(pmf):
-            add("Total 100+ checkouts", "over", pmf[int(ln) + 1:].sum(), "rough", ln)
+        add_overs("Total 100+ checkouts", pmf, "rough")
         for name, g_, idx in ((p1, ga, 0), (p2, gb, 1)):
             none_ = sum(p * (1 - g_) ** kk[idx] for kk, p in joint.items())
             add(f"{name} 100+ checkout", "yes", 1 - none_, "rough")

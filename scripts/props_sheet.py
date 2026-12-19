@@ -33,6 +33,7 @@ from darts.props import load_params, price  # noqa: E402
 
 REP = ROOT / "reports" / "board"
 QUOTES = ROOT / "logs" / "prop_quotes.csv"
+MANUAL = REP / "props_manual.csv"
 QCOLS = ["seen_utc", "fixtureId", "p1", "p2", "book", "market", "selection", "line", "american", "fair_p", "ev", "grade", "result", "pnl"]
 GROUPS = [("model", "From the match model"), ("fitted to books", "180s (rate fitted to books' most-180s prices)"),
           ("rough", "Checkouts (rough: 2008-2014 data, untested)")]
@@ -76,6 +77,26 @@ def build_rows(b: pd.DataFrame, model=None, fmts: dict | None = None) -> pd.Data
     return pd.DataFrame(out)
 
 
+def price_manual(fixture_id: str, p1: str, p2: str, win_p1: float, fmt_label: str, event: str, start: str) -> None:
+    """Price a match that is not on the board (a player the board has no rating for) from a win chance
+    given by hand, usually a book's no-vig moneyline. Appended to props_manual.csv; --score reads it."""
+    import board as B
+    leg, rp, offsets, R = B.load_model()
+    today = np.datetime64(dt.date.today())
+    fmt = parse_format(fmt_label)
+    off = offsets.get(event, 0.0)
+    mu1, n1 = R.rating(full_key(p1), today); mu2, n2 = R.rating(full_key(p2), today)
+    mu1 += off; mu2 += off
+    sd = np.sqrt(rp.form_sd ** 2 + 9.0 / (0.5 * (n1 + n2) + rp.n0))
+    shift, dist = fit_to_market(win_p1, mu1, mu2, sd, fmt, leg)
+    base = {"fixtureId": fixture_id, "tournament": "", "start": start, "p1": p1, "p2": p2, "format": fmt_label}
+    t = pd.DataFrame(fixture_rows(base, win_p1, mu1, mu2, n1, n2, sd, fmt, leg, load_params(), shift, dist))
+    if MANUAL.exists():
+        old = pd.read_csv(MANUAL)
+        t = pd.concat([old[old.fixtureId != fixture_id], t], ignore_index=True)
+    t.to_csv(MANUAL, index=False)
+
+
 def _short(name: str) -> str:
     return str(name).split(",")[0]
 
@@ -97,7 +118,7 @@ def markdown(t: pd.DataFrame, stamp: str) -> str:
                  f"Expected 180s: {_short(h.p1)} {h.exp_180s_p1:.1f}, {_short(h.p2)} {h.exp_180s_p2:.1f}."
                  + (f" Thin history for {', '.join(_short(n) for n in thin)}: treat every row as rough." if thin else "") + "\n")
         for grade, title in GROUPS:
-            s = g[g.grade == grade]
+            s = g[(g.grade == grade) & g.show.astype(bool)]
             if not len(s):
                 continue
             sel = [f"{_short(x) if x in (h.p1, h.p2) else x.replace(h.p1, _short(h.p1)).replace(h.p2, _short(h.p2))}"
@@ -120,15 +141,17 @@ def write(t: pd.DataFrame, stamp: str) -> pd.DataFrame:
 def score_quotes() -> None:
     """Fill fair chance and EV for logged book quotes that have none, from the newest props CSV."""
     q = pd.read_csv(QUOTES, dtype={"american": str})
-    props = pd.read_csv(sorted(REP.glob("props_*.csv"))[-1])
+    props = pd.read_csv(sorted(REP.glob("props_2*.csv"))[-1])
+    if MANUAL.exists():                                      # matches priced by hand (not on the board)
+        props = pd.concat([props, pd.read_csv(MANUAL)], ignore_index=True)
     key = lambda d: d.fixtureId.astype(str) + "|" + d.market + "|" + d.selection + "|" + d.line.fillna(-1).astype(float).round(1).astype(str)
     look = dict(zip(key(props), zip(props.fair_p, props.grade)))
     q["grade"] = q.grade.astype(object)
-    for i, k in zip(q.index, key(q.assign(selection=q.selection.replace("under", "over")))):
+    for i, k in zip(q.index, key(q.assign(selection=q.selection.replace({"under": "over", "no": "yes"})))):
         if pd.isna(q.at[i, "fair_p"]) and k in look:
             a = float(q.at[i, "american"])
             dec = 1 + (a / 100 if a > 0 else 100 / -a)
-            fair = 1 - look[k][0] if q.at[i, "selection"] == "under" else look[k][0]
+            fair = 1 - look[k][0] if q.at[i, "selection"] in ("under", "no") else look[k][0]
             q.at[i, "fair_p"], q.at[i, "grade"] = fair, look[k][1]
             q.at[i, "ev"] = fair * dec - 1
     q.to_csv(QUOTES, index=False)
@@ -150,7 +173,12 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("board", nargs="?")
     ap.add_argument("--score", action="store_true")
+    ap.add_argument("--manual", nargs=7, metavar=("ID", "P1", "P2", "WIN_P1", "FORMAT", "EVENT", "START"),
+                    help="price a match that is not on the board from a win chance given by hand")
     a = ap.parse_args()
+    if a.manual:
+        m = a.manual
+        price_manual(m[0], m[1], m[2], float(m[3]), m[4], m[5], m[6]); return
     if a.score:
         score_quotes(); return
     f = pathlib.Path(a.board) if a.board else sorted(REP.glob("board_2*.csv"))[-1]

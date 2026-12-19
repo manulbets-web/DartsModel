@@ -74,3 +74,9 @@ Things to know before reading a gap as an edge:
 Prices seen at a book go in `logs/prop_quotes.csv` (from screenshots; no feed carries these markets) and
 `python scripts/props_sheet.py --score` fills the model's fair chance and EV into
 [reports/prop_quotes.md](../reports/prop_quotes.md). That file is the only forward test these markets have.
+
+A screen recording works as well as screenshots: frames are pulled where the screen is still and read by eye
+(19 Dec: a 2.5 minute recording of three matches gave 99 prices). A match the board skips because a player has no
+rating can still be scored: `python scripts/props_sheet.py --manual ID P1 P2 WIN_P1 FORMAT EVENT START` prices it
+from a win chance given by hand (the book's no-vig moneyline) into `reports/board/props_manual.csv`. Treat those
+as rough: the unrated player is assumed average for their rating on 180s and checkouts.
