@@ -93,3 +93,18 @@ Headline checks:
 * 2026 coverage: 8,111 finished darts fixtures listed (5,037 MODUS, 1,389
   floor Players Championship, the rest TV, European Tour, Premier League,
   World Series and others).
+
+## 180s and checkouts (searched 19 Dec 2026)
+
+Nothing free and licensed gives 180s or checkouts per match.
+
+| Source | What it has | Usable? |
+|---|---|---|
+| Wikipedia per-player tournament tables | legs won and lost, 100+, 140+, 180s, highest checkout, average for each player at a tournament | yes: 681 rows from 17 pages, all 2008-2014 majors (`scrapers/wikipedia_stats.py`, `data/raw/wikipedia_stats/tables.jsonl`). Later pages dropped the table |
+| OddsPapi most-180s prices (market 193) | three-way closes from bet365, DraftKings, FanDuel for 698 joined matches | yes: the 180 model is fitted to them |
+| Sportradar Darts API | every match: averages, 180s, 140+, 100+, highest checkout, checkout %, 100+ checkout count; three seasons back | the real source. Paid; a trial key is the cheapest way to get per-match history |
+| github.com/kingt11/darts-stats-feed | this World Championship's per-match 180s, 100+, highest checkout, refreshed nightly from Sportradar | not used: no licence on the repository and the data is Sportradar's |
+| Sporting Life previews | each player's season 180s per leg and checkout % for televised matches | readable by hand per match; not scraped |
+| Darts Orakel, DartsDatabase | everything | bot check; dropped under the repo rule |
+| pdc.tv stats updates | tournament totals (180s, legs, 170 finishes) | used as two level anchors, entered by hand in `scripts/fit_props.py` |
+

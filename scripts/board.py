@@ -39,15 +39,19 @@ import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 from darts import calendar as C  # noqa: E402
 from darts import data as D  # noqa: E402
 from darts.leg_model import LegParams  # noqa: E402
-from darts.markets import fit_to_market, oneeighties  # noqa: E402
+from darts.markets import fit_to_market  # noqa: E402
+from darts.props import load_params  # noqa: E402
 from darts.markov import Format  # noqa: E402
 from darts.names import full_key  # noqa: E402
 from darts.odds import american, devig_power, inv_logit, logit, pct  # noqa: E402
 from darts.ratings import RatingParams, Ratings, win_prob  # noqa: E402
 from scrapers.oddspapi import DARTS, SKIP_TOURNAMENT, Api  # noqa: E402
+
+from props_sheet import fixture_rows, write as write_props  # noqa: E402
 
 REP = ROOT / "reports" / "board"
 LOG = ROOT / "logs" / "picks.csv"
@@ -243,6 +247,7 @@ def board_markdown(b: pd.DataFrame, ts: str, n_new: int) -> str:
              f"{len(b[b.book != 'model'])} book prices; {n_new} new picks logged. Times are US Eastern.\n",
              "Odds are American. Book % is the chance the price implies, with the book's margin left in; "
              "Fair % is the model's chance; EV is the expected return per $1 staked at that price.\n",
+             "Fair odds for correct score, first set, 180s and checkouts on these matches: [prop fair odds](props_latest.md).\n",
              "## Log tier: legs-format handicaps and totals with model EV above 3%\n",
              "(the line types where the market-pinned model beat the books' closing prices in "
              "the 2026 backtest)\n",
@@ -284,7 +289,7 @@ def main() -> None:
     raw["side_idx"] = raw.outcomeId.map(lambda o: meta.get(o, ("", 0, 0))[2])
     leg, rp, offsets, R = load_model()
     today = np.datetime64(dt.date.today())
-    out = []
+    out, props, pp = [], [], load_params()
     for f in up.itertuples():
         g = raw[raw.fixtureId == f.fixtureId]
         if not len(g):
@@ -311,7 +316,7 @@ def main() -> None:
             continue
         p_mkt = float(np.median([devig_power(x, y)[0] for x, y in zip(ml[0], ml[1])]))
         p_pin = float(inv_logit(MARKET_WEIGHT * logit(p_mkt) + (1 - MARKET_WEIGHT) * logit(p_mod)))
-        _, dist = fit_to_market(p_pin, mu1, mu2, sd, fmt, leg)
+        shift, dist = fit_to_market(p_pin, mu1, mu2, sd, fmt, leg)
         der = genuine_pairs(g[g.marketType.isin(["spreads", "totals"])])
         known = lines_fit(der, fmt)
         out.append({**base, "book": "model", "market": "moneyline", "line": 0, "side": f.p1,
@@ -321,9 +326,11 @@ def main() -> None:
             # recommended only where the backtest shows the pinned model beating the
             # books' closing prices: legs-format matches (handicaps, totals) in leg units
             out.append({**base, **row, "backtested": bool(known and row["unit"] == fmt.unit == "legs")})
-        o180 = oneeighties(dist["legs"], mu1, mu2, leg)
+        prows = fixture_rows(base, p_pin, mu1, mu2, n1, n2, sd, fmt, leg, pp, shift, dist)
+        props += prows
+        m180 = [x["fair_p"] for x in prows if x["market"] == "Most 180s"]        # player 1, tie, player 2
         for r in g[g.marketId == 193].itertuples():
-            q = [o180["most_a"], o180["most_tie"], o180["most_b"]][r.side_idx]
+            q = m180[r.side_idx]
             out.append({**base, "book": r.book, "marketId": 193, "outcomeId": r.outcomeId,
                         "market": "most_180s", "line": 0, "side": ["p1", "tie", "p2"][r.side_idx],
                         "price": r.price, "fair_p": q, "ev": q * r.price - 1, "unit": "",
@@ -336,6 +343,7 @@ def main() -> None:
     n_new = 0 if a.no_log else log_picks(b, now)
     text = board_markdown(b, ts, n_new)
     (REP / "board_latest.md").write_text(text)
+    write_props(pd.DataFrame(props), ts)
     print(text)
 
 

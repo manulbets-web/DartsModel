@@ -14,6 +14,10 @@ three-dart averages ─► player ratings ─► leg race (visits to finish)
 American odds with implied and fair chances. Rebuilt each time the board runs (Actions, then board,
 then Run workflow). Picks record: [paper trading](reports/paper_trading.md).
 
+**[Prop fair odds](reports/board/props_latest.md)**: the model's fair price for correct score, first set,
+180s and checkout markets on the same matches, rebuilt with the board. How they are built and how far to
+trust each: [docs/MARKETS.md](docs/MARKETS.md).
+
 ## Upcoming events
 
 <!-- calendar:start -->

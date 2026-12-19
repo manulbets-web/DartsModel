@@ -4,6 +4,8 @@
 
 Odds are American. Book % is the chance the price implies, with the book's margin left in; Fair % is the model's chance; EV is the expected return per $1 staked at that price.
 
+Fair odds for correct score, first set, 180s and checkouts on these matches: [prop fair odds](props_latest.md).
+
 ## Log tier: legs-format handicaps and totals with model EV above 3%
 
 (the line types where the market-pinned model beat the books' closing prices in the 2026 backtest)
