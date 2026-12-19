@@ -47,7 +47,8 @@ jobs:
         run: |
           CMD="$(echo "${{ steps.src.outputs.sources }}" | grep -oE 'sportradar-[a-z]+' | head -1 | cut -d- -f2)"
           MAX="$(grep -oE 'max=[0-9]+' jobs/scrape.trigger | head -1 | cut -d= -f2)"
-          python scrapers/sportradar.py "$CMD" --max "${MAX:-40}"
+          RANKS="$(grep -oE 'ranks=[0-9]+' jobs/scrape.trigger | head -1 | cut -d= -f2)"
+          python scrapers/sportradar.py "$CMD" --max "${MAX:-40}" --ranks "${RANKS:-99}"
       - name: oddsportal
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'oddsportal')

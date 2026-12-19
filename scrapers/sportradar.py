@@ -117,7 +117,9 @@ def seasons(api: Api, comp: dict) -> list[dict]:
     f = OUT / "seasons" / f"{slug(comp['id'])}.json"
     if not f.exists():
         save(f"seasons/{slug(comp['id'])}.json", api.get(f"competitions/{comp['id']}/seasons.json"))
-    return sorted(json.load(open(f)).get("seasons", []), key=lambda s: s.get("start_date", ""), reverse=True)
+    today = dt.date.today().isoformat()
+    ss = [x for x in json.load(open(f)).get("seasons", []) if x.get("start_date", "") <= today]     # not seasons still to come
+    return sorted(ss, key=lambda x: x.get("start_date", ""), reverse=True)
 
 
 def season_pages(api: Api, season: dict, refresh: bool = False) -> int:
@@ -184,6 +186,7 @@ def main() -> None:
     ap.add_argument("cmd", choices=["discover", "summaries", "timelines", "flatten"])
     ap.add_argument("--max", type=int, default=40)
     ap.add_argument("--seasons-per-competition", type=int, default=3)
+    ap.add_argument("--ranks", type=int, default=99, help="only the first N kinds of competition in WANT")
     a = ap.parse_args()
     if a.cmd == "flatten":
         flatten(); return
@@ -202,14 +205,20 @@ def main() -> None:
                 j = api.get(f"seasons/{ss[0]['id']}/summaries.json", start=0, limit=100)
                 save(f"summaries/{slug(ss[0]['id'])}_0000.json", j)
                 print("summaries page:", len(j.get("summaries", [])), "matches; shape of one:")
-                describe(j.get("summaries", [{}])[-1], limit=5)
+                describe((j.get("summaries") or [{}])[-1], limit=5)
         elif a.cmd == "summaries":
-            for c in want:
+            shown = False
+            for c in [c for c in want if c["rank"] < a.ranks]:
                 for s in seasons(api, c)[:a.seasons_per_competition]:
                     cur = s.get("end_date", "9999") >= dt.date.today().isoformat()
                     n = season_pages(api, s, refresh=cur)
                     if n:
                         print(f"{c['name']} / {s.get('name')}: {n} matches")
+                    if n and not shown:
+                        shown = True
+                        f = sorted((OUT / "summaries").glob(f"{slug(s['id'])}_*.json"))[0]
+                        done = [x for x in json.load(open(f)).get("summaries", []) if x.get("sport_event_status", {}).get("status") == "closed"]
+                        print("shape of one finished match:"); describe((done or [{}])[-1], limit=6)
         elif a.cmd == "timelines":
             ids = [x.strip() for x in open(ROOT / "jobs" / "sportradar_timelines.txt") if x.strip() and not x.startswith("#")]
             for i in ids:
