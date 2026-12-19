@@ -220,6 +220,24 @@ def log_picks(b: pd.DataFrame, now: pd.Timestamp, path: pathlib.Path = LOG) -> i
     return len(c)
 
 
+def american(decimal: float) -> str:
+    """Decimal odds as American: +300 for 4.00, -200 for 1.50."""
+    if not decimal or decimal <= 1:
+        return ""
+    return f"+{round((decimal - 1) * 100)}" if decimal >= 2 else f"-{round(100 / (decimal - 1))}"
+
+
+def _display(t: pd.DataFrame) -> pd.DataFrame:
+    """The board's table as people read it: American odds and percentages (the CSVs keep decimal)."""
+    return pd.DataFrame({
+        "Start (ET)": t.start_et, "Player 1": t.p1, "Player 2": t.p2, "Format": t.format, "Book": t.book, "Bet": t.side,
+        "Odds": t.price.map(american),
+        "Book %": (100 / t.price).map(lambda v: f"{v:.1f}%"),
+        "Fair %": (100 * t.fair_p).map(lambda v: f"{v:.1f}%"),
+        "EV": (100 * t.ev).map(lambda v: f"{v:+.1f}%"),
+    })
+
+
 def board_markdown(b: pd.DataFrame, ts: str, n_new: int) -> str:
     b = b.copy()
     b["start_et"] = pd.to_datetime(b.start, utc=True).dt.tz_convert("America/New_York").dt.strftime("%a %d %b %H:%M")
@@ -227,16 +245,17 @@ def board_markdown(b: pd.DataFrame, ts: str, n_new: int) -> str:
     top = b[(b.book != "model") & (b.ev > EV_MIN) & bt].sort_values("ev", ascending=False)
     watch = b[(b.book != "model") & (b.ev > EV_MIN) & ~bt & (b.market != "most_180s")] \
         .sort_values("ev", ascending=False).head(15)
-    cols = ["start_et", "p1", "p2", "format", "book", "side", "price", "fair_p", "ev"]
     lines = [f"# Board {ts}\n",
              f"{b.fixtureId.nunique()} upcoming matches ({', '.join(sorted(b.tournament.unique()))}); "
              f"{len(b[b.book != 'model'])} book prices; {n_new} new picks logged. Times are US Eastern.\n",
+             "Odds are American. Book % is the chance the price implies, with the book's margin left in; "
+             "Fair % is the model's chance; EV is the expected return per $1 staked at that price.\n",
              "## Log tier: legs-format handicaps and totals with model EV above 3%\n",
              "(the line types where the market-pinned model beat the books' closing prices in "
              "the 2026 backtest)\n",
-             top[cols].to_markdown(index=False, floatfmt=".3f") if len(top) else "_none_",
+             _display(top).to_markdown(index=False, colalign=["left"] * 6 + ["right"] * 4) if len(top) else "_none_",
              "\n## Watch only: sets matches and rounds whose format could not be told\n",
-             watch[cols].to_markdown(index=False, floatfmt=".3f") if len(watch) else "_none_"]
+             _display(watch).to_markdown(index=False, colalign=["left"] * 6 + ["right"] * 4) if len(watch) else "_none_"]
     return "\n".join(lines) + "\n"
 
 

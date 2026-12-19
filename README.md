@@ -10,6 +10,10 @@ three-dart averages ─► player ratings ─► leg race (visits to finish)
                                            correct score, 180s
 ```
 
+**[Latest board](reports/board/board_latest.md)**: upcoming matches' book prices against the model, in
+American odds with implied and fair chances. Rebuilt each time the board runs (Actions, then board,
+then Run workflow). Picks record: [paper trading](reports/paper_trading.md).
+
 ## Upcoming events
 
 <!-- calendar:start -->
