@@ -28,5 +28,26 @@
 "path": "competitions.json",
 "params": {},
 "status": 403
+},
+{
+"ts": "2026-12-19T17:38:40.769236+00:00",
+"path": "competitions.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:38:42.419961+00:00",
+"path": "competitions/sr:competition:616/seasons.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:38:44.139922+00:00",
+"path": "seasons/sr:season:147010/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
 }
 ]
