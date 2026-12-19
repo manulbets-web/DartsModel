@@ -22,7 +22,7 @@ import pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from darts.names import full_key  # noqa: E402
-from darts.timeline import legs  # noqa: E402
+from darts.timeline import fix_legs_format, legs  # noqa: E402
 
 SR = ROOT / "data" / "raw" / "sportradar"
 PRIOR_LEGS = 60.0
@@ -37,7 +37,8 @@ def build() -> tuple[pd.DataFrame, pd.DataFrame]:
             continue
         d = pd.read_csv(f)
         if not len(d):
-            continue
+            continue                                            # older matches come back with no dart events
+        d = fix_legs_format(d)
         r = m.loc[mid]
         g = legs(d)
         if len(g) != (r.home_checkouts + r.away_checkouts):

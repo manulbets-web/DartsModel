@@ -229,6 +229,12 @@ def main() -> None:
                 if not f.exists():                       # the raw JSON (100 KB a match) is not kept, only one row per dart
                     parse(api.get(f"sport_events/{i}/timeline.json")).to_csv(f, index=False)
             print(len(list((OUT / "darts").glob("*.csv.gz"))), "matches with dart-by-dart rows on disk")
+            probe = ROOT / "jobs" / "sportradar_probe.txt"
+            if probe.exists():                           # a few raw timelines kept whole, to look at their structure
+                for i in [x.strip() for x in open(probe) if x.strip() and not x.startswith("#")]:
+                    f = OUT / "probe" / f"{slug(i)}.json"
+                    if not f.exists():
+                        save(f"probe/{slug(i)}.json", api.get(f"sport_events/{i}/timeline.json"))
     except Budget as e:
         print("stopped:", e)
     finally:

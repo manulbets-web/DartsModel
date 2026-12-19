@@ -1,2 +1,2 @@
-sportradar-timelines max=500
-Sat Dec 19 19:12:24 UTC 2026
+sportradar-timelines max=3
+Sat Dec 19 19:31:55 UTC 2026

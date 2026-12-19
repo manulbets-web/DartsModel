@@ -25,7 +25,15 @@ def parse(j: dict) -> pd.DataFrame:
             lg += 1
         elif t == "leg_score_change":
             st += 1
-    return pd.DataFrame(rows, columns=DART_COLS)
+    d = pd.DataFrame(rows, columns=DART_COLS)
+    return fix_legs_format(d)
+
+
+def fix_legs_format(d: pd.DataFrame) -> pd.DataFrame:
+    """In a legs-format match each leg arrives as a `leg_score_change`, so the set counter did the counting."""
+    if len(d) and d.leg.nunique() == 1 and d.set.nunique() > 1:
+        d = d.assign(leg=d.set, set=1)
+    return d
 
 
 def legs(d: pd.DataFrame) -> pd.DataFrame:
