@@ -1,130 +1,214 @@
 # Prop quotes seen at books
 
-124 prices logged from screenshots, 112 matched to a model price. Nothing here is a pick: this is the forward record that will show, once results are filled in, whether the prop prices are any good.
+208 prices logged from screenshots, 196 matched to a model price. Nothing here is a pick: this is the forward record that will show, once results are filled in, whether the prop prices are any good.
 
-| Seen (UTC)        | Match             | Book       | Market                         | Selection               | Odds   | Fair %   | EV     | Trust       | Result   |
-|:------------------|:------------------|:-----------|:-------------------------------|:------------------------|:-------|:---------|:-------|:------------|:---------|
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-0   | +275   | 20.1%    | -24.6% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-1   | +250   | 22.5%    | -21.2% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-2   | +350   | 18.1%    | -18.6% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-0      | +900   | 10.0%    | +0.3%  | model       | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-1      | +600   | 14.5%    | +1.7%  | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-2      | +600   | 14.7%    | +3.1%  | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set winner               | Veenstra, Richard       | -170   | 56.4%    | -10.5% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set winner               | Leung, Man Lok          | +130   | 43.6%    | +0.4%  | model       | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Veenstra, Richard 3-0   | +350   | 14.9%    | -32.9% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Veenstra, Richard 3-1   | +300   | 21.3%    | -14.9% | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Veenstra, Richard 3-2   | +350   | 20.2%    | -9.3%  | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Leung, Man Lok 3-0      | +600   | 9.8%     | -31.3% | model       | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Leung, Man Lok 3-1      | +500   | 16.1%    | -3.6%  | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First set correct score (legs) | Leung, Man Lok 3-2      | +450   | 17.7%    | -2.4%  | model       | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Total 180s                     | over 5.5                | -110   | 50.4%    | -3.8%  | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Total 180s                     | under 5.5               | -115   | 49.6%    | -7.3%  | player data | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Most 180s                      | Veenstra, Richard       | -115   | 42.8%    | -19.9% | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Most 180s                      | tie                     | +400   | 16.9%    | -15.3% | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Most 180s                      | Leung, Man Lok          | +175   | 40.2%    | +10.6% | player data | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Veenstra, Richard 180s         | over 2.5                | -165   | 54.4%    | -12.6% | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Veenstra, Richard 180s         | under 2.5               | +125   | 45.6%    | +2.6%  | player data | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Leung, Man Lok 180s            | over 2.5                | +100   | 52.7%    | +5.3%  | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | Leung, Man Lok 180s            | under 2.5               | -130   | 47.3%    | -16.3% | player data | won      |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First 180                      | Veenstra, Richard       | -135   | 50.6%    | -12.0% | player data | lost     |
-| 2026-12-19T11:56Z | Veenstra v Leung  | draftkings | First 180                      | Leung, Man Lok          | +100   | 49.4%    | -1.2%  | player data | won      |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-0   | +275   | 20.1%    | -24.6% | model       | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-1   | +250   | 22.5%    | -21.2% | model       | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Veenstra, Richard 3-2   | +350   | 18.1%    | -18.6% | model       | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-0      | +900   | 10.0%    | +0.3%  | model       | won      |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-1      | +600   | 14.5%    | +1.7%  | model       | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Correct score (sets)           | Leung, Man Lok 3-2      | +600   | 14.7%    | +3.1%  | model       | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Most 180s                      | Veenstra, Richard       | -115   | 42.8%    | -19.9% | player data | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Most 180s                      | tie                     | +400   | 16.9%    | -15.3% | player data | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Most 180s                      | Leung, Man Lok          | +175   | 40.2%    | +10.6% | player data | won      |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Match treble                   | Veenstra, Richard       | +250   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Veenstra v Leung  | draftkings | Match treble                   | Leung, Man Lok          | +900   |          |        |             | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Chisnall, Dave 3-0      | -150   | 46.1%    | -23.2% | model       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Chisnall, Dave 3-1      | +250   | 29.0%    | +1.5%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Chisnall, Dave 3-2      | +650   | 13.8%    | +3.4%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Ashton, Lisa 3-0        | +2000  | 1.9%     | -59.7% | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Ashton, Lisa 3-1        | +1600  | 3.9%     | -34.3% | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Correct score (sets)           | Ashton, Lisa 3-2        | +1600  | 5.3%     | -9.1%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Match treble                   | Chisnall, Dave          | -180   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Match treble                   | Ashton, Lisa            | +4000  |          |        |             | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Total 180s                     | over 4.5                | -115   | 58.5%    | +9.4%  | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Total 180s                     | under 4.5               | -110   | 41.5%    | -20.8% | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Most 180s                      | Chisnall, Dave          | -525   | 82.0%    | -2.3%  | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Most 180s                      | tie                     | +550   | 10.0%    | -35.1% | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Most 180s                      | Ashton, Lisa            | +800   | 8.0%     | -28.2% | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Chisnall, Dave 180s            | over 3.5                | +100   | 54.7%    | +9.3%  | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Chisnall, Dave 180s            | under 3.5               | -130   | 45.3%    | -19.8% | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Ashton, Lisa 180s              | over 1.5                | +160   | 37.8%    | -1.6%  | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Ashton, Lisa 180s              | under 1.5               | -215   | 62.2%    | -8.9%  | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First 180                      | Chisnall, Dave          | -360   | 75.1%    | -4.0%  | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First 180                      | Ashton, Lisa            | +250   | 24.9%    | -12.9% | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First leg 180                  | yes                     | +220   | 30.4%    | -2.8%  | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First leg 180                  | no                      | -320   | 69.6%    | -8.6%  | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set 180s                 | over 1.5                | +140   | 42.0%    | +0.8%  | player data | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set 180s                 | under 1.5               | -190   | 58.0%    | -11.5% | player data | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Highest checkout in match      | over 120.5              | -115   | 44.7%    | -16.5% | rough       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Highest checkout in match      | under 120.5             | -120   | 55.3%    | +1.5%  | rough       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | 170 checkout in match          | yes                     | +1600  | 4.1%     | -30.8% | rough       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | 170 checkout in match          | no                      | -5000  | 95.9%    | -2.2%  | rough       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First leg checkout             | over 40.5               | +100   | 41.0%    | -18.1% | rough       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First leg checkout             | under 40.5              | -135   | 59.0%    | +2.8%  | rough       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Total 100+ checkouts           | over 1.5                | +100   | 44.0%    | -12.0% | rough       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Total 100+ checkouts           | under 1.5               | -135   | 56.0%    | -2.5%  | rough       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set winner               | Chisnall, Dave          | -550   | 76.3%    | -9.9%  | model       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set winner               | Ashton, Lisa            | +350   | 23.7%    | +6.8%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Chisnall, Dave 3-0      | +150   | 27.0%    | -32.5% | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Chisnall, Dave 3-1      | +200   | 29.0%    | -13.0% | model       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Chisnall, Dave 3-2      | +400   | 20.3%    | +1.4%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Ashton, Lisa 3-0        | +1500  | 4.1%     | -34.0% | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Ashton, Lisa 3-1        | +1000  | 8.2%     | -9.8%  | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First set correct score (legs) | Ashton, Lisa 3-2        | +900   | 11.4%    | +14.0% | model       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Nine-dart finish               | yes                     | +3000  | 0.6%     | -80.5% | rough       | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | Nine-dart finish               | no                      | -10000 | 99.4%    | +0.4%  | rough       | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First dart of match            | single 20               | -140   |          |        |             | won      |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First dart of match            | treble 20               | +250   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Chisnall v Ashton | draftkings | First dart of match            | any other               | +350   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-0 | +130   | 36.6%    | -15.7% | model       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-1 | +220   | 28.9%    | -7.4%  | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-2 | +500   | 16.7%    | +0.1%  | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Long, Jim 3-0           | +1500  | 3.3%     | -46.5% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Long, Jim 3-1           | +1000  | 6.3%     | -30.9% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Correct score (sets)           | Long, Jim 3-2           | +900   | 8.1%     | -18.9% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Match treble                   | Ratajski, Krzysztof     | +200   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Match treble                   | Long, Jim               | +1300  |          |        |             | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Total 180s                     | over 6.5                | +100   | 36.5%    | -27.0% | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Total 180s                     | under 6.5               | -130   | 63.5%    | +12.3% | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Most 180s                      | Ratajski, Krzysztof     | -115   | 49.6%    | -7.3%  | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Most 180s                      | tie                     | +450   | 16.7%    | -7.9%  | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Most 180s                      | Long, Jim               | +160   | 33.7%    | -12.4% | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Ratajski, Krzysztof 180s       | over 3.5                | +110   | 38.3%    | -19.6% | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Ratajski, Krzysztof 180s       | under 3.5               | -145   | 61.7%    | +4.3%  | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Long, Jim 180s                 | over 2.5                | -150   | 47.7%    | -20.5% | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Long, Jim 180s                 | under 2.5               | +115   | 52.3%    | +12.5% | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First 180                      | Ratajski, Krzysztof     | -135   | 54.0%    | -6.0%  | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First 180                      | Long, Jim               | +100   | 46.0%    | -8.0%  | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First leg 180                  | yes                     | +160   | 30.9%    | -19.6% | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First leg 180                  | no                      | -220   | 69.1%    | +0.5%  | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set 180s                 | over 1.5                | -120   | 43.8%    | -19.7% | player data | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set 180s                 | under 1.5               | -115   | 56.2%    | +5.0%  | player data | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Highest checkout in match      | over 120.5              | -120   | 49.2%    | -9.7%  | rough       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Highest checkout in match      | under 120.5             | -115   | 50.8%    | -5.1%  | rough       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | 170 checkout in match          | yes                     | +1000  | 4.4%     | -52.0% | rough       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | 170 checkout in match          | no                      | -2000  | 95.6%    | +0.4%  | rough       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First leg checkout             | over 40.5               | -115   | 41.1%    | -23.2% | rough       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First leg checkout             | under 40.5              | -125   | 58.9%    | +6.1%  | rough       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Total 100+ checkouts           | over 1.5                | -115   | 51.1%    | -4.4%  | rough       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Total 100+ checkouts           | under 1.5               | -125   | 48.9%    | -12.0% | rough       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set winner               | Ratajski, Krzysztof     | -310   | 70.4%    | -6.9%  | model       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set winner               | Long, Jim               | +225   | 29.6%    | -3.9%  | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-0 | +200   | 22.4%    | -32.7% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-1 | +250   | 26.9%    | -5.7%  | model       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-2 | +350   | 21.0%    | -5.3%  | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Long, Jim 3-0           | +900   | 5.5%     | -45.1% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Long, Jim 3-1           | +700   | 10.4%    | -16.6% | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First set correct score (legs) | Long, Jim 3-2           | +600   | 13.7%    | -4.3%  | model       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Nine-dart finish               | yes                     | +3000  | 0.7%     | -79.0% | rough       | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | Nine-dart finish               | no                      | -10000 | 99.3%    | +0.3%  | rough       | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First dart of match            | single 20               | -120   |          |        |             | won      |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First dart of match            | treble 20               | +175   |          |        |             | lost     |
-| 2026-12-19T12:35Z | Ratajski v Long   | draftkings | First dart of match            | any other               | +450   |          |        |             | lost     |
+| Seen (UTC)        | Match                | Book       | Market                         | Selection               | Odds   | Fair %   | EV     | Trust       | Result   |
+|:------------------|:---------------------|:-----------|:-------------------------------|:------------------------|:-------|:---------|:-------|:------------|:---------|
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-0   | +275   | 20.1%    | -24.6% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-1   | +250   | 22.5%    | -21.2% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-2   | +350   | 18.1%    | -18.6% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-0      | +900   | 10.0%    | +0.3%  | model       | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-1      | +600   | 14.5%    | +1.7%  | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-2      | +600   | 14.7%    | +3.1%  | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set winner               | Veenstra, Richard       | -170   | 56.4%    | -10.5% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set winner               | Leung, Man Lok          | +130   | 43.6%    | +0.4%  | model       | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Veenstra, Richard 3-0   | +350   | 14.9%    | -32.9% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Veenstra, Richard 3-1   | +300   | 21.3%    | -14.9% | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Veenstra, Richard 3-2   | +350   | 20.2%    | -9.3%  | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Leung, Man Lok 3-0      | +600   | 9.8%     | -31.3% | model       | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Leung, Man Lok 3-1      | +500   | 16.1%    | -3.6%  | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First set correct score (legs) | Leung, Man Lok 3-2      | +450   | 17.7%    | -2.4%  | model       | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Total 180s                     | over 5.5                | -110   | 50.4%    | -3.8%  | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Total 180s                     | under 5.5               | -115   | 49.6%    | -7.3%  | player data | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Most 180s                      | Veenstra, Richard       | -115   | 42.8%    | -19.9% | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Most 180s                      | tie                     | +400   | 16.9%    | -15.3% | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Most 180s                      | Leung, Man Lok          | +175   | 40.2%    | +10.6% | player data | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Veenstra, Richard 180s         | over 2.5                | -165   | 54.4%    | -12.6% | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Veenstra, Richard 180s         | under 2.5               | +125   | 45.6%    | +2.6%  | player data | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Leung, Man Lok 180s            | over 2.5                | +100   | 52.7%    | +5.3%  | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | Leung, Man Lok 180s            | under 2.5               | -130   | 47.3%    | -16.3% | player data | won      |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First 180                      | Veenstra, Richard       | -135   | 50.6%    | -12.0% | player data | lost     |
+| 2026-12-19T11:56Z | Veenstra v Leung     | draftkings | First 180                      | Leung, Man Lok          | +100   | 49.4%    | -1.2%  | player data | won      |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-0   | +275   | 20.1%    | -24.6% | model       | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-1   | +250   | 22.5%    | -21.2% | model       | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Veenstra, Richard 3-2   | +350   | 18.1%    | -18.6% | model       | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-0      | +900   | 10.0%    | +0.3%  | model       | won      |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-1      | +600   | 14.5%    | +1.7%  | model       | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Correct score (sets)           | Leung, Man Lok 3-2      | +600   | 14.7%    | +3.1%  | model       | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Most 180s                      | Veenstra, Richard       | -115   | 42.8%    | -19.9% | player data | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Most 180s                      | tie                     | +400   | 16.9%    | -15.3% | player data | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Most 180s                      | Leung, Man Lok          | +175   | 40.2%    | +10.6% | player data | won      |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Match treble                   | Veenstra, Richard       | +250   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Veenstra v Leung     | draftkings | Match treble                   | Leung, Man Lok          | +900   |          |        |             | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Chisnall, Dave 3-0      | -150   | 46.1%    | -23.2% | model       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Chisnall, Dave 3-1      | +250   | 29.0%    | +1.5%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Chisnall, Dave 3-2      | +650   | 13.8%    | +3.4%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Ashton, Lisa 3-0        | +2000  | 1.9%     | -59.7% | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Ashton, Lisa 3-1        | +1600  | 3.9%     | -34.3% | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Correct score (sets)           | Ashton, Lisa 3-2        | +1600  | 5.3%     | -9.1%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Match treble                   | Chisnall, Dave          | -180   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Match treble                   | Ashton, Lisa            | +4000  |          |        |             | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Total 180s                     | over 4.5                | -115   | 58.5%    | +9.4%  | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Total 180s                     | under 4.5               | -110   | 41.5%    | -20.8% | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Most 180s                      | Chisnall, Dave          | -525   | 82.0%    | -2.3%  | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Most 180s                      | tie                     | +550   | 10.0%    | -35.1% | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Most 180s                      | Ashton, Lisa            | +800   | 8.0%     | -28.2% | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Chisnall, Dave 180s            | over 3.5                | +100   | 54.7%    | +9.3%  | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Chisnall, Dave 180s            | under 3.5               | -130   | 45.3%    | -19.8% | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Ashton, Lisa 180s              | over 1.5                | +160   | 37.8%    | -1.6%  | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Ashton, Lisa 180s              | under 1.5               | -215   | 62.2%    | -8.9%  | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First 180                      | Chisnall, Dave          | -360   | 75.1%    | -4.0%  | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First 180                      | Ashton, Lisa            | +250   | 24.9%    | -12.9% | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First leg 180                  | yes                     | +220   | 30.4%    | -2.8%  | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First leg 180                  | no                      | -320   | 69.6%    | -8.6%  | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set 180s                 | over 1.5                | +140   | 42.0%    | +0.8%  | player data | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set 180s                 | under 1.5               | -190   | 58.0%    | -11.5% | player data | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Highest checkout in match      | over 120.5              | -115   | 44.7%    | -16.5% | rough       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Highest checkout in match      | under 120.5             | -120   | 55.3%    | +1.5%  | rough       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | 170 checkout in match          | yes                     | +1600  | 4.1%     | -30.8% | rough       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | 170 checkout in match          | no                      | -5000  | 95.9%    | -2.2%  | rough       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First leg checkout             | over 40.5               | +100   | 41.0%    | -18.1% | rough       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First leg checkout             | under 40.5              | -135   | 59.0%    | +2.8%  | rough       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Total 100+ checkouts           | over 1.5                | +100   | 44.0%    | -12.0% | rough       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Total 100+ checkouts           | under 1.5               | -135   | 56.0%    | -2.5%  | rough       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set winner               | Chisnall, Dave          | -550   | 76.3%    | -9.9%  | model       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set winner               | Ashton, Lisa            | +350   | 23.7%    | +6.8%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Chisnall, Dave 3-0      | +150   | 27.0%    | -32.5% | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Chisnall, Dave 3-1      | +200   | 29.0%    | -13.0% | model       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Chisnall, Dave 3-2      | +400   | 20.3%    | +1.4%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Ashton, Lisa 3-0        | +1500  | 4.1%     | -34.0% | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Ashton, Lisa 3-1        | +1000  | 8.2%     | -9.8%  | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First set correct score (legs) | Ashton, Lisa 3-2        | +900   | 11.4%    | +14.0% | model       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Nine-dart finish               | yes                     | +3000  | 0.6%     | -80.5% | rough       | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | Nine-dart finish               | no                      | -10000 | 99.4%    | +0.4%  | rough       | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First dart of match            | single 20               | -140   |          |        |             | won      |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First dart of match            | treble 20               | +250   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Chisnall v Ashton    | draftkings | First dart of match            | any other               | +350   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-0 | +130   | 36.6%    | -15.7% | model       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-1 | +220   | 28.9%    | -7.4%  | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Ratajski, Krzysztof 3-2 | +500   | 16.7%    | +0.1%  | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Long, Jim 3-0           | +1500  | 3.3%     | -46.5% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Long, Jim 3-1           | +1000  | 6.3%     | -30.9% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Correct score (sets)           | Long, Jim 3-2           | +900   | 8.1%     | -18.9% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Match treble                   | Ratajski, Krzysztof     | +200   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Match treble                   | Long, Jim               | +1300  |          |        |             | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Total 180s                     | over 6.5                | +100   | 36.5%    | -27.0% | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Total 180s                     | under 6.5               | -130   | 63.5%    | +12.3% | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Most 180s                      | Ratajski, Krzysztof     | -115   | 49.6%    | -7.3%  | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Most 180s                      | tie                     | +450   | 16.7%    | -7.9%  | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Most 180s                      | Long, Jim               | +160   | 33.7%    | -12.4% | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Ratajski, Krzysztof 180s       | over 3.5                | +110   | 38.3%    | -19.6% | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Ratajski, Krzysztof 180s       | under 3.5               | -145   | 61.7%    | +4.3%  | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Long, Jim 180s                 | over 2.5                | -150   | 47.7%    | -20.5% | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Long, Jim 180s                 | under 2.5               | +115   | 52.3%    | +12.5% | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First 180                      | Ratajski, Krzysztof     | -135   | 54.0%    | -6.0%  | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First 180                      | Long, Jim               | +100   | 46.0%    | -8.0%  | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First leg 180                  | yes                     | +160   | 30.9%    | -19.6% | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First leg 180                  | no                      | -220   | 69.1%    | +0.5%  | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set 180s                 | over 1.5                | -120   | 43.8%    | -19.7% | player data | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set 180s                 | under 1.5               | -115   | 56.2%    | +5.0%  | player data | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Highest checkout in match      | over 120.5              | -120   | 49.2%    | -9.7%  | rough       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Highest checkout in match      | under 120.5             | -115   | 50.8%    | -5.1%  | rough       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | 170 checkout in match          | yes                     | +1000  | 4.4%     | -52.0% | rough       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | 170 checkout in match          | no                      | -2000  | 95.6%    | +0.4%  | rough       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First leg checkout             | over 40.5               | -115   | 41.1%    | -23.2% | rough       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First leg checkout             | under 40.5              | -125   | 58.9%    | +6.1%  | rough       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Total 100+ checkouts           | over 1.5                | -115   | 51.1%    | -4.4%  | rough       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Total 100+ checkouts           | under 1.5               | -125   | 48.9%    | -12.0% | rough       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set winner               | Ratajski, Krzysztof     | -310   | 70.4%    | -6.9%  | model       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set winner               | Long, Jim               | +225   | 29.6%    | -3.9%  | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-0 | +200   | 22.4%    | -32.7% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-1 | +250   | 26.9%    | -5.7%  | model       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Ratajski, Krzysztof 3-2 | +350   | 21.0%    | -5.3%  | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Long, Jim 3-0           | +900   | 5.5%     | -45.1% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Long, Jim 3-1           | +700   | 10.4%    | -16.6% | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First set correct score (legs) | Long, Jim 3-2           | +600   | 13.7%    | -4.3%  | model       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Nine-dart finish               | yes                     | +3000  | 0.7%     | -79.0% | rough       | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | Nine-dart finish               | no                      | -10000 | 99.3%    | +0.3%  | rough       | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | single 20               | -120   |          |        |             | won      |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | treble 20               | +175   |          |        |             | lost     |
+| 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | any other               | +450   |          |        |             | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-0    | +150   | 38.4%    | -3.9%  | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-1    | +200   | 29.3%    | -12.2% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-2    | +450   | 16.2%    | -10.7% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-0    | +1300  | 2.9%     | -58.7% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-1    | +1000  | 5.7%     | -37.7% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-2    | +900   | 7.5%     | -25.4% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | over 8.5                | -130   | 41.3%    | -27.0% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | under 8.5               | +100   | 58.7%    | +17.4% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | single 20               | -120   | 55.6%    | +2.0%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | treble 20               | +150   | 35.8%    | -10.5% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | any other               | +400   | 8.6%     | -57.1% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | yes                     | +2500  | 0.9%     | -75.5% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | no                      | -10000 | 99.1%    | +0.1%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | yes                     | +100   | 32.6%    | -34.7% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | no                      | -135   | 67.4%    | +17.3% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | Aspinall, Nathan        | -380   | 74.6%    | -5.7%  | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | tie                     | +700   | 10.3%    | -17.9% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | van Schie, Jimmy        | +450   | 15.1%    | -17.0% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | over 3.5                | +120   | 30.8%    | -32.2% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | under 3.5               | -160   | 69.2%    | +12.4% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | over 5.5                | -125   | 42.4%    | -23.7% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | under 5.5               | -105   | 57.6%    | +12.4% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | Aspinall, Nathan        | -205   | 65.4%    | -2.7%  | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | van Schie, Jimmy        | +150   | 34.6%    | -13.5% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | over 2.5                | +110   | 35.2%    | -26.1% | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | under 2.5               | -145   | 64.8%    | +9.5%  | player data |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | over 125.5              | -120   | 46.4%    | -14.9% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | under 125.5             | -115   | 53.6%    | +0.1%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | yes                     | +1000  | 5.6%     | -38.3% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | no                      | -2000  | 94.4%    | -0.9%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | over 40.5               | -120   | 47.6%    | -12.7% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | under 40.5              | -120   | 52.4%    | -4.0%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | over 1.5                | -190   | 53.6%    | -18.3% | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | under 1.5               | +135   | 46.4%    | +9.1%  | rough       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | Aspinall, Nathan        | -270   | 71.7%    | -1.8%  | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | van Schie, Jimmy        | +200   | 28.3%    | -15.0% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-0    | +200   | 23.2%    | -30.4% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-1    | +250   | 27.4%    | -3.9%  | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-2    | +350   | 21.0%    | -5.3%  | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-0    | +900   | 5.1%     | -48.5% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-1    | +700   | 9.9%     | -20.7% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-2    | +600   | 13.3%    | -7.2%  | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-0     | +150   | 41.3%    | +3.3%  | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-1     | +200   | 29.3%    | -12.0% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-2     | +400   | 15.3%    | -23.3% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-0           | +1300  | 2.5%     | -64.8% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-1           | +1000  | 4.9%     | -46.0% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-2           | +800   | 6.6%     | -40.6% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | over 7.5                | -115   | 39.5%    | -26.2% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | under 7.5               | -110   | 60.5%    | +15.5% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | single 20               | -120   | 57.7%    | +5.7%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | treble 20               | +175   | 31.9%    | -12.2% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | any other               | +400   | 10.4%    | -48.0% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | yes                     | +3000  | 0.8%     | -74.8% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | no                      | -10000 | 99.2%    | +0.2%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | yes                     | +130   | 29.3%    | -32.6% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | no                      | -175   | 70.7%    | +11.1% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Woodhouse, Luke         | -210   | 67.5%    | -0.4%  | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | tie                     | +600   | 12.7%    | -10.8% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Robb, Ben               | +250   | 19.8%    | -30.8% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | over 3.5                | +120   | 27.0%    | -40.7% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | under 3.5               | -160   | 73.0%    | +18.7% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | over 4.5                | +100   | 43.2%    | -13.6% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | under 4.5               | -130   | 56.8%    | +0.5%  | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Woodhouse, Luke         | -160   | 62.5%    | +1.6%  | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Robb, Ben               | +120   | 37.5%    | -17.6% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | over 1.5                | -185   | 53.9%    | -17.0% | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | under 1.5               | +135   | 46.1%    | +8.3%  | player data |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | over 121.5              | -115   | 50.6%    | -5.3%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | under 121.5             | -120   | 49.4%    | -9.5%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | yes                     | +1400  | 4.8%     | -28.2% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | no                      | -3500  | 95.2%    | -2.1%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | over 40.5               | -115   | 47.6%    | -11.1% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | under 40.5              | -125   | 52.4%    | -5.6%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | over 1.5                | -125   | 49.9%    | -10.1% | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | under 1.5               | -110   | 50.1%    | -4.4%  | rough       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Woodhouse, Luke         | -280   | 73.5%    | -0.3%  | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Robb, Ben               | +205   | 26.5%    | -19.1% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-0     | +225   | 24.6%    | -20.1% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-1     | +250   | 28.1%    | -1.7%  | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-2     | +350   | 20.8%    | -6.4%  | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-0           | +800   | 4.7%     | -57.3% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-1           | +700   | 9.2%     | -26.0% | model       |          |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-2           | +600   | 12.5%    | -12.2% | model       |          |

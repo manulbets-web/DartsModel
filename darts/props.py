@@ -229,7 +229,7 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
     def highest_over(x):
         ga, gb = above(x, 0), above(x, 1)
         return 1 - sum(p * (1 - ga) ** la * (1 - gb) ** lb for (la, lb), p in joint.items())
-    for ln in (100.5, 110.5, 120.5, 124.5, 130.5, 140.5, 150.5):
+    for ln in [100.5, 105.5, 110.5, 115.5] + [x + 0.5 for x in range(118, 131)] + [135.5, 140.5, 150.5]:   # books move this line a point at a time
         add("Highest checkout in match", "over", highest_over(ln), "rough", ln, show=ln in (110.5, 120.5, 130.5))
     add("170 checkout in match", "yes", highest_over(169.5), "rough")
     ga, gb = above(99.5, 0), above(99.5, 1)
