@@ -48,6 +48,10 @@ class Api:
         OUT.mkdir(parents=True, exist_ok=True)
         self.log = json.load(open(LEDGER)) if LEDGER.exists() else []
         self.run_max, self.used, self.last = run_max, 0, 0.0
+        self.auth, self.switched = "header", False
+        k = self.key
+        # shape of the key only, to tell a bad paste from a key that lacks the darts trial; the key itself is never shown
+        print(f"key check: {len(k)} characters, letters and digits only: {k.isalnum()}, quotes or spaces inside: {any(c in k for c in ' \t\n\'\"')}")
 
     def recent(self) -> int:
         cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30)).isoformat()
@@ -61,13 +65,22 @@ class Api:
         wait = 1.3 - (time.time() - self.last)
         if wait > 0:
             time.sleep(wait)
-        r = requests.get(f"{BASE}/{path}", params=params, headers={"x-api-key": self.key, "accept": "application/json"}, timeout=40)
+        if self.auth == "header":
+            r = requests.get(f"{BASE}/{path}", params=params, headers={"x-api-key": self.key, "accept": "application/json"}, timeout=40)
+        else:
+            r = requests.get(f"{BASE}/{path}", params={**params, "api_key": self.key}, headers={"accept": "application/json"}, timeout=40)
         self.last = time.time()
         self.used += 1
+        if r.status_code == 403 and self.auth == "header" and not self.switched:
+            # the key may only be accepted as a query parameter: try that way once, then keep whichever works
+            self.switched, self.auth = True, "query"
+            self.log.append({"ts": dt.datetime.now(dt.timezone.utc).isoformat(), "path": path, "params": params, "status": 403})
+            return self.get(path, **params)
         self.log.append({"ts": dt.datetime.now(dt.timezone.utc).isoformat(), "path": path, "params": params, "status": r.status_code})
         json.dump(self.log, open(LEDGER, "w"), indent=0)
         if r.status_code != 200:
-            raise Budget(f"{path}: HTTP {r.status_code} {r.text[:200]!r}")
+            msg = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", r.text))[:300]
+            raise Budget(f"{path}: HTTP {r.status_code} ({self.auth} auth) {msg!r}")
         return r.json()
 
 
