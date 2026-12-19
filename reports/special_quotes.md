@@ -76,47 +76,47 @@
 | Ratajski v Long      | Long to win & 180 in every set                             | +2800  | 3.4%     | 1.4%     | -59.1% | lost     |
 | Ratajski v Long      | Both players 180 in every set                              | +3500  | 2.8%     | 1.1%     | -61.7% | lost     |
 | Ratajski v Long      | Both players 180 in every set & 2+ 100+ checkouts in match | +8000  | 1.2%     | 0.5%     | -59.7% | lost     |
-| Aspinall v van Schie | Match treble: Aspinall wins, highest checkout, most 180s   | -110   | 52.4%    | 48.2%    | -8.1%  |          |
-| Aspinall v van Schie | Match treble: van Schie wins, highest checkout, most 180s  | +2500  | 3.8%     | 2.6%     | -32.7% |          |
-| Aspinall v van Schie | Aspinall to win & hit first 180                            | -125   | 55.6%    | 55.6%    | +0.2%  |          |
-| Aspinall v van Schie | Aspinall 180 in every set                                  | +125   | 44.4%    | 32.2%    | -27.5% |          |
-| Aspinall v van Schie | Aspinall to win & 180 in every set                         | +160   | 38.5%    | 29.1%    | -24.3% |          |
-| Aspinall v van Schie | 9+ 180s & 3+ 100+ checkouts in match                       | +275   | 26.7%    | 13.2%    | -50.4% |          |
-| Aspinall v van Schie | Aspinall over 5.5 180s & 2+ 100+ checkouts                 | +275   | 26.7%    | 14.9%    | -44.3% |          |
-| Aspinall v van Schie | Both players 5+ 180s                                       | +350   | 22.2%    | 12.1%    | -45.4% |          |
-| Aspinall v van Schie | Aspinall to win & over 5.5 180s & 1+ bullseye finish       | +400   | 20.0%    | 13.4%    | -33.1% |          |
-| Aspinall v van Schie | van Schie 2+ 100+ checkouts                                | +400   | 20.0%    | 13.1%    | -34.7% |          |
-| Aspinall v van Schie | Aspinall 3+ 100+ checkouts                                 | +500   | 16.7%    | 10.9%    | -34.6% |          |
-| Aspinall v van Schie | Aspinall to win & 3+ 100+ checkouts                        | +550   | 15.4%    | 9.8%     | -36.5% |          |
-| Aspinall v van Schie | van Schie 180 in every set                                 | +550   | 15.4%    | 7.7%     | -49.8% |          |
-| Aspinall v van Schie | van Schie over 3.5 180s & 2+ 100+ checkouts                | +700   | 12.5%    | 6.0%     | -51.8% |          |
-| Aspinall v van Schie | van Schie to win & hit first 180                           | +900   | 10.0%    | 6.7%     | -32.6% |          |
-| Aspinall v van Schie | Both players 2+ 100+ checkouts                             | +1000  | 9.1%     | 4.5%     | -50.9% |          |
-| Aspinall v van Schie | Both players 1+ bullseye finish                            | +1200  | 7.7%     | 6.8%     | -11.4% |          |
-| Aspinall v van Schie | Both players 180 in every set                              | +1200  | 7.7%     | 2.7%     | -64.7% |          |
-| Aspinall v van Schie | Both players 180 in every set & 2+ 100+ checkouts in match | +2000  | 4.8%     | 1.4%     | -71.4% |          |
-| Aspinall v van Schie | van Schie to win & over 3.5 180s & 1+ bullseye finish      | +2200  | 4.3%     | 2.7%     | -38.8% |          |
-| Aspinall v van Schie | van Schie to win & 180 in every set                        | +2500  | 3.8%     | 1.8%     | -52.3% |          |
-| Aspinall v van Schie | van Schie to win & 3+ 100+ checkouts                       | +3000  | 3.2%     | 1.4%     | -57.9% |          |
-| Woodhouse v Robb     | Match treble: Woodhouse wins, highest checkout, most 180s  | +120   | 45.5%    | 45.2%    | -0.6%  |          |
-| Woodhouse v Robb     | Match treble: Robb wins, highest checkout, most 180s       | +1600  | 5.9%     | 2.8%     | -53.0% |          |
-| Woodhouse v Robb     | Woodhouse to win & hit first 180                           | -120   | 54.5%    | 54.6%    | +0.1%  |          |
-| Woodhouse v Robb     | Woodhouse 180 in every set                                 | +250   | 28.6%    | 24.4%    | -14.7% |          |
-| Woodhouse v Robb     | Woodhouse to win & 180 in every set                        | +300   | 25.0%    | 22.5%    | -9.9%  |          |
-| Woodhouse v Robb     | Woodhouse over 4.5 180s & 2+ 100+ checkouts                | +400   | 20.0%    | 14.1%    | -29.3% |          |
-| Woodhouse v Robb     | 8+ 180s & 3+ 100+ checkouts in match                       | +450   | 18.2%    | 11.3%    | -38.1% |          |
-| Woodhouse v Robb     | Both players 5+ 180s                                       | +500   | 16.7%    | 8.0%     | -52.3% |          |
-| Woodhouse v Robb     | Robb 180 in every set                                      | +550   | 15.4%    | 6.8%     | -56.0% |          |
-| Woodhouse v Robb     | Robb 2+ 100+ checkouts                                     | +600   | 14.3%    | 11.2%    | -21.5% |          |
-| Woodhouse v Robb     | Woodhouse to win & over 4.5 180s & 1+ bullseye finish      | +600   | 14.3%    | 16.8%    | +17.6% |          |
-| Woodhouse v Robb     | Woodhouse 3+ 100+ checkouts                                | +700   | 12.5%    | 9.7%     | -22.8% |          |
-| Woodhouse v Robb     | Woodhouse to win & 3+ 100+ checkouts                       | +750   | 11.8%    | 8.8%     | -25.3% |          |
+| Aspinall v van Schie | Match treble: Aspinall wins, highest checkout, most 180s   | -110   | 52.4%    | 48.3%    | -7.7%  |          |
+| Aspinall v van Schie | Match treble: van Schie wins, highest checkout, most 180s  | +2500  | 3.8%     | 2.6%     | -32.5% |          |
+| Aspinall v van Schie | Aspinall to win & hit first 180                            | -125   | 55.6%    | 55.7%    | +0.2%  |          |
+| Aspinall v van Schie | Aspinall 180 in every set                                  | +125   | 44.4%    | 34.1%    | -23.4% |          |
+| Aspinall v van Schie | Aspinall to win & 180 in every set                         | +160   | 38.5%    | 30.7%    | -20.2% |          |
+| Aspinall v van Schie | 9+ 180s & 3+ 100+ checkouts in match                       | +275   | 26.7%    | 14.2%    | -46.9% |          |
+| Aspinall v van Schie | Aspinall over 5.5 180s & 2+ 100+ checkouts                 | +275   | 26.7%    | 15.9%    | -40.5% |          |
+| Aspinall v van Schie | Both players 5+ 180s                                       | +350   | 22.2%    | 13.3%    | -40.2% |          |
+| Aspinall v van Schie | Aspinall to win & over 5.5 180s & 1+ bullseye finish       | +400   | 20.0%    | 14.0%    | -30.1% |          |
+| Aspinall v van Schie | van Schie 2+ 100+ checkouts                                | +400   | 20.0%    | 13.2%    | -33.9% |          |
+| Aspinall v van Schie | Aspinall 3+ 100+ checkouts                                 | +500   | 16.7%    | 10.8%    | -35.3% |          |
+| Aspinall v van Schie | Aspinall to win & 3+ 100+ checkouts                        | +550   | 15.4%    | 9.7%     | -37.1% |          |
+| Aspinall v van Schie | van Schie 180 in every set                                 | +550   | 15.4%    | 8.3%     | -45.9% |          |
+| Aspinall v van Schie | van Schie over 3.5 180s & 2+ 100+ checkouts                | +700   | 12.5%    | 6.5%     | -48.2% |          |
+| Aspinall v van Schie | van Schie to win & hit first 180                           | +900   | 10.0%    | 6.9%     | -30.8% |          |
+| Aspinall v van Schie | Both players 2+ 100+ checkouts                             | +1000  | 9.1%     | 4.5%     | -50.5% |          |
+| Aspinall v van Schie | Both players 1+ bullseye finish                            | +1200  | 7.7%     | 6.8%     | -12.0% |          |
+| Aspinall v van Schie | Both players 180 in every set                              | +1200  | 7.7%     | 3.1%     | -59.9% |          |
+| Aspinall v van Schie | Both players 180 in every set & 2+ 100+ checkouts in match | +2000  | 4.8%     | 1.5%     | -67.6% |          |
+| Aspinall v van Schie | van Schie to win & over 3.5 180s & 1+ bullseye finish      | +2200  | 4.3%     | 2.8%     | -34.6% |          |
+| Aspinall v van Schie | van Schie to win & 180 in every set                        | +2500  | 3.8%     | 2.0%     | -48.6% |          |
+| Aspinall v van Schie | van Schie to win & 3+ 100+ checkouts                       | +3000  | 3.2%     | 1.4%     | -58.1% |          |
+| Woodhouse v Robb     | Match treble: Woodhouse wins, highest checkout, most 180s  | +120   | 45.5%    | 45.6%    | +0.2%  |          |
+| Woodhouse v Robb     | Match treble: Robb wins, highest checkout, most 180s       | +1600  | 5.9%     | 2.7%     | -53.9% |          |
+| Woodhouse v Robb     | Woodhouse to win & hit first 180                           | -120   | 54.5%    | 54.7%    | +0.3%  |          |
+| Woodhouse v Robb     | Woodhouse 180 in every set                                 | +250   | 28.6%    | 25.4%    | -11.1% |          |
+| Woodhouse v Robb     | Woodhouse to win & 180 in every set                        | +300   | 25.0%    | 23.4%    | -6.2%  |          |
+| Woodhouse v Robb     | Woodhouse over 4.5 180s & 2+ 100+ checkouts                | +400   | 20.0%    | 15.0%    | -25.1% |          |
+| Woodhouse v Robb     | 8+ 180s & 3+ 100+ checkouts in match                       | +450   | 18.2%    | 11.9%    | -34.4% |          |
+| Woodhouse v Robb     | Both players 5+ 180s                                       | +500   | 16.7%    | 9.0%     | -46.3% |          |
+| Woodhouse v Robb     | Robb 180 in every set                                      | +550   | 15.4%    | 7.3%     | -52.3% |          |
+| Woodhouse v Robb     | Robb 2+ 100+ checkouts                                     | +600   | 14.3%    | 11.1%    | -22.5% |          |
+| Woodhouse v Robb     | Woodhouse to win & over 4.5 180s & 1+ bullseye finish      | +600   | 14.3%    | 17.6%    | +23.5% |          |
+| Woodhouse v Robb     | Woodhouse 3+ 100+ checkouts                                | +700   | 12.5%    | 9.6%     | -22.9% |          |
+| Woodhouse v Robb     | Woodhouse to win & 3+ 100+ checkouts                       | +750   | 11.8%    | 8.7%     | -25.7% |          |
 | Woodhouse v Robb     | Robb to win & hit first 180                                | +900   | 10.0%    | 6.3%     | -36.6% |          |
-| Woodhouse v Robb     | Robb over 3.5 180s & 2+ 100+ checkouts                     | +1000  | 9.1%     | 4.8%     | -47.2% |          |
-| Woodhouse v Robb     | Both players 1+ bullseye finish                            | +1600  | 5.9%     | 7.7%     | +30.7% |          |
-| Woodhouse v Robb     | Both players 2+ 100+ checkouts                             | +1800  | 5.3%     | 3.6%     | -32.2% |          |
-| Woodhouse v Robb     | Both players 180 in every set                              | +2000  | 4.8%     | 1.8%     | -61.3% |          |
-| Woodhouse v Robb     | Robb to win & over 3.5 180s & 1+ bullseye finish           | +2800  | 3.4%     | 2.2%     | -37.4% |          |
-| Woodhouse v Robb     | Robb to win & 180 in every set                             | +3000  | 3.2%     | 1.5%     | -54.3% |          |
-| Woodhouse v Robb     | Both players 180 in every set & 2+ 100+ checkouts in match | +4000  | 2.4%     | 0.9%     | -64.7% |          |
-| Woodhouse v Robb     | Robb to win & 3+ 100+ checkouts                            | +4000  | 2.4%     | 1.0%     | -58.5% |          |
+| Woodhouse v Robb     | Robb over 3.5 180s & 2+ 100+ checkouts                     | +1000  | 9.1%     | 4.9%     | -46.0% |          |
+| Woodhouse v Robb     | Both players 1+ bullseye finish                            | +1600  | 5.9%     | 7.6%     | +29.7% |          |
+| Woodhouse v Robb     | Both players 2+ 100+ checkouts                             | +1800  | 5.3%     | 3.5%     | -33.4% |          |
+| Woodhouse v Robb     | Both players 180 in every set                              | +2000  | 4.8%     | 2.1%     | -56.3% |          |
+| Woodhouse v Robb     | Robb to win & over 3.5 180s & 1+ bullseye finish           | +2800  | 3.4%     | 2.2%     | -36.2% |          |
+| Woodhouse v Robb     | Robb to win & 180 in every set                             | +3000  | 3.2%     | 1.6%     | -51.9% |          |
+| Woodhouse v Robb     | Both players 180 in every set & 2+ 100+ checkouts in match | +4000  | 2.4%     | 1.0%     | -60.1% |          |
+| Woodhouse v Robb     | Robb to win & 3+ 100+ checkouts                            | +4000  | 2.4%     | 1.0%     | -59.2% |          |

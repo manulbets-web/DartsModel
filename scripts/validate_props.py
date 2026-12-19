@@ -24,7 +24,7 @@ import fit_180s as F1  # noqa: E402
 from darts.names import full_key  # noqa: E402
 from darts import nightly as N  # noqa: E402
 from darts.leg_model import LegParams, hold_break  # noqa: E402
-from darts.props import VISIT_FACTOR, leg_tilt, load_params  # noqa: E402
+from darts.props import STAGE_180, VISIT_FACTOR, leg_tilt, load_params, underdog_180  # noqa: E402
 
 N_ = np.arange(61)
 
@@ -44,13 +44,16 @@ def main() -> None:
         idx.setdefault(frozenset((r.k1, r.k2)), []).append(r)
     rows = []
     for f in F1.build():
-        c = [r for r in idx.get(frozenset((f["id1"], f["id2"])), []) if abs((r.d - pd.Timestamp(f["date"])).days) <= 1]
+        # World Championship rows in the backtest table carry the day the table was built, not the match day
+        tol = 12 if f["event"] == "wc" else 1
+        c = [r for r in idx.get(frozenset((f["id1"], f["id2"])), []) if abs((r.d - pd.Timestamp(f["date"])).days) <= tol]
         if len(c) != 1:
             continue
         r = c[0]
         flip = r.k1 != f["id1"]
         x1, x2 = (r.away_scores_180s, r.home_scores_180s) if flip else (r.home_scores_180s, r.away_scores_180s)
-        r1, r2 = pp.rate180(f["a1"], f["id1"]), pp.rate180(f["a2"], f["id2"])
+        r1 = pp.rate180(f["a1"], f["id1"]) * STAGE_180 * underdog_180(f["p_pin"])
+        r2 = pp.rate180(f["a2"], f["id2"]) * STAGE_180 * underdog_180(1 - f["p_pin"])
         h, k = hold_break(round(f["a1"] * 4) / 4, round(f["a2"] * 4) / 4, LEG)
         pl = 0.5 * (h + k)                                       # player 1's chance of a leg
         plain = (r1, r2)
@@ -70,7 +73,8 @@ def main() -> None:
         line = float(np.argmin(np.abs(np.cumsum(tot_pmf) - 0.5))) + 0.5
         g = lambda x: 0.5 * (pp.checkout_above(x, f["a1"]) + pp.checkout_above(x, f["a2"]))
         hc = max(r.home_highest_checkout, r.away_highest_checkout)
-        row = {"date": f["date"], "event": f["event"], "unit": f["unit"], "x1": x1, "x2": x2, "e1": float((f["P"] * r1 * v1).sum()), "e2": float((f["P"] * r2 * v2).sum()),
+        row = {"date": f["date"], "event": f["event"], "unit": f["unit"], "fav": max(f["p_pin"], 1 - f["p_pin"]),
+               "x_fav": x1 if f["p_pin"] >= 0.5 else x2, "x_dog": x2 if f["p_pin"] >= 0.5 else x1, "x1": x1, "x2": x2, "e1": float((f["P"] * r1 * v1).sum()), "e2": float((f["P"] * r2 * v2).sum()), "p1fav": f["p_pin"] >= 0.5, "id1": f["id1"], "id2": f["id2"], "a1": f["a1"], "a2": f["a2"], "pr1": pp.prior180(f["a1"]), "pr2": pp.prior180(f["a2"]),
                "ll_model": -np.log(max(q[out], 1e-9)), "ll_plain": -np.log(max(q0[out], 1e-9)), "ll_book": -np.log(max(f["tgt"][out], 1e-9)), "line": line,
                "p_over": float(tot_pmf[int(line) + 1:].sum()), "over": float(x1 + x2 > line),
                "legs": r.home_checkouts + r.away_checkouts, "e_legs": float((f["P"] * f["L"]).sum()),
@@ -79,6 +83,7 @@ def main() -> None:
             row[f"p_hc{x}"] = 1 - float((f["P"] * (1 - g(x)) ** f["L"]).sum()); row[f"hc{x}"] = float(hc > x)
         rows.append(row)
     t = pd.DataFrame(rows)
+    t.to_csv(ROOT / "reports" / "props_validation_matches.csv", index=False)
     L = ["# Prop prices against real match statistics\n",
          f"{len(t)} matches with a closing moneyline, a most-180s close and Sportradar statistics, {t.date.min()} to {t.date.max()}. "
          "Each is priced as on the board from the closing moneyline. The 180 test is partly in sample (season rates include these "

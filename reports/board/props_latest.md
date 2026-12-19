@@ -8,7 +8,7 @@ Trust differs by section. The match-model rows come from the same engine as the 
 
 ## de Decker v Kumar
 
-Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 86.3%. Expected 180s: de Decker 4.3, Kumar 2.0. Thin history for Kumar: treat every row as rough.
+Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 86.3%. Expected 180s: de Decker 4.4, Kumar 2.1. Thin history for Kumar: treat every row as rough.
 
 **From the match model**
 
@@ -35,24 +35,24 @@ Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 8
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 4.5    |    69.6% |        -229 |
-|                | over 5.5    |    55.9% |        -127 |
-|                | over 6.5    |    42.7% |        +134 |
-| de Decker 180s | over 2.5    |    75.5% |        -308 |
-|                | over 3.5    |    58.4% |        -140 |
-|                | over 4.5    |    41.6% |        +141 |
-| Kumar 180s     | over 0.5    |    84.3% |        -536 |
-|                | over 1.5    |    57.2% |        -134 |
-|                | over 2.5    |    32.2% |        +211 |
-| Most 180s      | de Decker   |    74.9% |        -299 |
-|                | tie         |    11.6% |        +766 |
-|                | Kumar       |    13.5% |        +639 |
+| Total 180s     | over 5.5    |    58.3% |        -140 |
+|                | over 6.5    |    45.1% |        +122 |
+|                | over 7.5    |    33.4% |        +200 |
+| de Decker 180s | over 3.5    |    60.3% |        -152 |
+|                | over 4.5    |    43.7% |        +129 |
+|                | over 5.5    |    29.4% |        +240 |
+| Kumar 180s     | over 0.5    |    85.1% |        -570 |
+|                | over 1.5    |    58.7% |        -142 |
+|                | over 2.5    |    33.6% |        +197 |
+| Most 180s      | de Decker   |    75.4% |        -307 |
+|                | tie         |    11.2% |        +789 |
+|                | Kumar       |    13.3% |        +649 |
 | First 180      | de Decker   |    68.0% |        -213 |
 |                | Kumar       |    32.0% |        +213 |
-| First leg 180  | yes         |    27.0% |        +270 |
-| First set 180s | over 0.5    |    79.8% |        -395 |
-|                | over 1.5    |    48.8% |        +105 |
-|                | over 2.5    |    23.8% |        +321 |
+| First leg 180  | yes         |    27.7% |        +261 |
+| First set 180s | over 0.5    |    80.7% |        -419 |
+|                | over 1.5    |    50.3% |        -101 |
+|                | over 2.5    |    25.1% |        +299 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -75,11 +75,11 @@ Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 8
 | First dart of match       | single 20   |    57.1% |        -133 |
 |                           | treble 20   |    32.8% |        +205 |
 |                           | any other   |    10.0% |        +895 |
-| Nine-dart finish          | yes         |     0.7% |      +13558 |
+| Nine-dart finish          | yes         |     0.8% |      +13162 |
 
 ## Pietreczko v Klose
 
-Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 53.7%. Expected 180s: Pietreczko 2.4, Klose 2.3. Thin history for Klose: treat every row as rough.
+Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 53.7%. Expected 180s: Pietreczko 2.5, Klose 2.4. Thin history for Klose: treat every row as rough.
 
 **From the match model**
 
@@ -106,24 +106,24 @@ Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 
 
 | Market          | Selection   |   Fair % |   Fair odds |
 |:----------------|:------------|---------:|------------:|
-| Total 180s      | over 3.5    |    66.2% |        -195 |
-|                 | over 4.5    |    49.5% |        +102 |
-|                 | over 5.5    |    34.3% |        +191 |
-| Pietreczko 180s | over 1.5    |    67.3% |        -206 |
-|                 | over 2.5    |    42.9% |        +133 |
-|                 | over 3.5    |    23.7% |        +323 |
-| Klose 180s      | over 1.5    |    64.7% |        -183 |
-|                 | over 2.5    |    39.9% |        +151 |
-|                 | over 3.5    |    21.1% |        +373 |
-| Most 180s       | Pietreczko  |    42.7% |        +134 |
-|                 | tie         |    19.0% |        +426 |
-|                 | Klose       |    38.3% |        +161 |
+| Total 180s      | over 3.5    |    68.1% |        -213 |
+|                 | over 4.5    |    51.8% |        -107 |
+|                 | over 5.5    |    36.5% |        +174 |
+| Pietreczko 180s | over 1.5    |    68.8% |        -220 |
+|                 | over 2.5    |    44.7% |        +124 |
+|                 | over 3.5    |    25.1% |        +298 |
+| Klose 180s      | over 1.5    |    66.2% |        -196 |
+|                 | over 2.5    |    41.5% |        +141 |
+|                 | over 3.5    |    22.5% |        +344 |
+| Most 180s       | Pietreczko  |    42.9% |        +133 |
+|                 | tie         |    18.7% |        +435 |
+|                 | Klose       |    38.4% |        +160 |
 | First 180       | Pietreczko  |    51.3% |        -105 |
 |                 | Klose       |    48.7% |        +105 |
-| First leg 180   | yes         |    19.3% |        +418 |
-| First set 180s  | over 0.5    |    67.9% |        -212 |
-|                 | over 1.5    |    32.4% |        +208 |
-|                 | over 2.5    |    11.8% |        +745 |
+| First leg 180   | yes         |    19.8% |        +405 |
+| First set 180s  | over 0.5    |    69.0% |        -222 |
+|                 | over 1.5    |    33.7% |        +197 |
+|                 | over 2.5    |    12.6% |        +695 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -146,11 +146,11 @@ Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 
 | First dart of match        | single 20   |    57.1% |        -133 |
 |                            | treble 20   |    32.8% |        +205 |
 |                            | any other   |    10.0% |        +895 |
-| Nine-dart finish           | yes         |     0.6% |      +18008 |
+| Nine-dart finish           | yes         |     0.6% |      +17482 |
 
 ## Aspinall v van Schie
 
-Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83.8%. Expected 180s: Aspinall 5.3, van Schie 2.8.
+Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83.8%. Expected 180s: Aspinall 5.5, van Schie 2.9.
 
 **From the match model**
 
@@ -177,24 +177,24 @@ Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    63.8% |        -176 |
-|                | over 7.5    |    52.3% |        -109 |
-|                | over 8.5    |    41.3% |        +142 |
-| Aspinall 180s  | over 3.5    |    72.1% |        -259 |
-|                | over 4.5    |    57.1% |        -133 |
-|                | over 5.5    |    42.4% |        +136 |
-| van Schie 180s | over 1.5    |    73.4% |        -277 |
-|                | over 2.5    |    50.7% |        -103 |
-|                | over 3.5    |    30.8% |        +225 |
-| Most 180s      | Aspinall    |    74.6% |        -294 |
-|                | tie         |    10.3% |        +874 |
-|                | van Schie   |    15.1% |        +562 |
+| Total 180s     | over 6.5    |    66.1% |        -195 |
+|                | over 7.5    |    54.9% |        -122 |
+|                | over 8.5    |    43.9% |        +128 |
+| Aspinall 180s  | over 4.5    |    59.2% |        -145 |
+|                | over 5.5    |    44.7% |        +124 |
+|                | over 6.5    |    31.8% |        +214 |
+| van Schie 180s | over 1.5    |    74.8% |        -296 |
+|                | over 2.5    |    52.5% |        -111 |
+|                | over 3.5    |    32.5% |        +208 |
+| Most 180s      | Aspinall    |    75.1% |        -302 |
+|                | tie         |    10.0% |        +900 |
+|                | van Schie   |    14.9% |        +571 |
 | First 180      | Aspinall    |    65.4% |        -189 |
 |                | van Schie   |    34.6% |        +189 |
-| First leg 180  | yes         |    32.6% |        +206 |
-| First set 180s | over 0.5    |    86.5% |        -643 |
-|                | over 1.5    |    60.9% |        -156 |
-|                | over 2.5    |    35.2% |        +184 |
+| First leg 180  | yes         |    33.4% |        +199 |
+| First set 180s | over 0.5    |    87.3% |        -687 |
+|                | over 1.5    |    62.4% |        -166 |
+|                | over 2.5    |    36.8% |        +172 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -217,11 +217,11 @@ Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83
 | First dart of match       | single 20   |    55.6% |        -125 |
 |                           | treble 20   |    35.8% |        +179 |
 |                           | any other   |     8.6% |       +1064 |
-| Nine-dart finish          | yes         |     0.9% |      +10532 |
+| Nine-dart finish          | yes         |     1.0% |      +10224 |
 
 ## Woodhouse v Robb
 
-Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 86.0%. Expected 180s: Woodhouse 4.4, Robb 2.6. Thin history for Robb: treat every row as rough.
+Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 86.0%. Expected 180s: Woodhouse 4.5, Robb 2.7. Thin history for Robb: treat every row as rough.
 
 **From the match model**
 
@@ -248,24 +248,24 @@ Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 8
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 5.5    |    64.3% |        -180 |
-|                | over 6.5    |    51.5% |        -106 |
-|                | over 7.5    |    39.5% |        +153 |
-| Woodhouse 180s | over 3.5    |    59.9% |        -150 |
-|                | over 4.5    |    43.2% |        +131 |
-|                | over 5.5    |    29.0% |        +245 |
-| Robb 180s      | over 1.5    |    70.1% |        -235 |
-|                | over 2.5    |    46.5% |        +115 |
-|                | over 3.5    |    27.0% |        +271 |
-| Most 180s      | Woodhouse   |    67.5% |        -207 |
-|                | tie         |    12.7% |        +685 |
-|                | Robb        |    19.8% |        +406 |
+| Total 180s     | over 5.5    |    66.5% |        -198 |
+|                | over 6.5    |    54.0% |        -117 |
+|                | over 7.5    |    42.0% |        +138 |
+| Woodhouse 180s | over 3.5    |    61.9% |        -162 |
+|                | over 4.5    |    45.3% |        +121 |
+|                | over 5.5    |    30.9% |        +224 |
+| Robb 180s      | over 1.5    |    71.5% |        -251 |
+|                | over 2.5    |    48.2% |        +107 |
+|                | over 3.5    |    28.5% |        +250 |
+| Most 180s      | Woodhouse   |    67.9% |        -212 |
+|                | tie         |    12.5% |        +702 |
+|                | Robb        |    19.6% |        +410 |
 | First 180      | Woodhouse   |    62.5% |        -167 |
 |                | Robb        |    37.5% |        +167 |
-| First leg 180  | yes         |    29.3% |        +241 |
-| First set 180s | over 0.5    |    82.8% |        -482 |
-|                | over 1.5    |    53.9% |        -117 |
-|                | over 2.5    |    28.3% |        +254 |
+| First leg 180  | yes         |    30.0% |        +233 |
+| First set 180s | over 0.5    |    83.7% |        -513 |
+|                | over 1.5    |    55.4% |        -124 |
+|                | over 2.5    |    29.7% |        +237 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -288,11 +288,11 @@ Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 8
 | First dart of match       | single 20   |    57.7% |        -136 |
 |                           | treble 20   |    31.9% |        +213 |
 |                           | any other   |    10.4% |        +861 |
-| Nine-dart finish          | yes         |     0.8% |      +12203 |
+| Nine-dart finish          | yes         |     0.8% |      +11846 |
 
 ## Dekker v White
 
-Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7%. Expected 180s: Dekker 3.3, White 2.8.
+Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7%. Expected 180s: Dekker 3.4, White 2.9.
 
 **From the match model**
 
@@ -319,24 +319,24 @@ Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 4.5    |    68.5% |        -218 |
-|                | over 5.5    |    54.5% |        -120 |
-|                | over 6.5    |    40.9% |        +144 |
-| Dekker 180s    | over 2.5    |    60.7% |        -154 |
-|                | over 3.5    |    40.6% |        +146 |
-|                | over 4.5    |    24.5% |        +309 |
-| White 180s     | over 1.5    |    74.6% |        -294 |
-|                | over 2.5    |    52.2% |        -109 |
-|                | over 3.5    |    32.0% |        +212 |
-| Most 180s      | Dekker      |    48.3% |        +107 |
-|                | tie         |    16.3% |        +514 |
-|                | White       |    35.4% |        +182 |
+| Total 180s     | over 5.5    |    56.9% |        -132 |
+|                | over 6.5    |    43.4% |        +131 |
+|                | over 7.5    |    31.3% |        +219 |
+| Dekker 180s    | over 2.5    |    62.4% |        -166 |
+|                | over 3.5    |    42.5% |        +135 |
+|                | over 4.5    |    26.1% |        +283 |
+| White 180s     | over 1.5    |    75.9% |        -316 |
+|                | over 2.5    |    54.0% |        -117 |
+|                | over 3.5    |    33.8% |        +196 |
+| Most 180s      | Dekker      |    48.5% |        +106 |
+|                | tie         |    16.0% |        +525 |
+|                | White       |    35.5% |        +182 |
 | First 180      | Dekker      |    53.6% |        -115 |
 |                | White       |    46.4% |        +115 |
-| First leg 180  | yes         |    24.2% |        +313 |
-| First set 180s | over 0.5    |    76.7% |        -329 |
-|                | over 1.5    |    44.0% |        +127 |
-|                | over 2.5    |    19.8% |        +405 |
+| First leg 180  | yes         |    24.9% |        +302 |
+| First set 180s | over 0.5    |    77.7% |        -348 |
+|                | over 1.5    |    45.4% |        +120 |
+|                | over 2.5    |    20.9% |        +378 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -359,11 +359,11 @@ Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7
 | First dart of match       | single 20   |    57.6% |        -136 |
 |                           | treble 20   |    32.9% |        +204 |
 |                           | any other   |     9.5% |        +952 |
-| Nine-dart finish          | yes         |     0.7% |      +13941 |
+| Nine-dart finish          | yes         |     0.7% |      +13533 |
 
 ## Cullen v Williams
 
-Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.1%. Expected 180s: Cullen 4.9, Williams 4.2.
+Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.1%. Expected 180s: Cullen 5.0, Williams 4.4.
 
 **From the match model**
 
@@ -390,24 +390,24 @@ Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.1
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 7.5    |    63.6% |        -174 |
-|                | over 8.5    |    52.8% |        -112 |
-|                | over 9.5    |    42.3% |        +136 |
-| Cullen 180s    | over 3.5    |    67.4% |        -207 |
-|                | over 4.5    |    51.3% |        -105 |
-|                | over 5.5    |    36.3% |        +176 |
-| Williams 180s  | over 2.5    |    75.4% |        -307 |
-|                | over 3.5    |    58.1% |        -139 |
-|                | over 4.5    |    41.0% |        +144 |
-| Most 180s      | Cullen      |    51.3% |        -105 |
-|                | tie         |    13.0% |        +670 |
+| Total 180s     | over 8.5    |    55.6% |        -125 |
+|                | over 9.5    |    45.2% |        +121 |
+|                | over 10.5   |    35.5% |        +182 |
+| Cullen 180s    | over 3.5    |    69.3% |        -226 |
+|                | over 4.5    |    53.5% |        -115 |
+|                | over 5.5    |    38.5% |        +160 |
+| Williams 180s  | over 3.5    |    60.1% |        -151 |
+|                | over 4.5    |    43.1% |        +132 |
+|                | over 5.5    |    28.6% |        +250 |
+| Most 180s      | Cullen      |    51.5% |        -106 |
+|                | tie         |    12.8% |        +683 |
 |                | Williams    |    35.7% |        +180 |
 | First 180      | Cullen      |    53.6% |        -116 |
 |                | Williams    |    46.4% |        +116 |
-| First leg 180  | yes         |    33.7% |        +197 |
-| First set 180s | over 1.5    |    64.1% |        -178 |
-|                | over 2.5    |    38.5% |        +159 |
-|                | over 3.5    |    19.6% |        +409 |
+| First leg 180  | yes         |    34.5% |        +190 |
+| First set 180s | over 1.5    |    65.6% |        -190 |
+|                | over 2.5    |    40.2% |        +149 |
+|                | over 3.5    |    21.0% |        +377 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -430,11 +430,11 @@ Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.1
 | First dart of match       | single 20   |    58.7% |        -142 |
 |                           | treble 20   |    31.8% |        +214 |
 |                           | any other   |     9.5% |        +955 |
-| Nine-dart finish          | yes         |     1.1% |       +9351 |
+| Nine-dart finish          | yes         |     1.1% |       +9077 |
 
 ## Doets v Scutt
 
-Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.2%. Expected 180s: Doets 5.2, Scutt 4.3.
+Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.2%. Expected 180s: Doets 5.3, Scutt 4.4.
 
 **From the match model**
 
@@ -461,24 +461,24 @@ Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.2%
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 8.5    |    56.5% |        -130 |
-|                | over 9.5    |    46.3% |        +116 |
-|                | over 10.5   |    36.8% |        +172 |
-| Doets 180s     | over 3.5    |    71.2% |        -248 |
-|                | over 4.5    |    55.9% |        -127 |
-|                | over 5.5    |    41.1% |        +143 |
-| Scutt 180s     | over 3.5    |    59.1% |        -145 |
-|                | over 4.5    |    42.3% |        +137 |
-|                | over 5.5    |    28.0% |        +258 |
-| Most 180s      | Doets       |    54.3% |        -119 |
-|                | tie         |    12.5% |        +699 |
+| Total 180s     | over 8.5    |    59.2% |        -145 |
+|                | over 9.5    |    49.1% |        +104 |
+|                | over 10.5   |    39.6% |        +153 |
+| Doets 180s     | over 4.5    |    58.1% |        -139 |
+|                | over 5.5    |    43.4% |        +130 |
+|                | over 6.5    |    30.5% |        +228 |
+| Scutt 180s     | over 3.5    |    61.1% |        -157 |
+|                | over 4.5    |    44.4% |        +125 |
+|                | over 5.5    |    29.9% |        +235 |
+| Most 180s      | Doets       |    54.5% |        -120 |
+|                | tie         |    12.3% |        +713 |
 |                | Scutt       |    33.2% |        +201 |
 | First 180      | Doets       |    54.4% |        -119 |
 |                | Scutt       |    45.6% |        +119 |
-| First leg 180  | yes         |    35.9% |        +178 |
-| First set 180s | over 1.5    |    67.6% |        -209 |
-|                | over 2.5    |    42.6% |        +135 |
-|                | over 3.5    |    22.9% |        +336 |
+| First leg 180  | yes         |    36.8% |        +172 |
+| First set 180s | over 1.5    |    69.1% |        -223 |
+|                | over 2.5    |    44.4% |        +125 |
+|                | over 3.5    |    24.4% |        +310 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -501,11 +501,11 @@ Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.2%
 | First dart of match       | single 20   |    57.7% |        -136 |
 |                           | treble 20   |    33.3% |        +200 |
 |                           | any other   |     9.0% |       +1012 |
-| Nine-dart finish          | yes         |     1.1% |       +8945 |
+| Nine-dart finish          | yes         |     1.1% |       +8683 |
 
 ## Greaves v Clemens
 
-Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.9%. Expected 180s: Greaves 4.6, Clemens 4.4.
+Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.9%. Expected 180s: Greaves 4.8, Clemens 4.5.
 
 **From the match model**
 
@@ -532,24 +532,24 @@ Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 7.5    |    62.6% |        -167 |
-|                | over 8.5    |    51.8% |        -107 |
-|                | over 9.5    |    41.4% |        +142 |
-| Greaves 180s   | over 3.5    |    64.0% |        -178 |
-|                | over 4.5    |    47.4% |        +111 |
-|                | over 5.5    |    32.6% |        +206 |
-| Clemens 180s   | over 3.5    |    60.4% |        -153 |
-|                | over 4.5    |    43.5% |        +130 |
-|                | over 5.5    |    29.0% |        +245 |
-| Most 180s      | Greaves     |    46.3% |        +116 |
-|                | tie         |    13.3% |        +654 |
-|                | Clemens     |    40.4% |        +148 |
+| Total 180s     | over 7.5    |    65.1% |        -187 |
+|                | over 8.5    |    54.6% |        -120 |
+|                | over 9.5    |    44.2% |        +126 |
+| Greaves 180s   | over 3.5    |    65.9% |        -194 |
+|                | over 4.5    |    49.6% |        +101 |
+|                | over 5.5    |    34.7% |        +188 |
+| Clemens 180s   | over 3.5    |    62.4% |        -166 |
+|                | over 4.5    |    45.7% |        +119 |
+|                | over 5.5    |    31.0% |        +223 |
+| Most 180s      | Greaves     |    46.5% |        +115 |
+|                | tie         |    13.0% |        +667 |
+|                | Clemens     |    40.5% |        +147 |
 | First 180      | Greaves     |    51.2% |        -105 |
 |                | Clemens     |    48.8% |        +105 |
-| First leg 180  | yes         |    33.6% |        +198 |
-| First set 180s | over 1.5    |    63.7% |        -176 |
-|                | over 2.5    |    38.2% |        +162 |
-|                | over 3.5    |    19.4% |        +416 |
+| First leg 180  | yes         |    34.4% |        +191 |
+| First set 180s | over 1.5    |    65.2% |        -188 |
+|                | over 2.5    |    39.9% |        +151 |
+|                | over 3.5    |    20.7% |        +383 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -572,11 +572,11 @@ Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.
 | First dart of match       | single 20   |    59.5% |        -147 |
 |                           | treble 20   |    32.3% |        +210 |
 |                           | any other   |     8.2% |       +1117 |
-| Nine-dart finish          | yes         |     1.0% |       +9444 |
+| Nine-dart finish          | yes         |     1.1% |       +9168 |
 
 ## Littler v Sevada
 
-Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.9%. Expected 180s: Littler 5.9, Sevada 2.0. Thin history for Sevada: treat every row as rough.
+Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.9%. Expected 180s: Littler 6.1, Sevada 2.1. Thin history for Sevada: treat every row as rough.
 
 **From the match model**
 
@@ -603,24 +603,24 @@ Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    61.5% |        -160 |
-|                | over 7.5    |    49.5% |        +102 |
-|                | over 8.5    |    38.4% |        +161 |
-| Littler 180s   | over 4.5    |    64.6% |        -182 |
-|                | over 5.5    |    50.2% |        -101 |
-|                | over 6.5    |    36.9% |        +171 |
-| Sevada 180s    | over 0.5    |    84.6% |        -547 |
-|                | over 1.5    |    57.5% |        -135 |
-|                | over 2.5    |    32.3% |        +210 |
-| Most 180s      | Littler     |    87.5% |        -700 |
-|                | tie         |     6.4% |       +1473 |
-|                | Sevada      |     6.1% |       +1526 |
+| Total 180s     | over 6.5    |    63.9% |        -177 |
+|                | over 7.5    |    52.1% |        -109 |
+|                | over 8.5    |    40.9% |        +144 |
+| Littler 180s   | over 4.5    |    66.7% |        -200 |
+|                | over 5.5    |    52.5% |        -111 |
+|                | over 6.5    |    39.2% |        +155 |
+| Sevada 180s    | over 0.5    |    85.3% |        -582 |
+|                | over 1.5    |    59.0% |        -144 |
+|                | over 2.5    |    33.8% |        +196 |
+| Most 180s      | Littler     |    87.9% |        -728 |
+|                | tie         |     6.1% |       +1538 |
+|                | Sevada      |     6.0% |       +1575 |
 | First 180      | Littler     |    74.4% |        -290 |
 |                | Sevada      |    25.6% |        +290 |
-| First leg 180  | yes         |    36.2% |        +176 |
-| First set 180s | over 1.5    |    64.9% |        -185 |
-|                | over 2.5    |    39.6% |        +153 |
-|                | over 3.5    |    20.6% |        +385 |
+| First leg 180  | yes         |    37.1% |        +170 |
+| First set 180s | over 1.5    |    66.4% |        -197 |
+|                | over 2.5    |    41.3% |        +142 |
+|                | over 3.5    |    22.0% |        +355 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -643,11 +643,11 @@ Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.
 | First dart of match       | single 20   |    53.5% |        -115 |
 |                           | treble 20   |    35.9% |        +178 |
 |                           | any other   |    10.5% |        +848 |
-| Nine-dart finish          | yes         |     0.9% |      +10789 |
+| Nine-dart finish          | yes         |     0.9% |      +10474 |
 
 ## Wattimena v Evans
 
-Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 67.9%. Expected 180s: Wattimena 4.3, Evans 3.8.
+Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 67.9%. Expected 180s: Wattimena 4.4, Evans 4.0.
 
 **From the match model**
 
@@ -674,24 +674,24 @@ Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 6
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    64.8% |        -184 |
-|                | over 7.5    |    53.2% |        -114 |
-|                | over 8.5    |    42.0% |        +138 |
-| Wattimena 180s | over 2.5    |    75.7% |        -311 |
-|                | over 3.5    |    58.4% |        -141 |
-|                | over 4.5    |    41.4% |        +141 |
-| Evans 180s     | over 2.5    |    70.2% |        -236 |
-|                | over 3.5    |    51.5% |        -106 |
-|                | over 4.5    |    34.5% |        +190 |
-| Most 180s      | Wattimena   |    48.4% |        +107 |
-|                | tie         |    14.0% |        +614 |
-|                | Evans       |    37.6% |        +166 |
+| Total 180s     | over 7.5    |    55.9% |        -127 |
+|                | over 8.5    |    44.7% |        +124 |
+|                | over 9.5    |    34.4% |        +190 |
+| Wattimena 180s | over 3.5    |    60.4% |        -153 |
+|                | over 4.5    |    43.6% |        +130 |
+|                | over 5.5    |    29.1% |        +244 |
+| Evans 180s     | over 2.5    |    71.9% |        -255 |
+|                | over 3.5    |    53.6% |        -115 |
+|                | over 4.5    |    36.4% |        +174 |
+| Most 180s      | Wattimena   |    48.5% |        +106 |
+|                | tie         |    13.8% |        +626 |
+|                | Evans       |    37.7% |        +165 |
 | First 180      | Wattimena   |    52.3% |        -110 |
 |                | Evans       |    47.7% |        +110 |
-| First leg 180  | yes         |    31.1% |        +222 |
-| First set 180s | over 0.5    |    85.5% |        -589 |
-|                | over 1.5    |    58.8% |        -142 |
-|                | over 2.5    |    32.9% |        +204 |
+| First leg 180  | yes         |    31.9% |        +214 |
+| First set 180s | over 0.5    |    86.3% |        -628 |
+|                | over 1.5    |    60.3% |        -152 |
+|                | over 2.5    |    34.5% |        +190 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -714,11 +714,11 @@ Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 6
 | First dart of match       | single 20   |    56.9% |        -132 |
 |                           | treble 20   |    32.7% |        +205 |
 |                           | any other   |    10.3% |        +867 |
-| Nine-dart finish          | yes         |     0.9% |      +10495 |
+| Nine-dart finish          | yes         |     1.0% |      +10188 |
 
 ## Gawlas v Manby
 
-Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Gawlas to win 31.3%. Expected 180s: Gawlas 4.1, Manby 3.3.
+Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Gawlas to win 31.3%. Expected 180s: Gawlas 4.2, Manby 3.4.
 
 **From the match model**
 
@@ -745,24 +745,24 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Gawlas to win 31.3
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    56.4% |        -129 |
-|                | over 7.5    |    44.3% |        +126 |
-|                | over 8.5    |    33.3% |        +200 |
-| Gawlas 180s    | over 2.5    |    73.2% |        -273 |
-|                | over 3.5    |    55.4% |        -124 |
-|                | over 4.5    |    38.4% |        +160 |
-| Manby 180s     | over 2.5    |    60.4% |        -152 |
-|                | over 3.5    |    40.4% |        +147 |
-|                | over 4.5    |    24.4% |        +309 |
-| Most 180s      | Gawlas      |    54.0% |        -117 |
-|                | tie         |    14.3% |        +599 |
+| Total 180s     | over 6.5    |    58.9% |        -143 |
+|                | over 7.5    |    46.9% |        +113 |
+|                | over 8.5    |    35.8% |        +179 |
+| Gawlas 180s    | over 2.5    |    74.8% |        -296 |
+|                | over 3.5    |    57.4% |        -135 |
+|                | over 4.5    |    40.5% |        +147 |
+| Manby 180s     | over 2.5    |    62.1% |        -164 |
+|                | over 3.5    |    42.3% |        +136 |
+|                | over 4.5    |    26.1% |        +284 |
+| Most 180s      | Gawlas      |    54.3% |        -119 |
+|                | tie         |    14.1% |        +611 |
 |                | Manby       |    31.7% |        +216 |
 | First 180      | Gawlas      |    56.0% |        -127 |
 |                | Manby       |    44.0% |        +127 |
-| First leg 180  | yes         |    28.9% |        +246 |
-| First set 180s | over 0.5    |    82.9% |        -484 |
-|                | over 1.5    |    54.0% |        -117 |
-|                | over 2.5    |    28.3% |        +253 |
+| First leg 180  | yes         |    29.6% |        +238 |
+| First set 180s | over 0.5    |    83.7% |        -514 |
+|                | over 1.5    |    55.5% |        -125 |
+|                | over 2.5    |    29.8% |        +236 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -785,11 +785,11 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Gawlas to win 31.3
 | First dart of match       | single 20   |    58.7% |        -142 |
 |                           | treble 20   |    31.0% |        +222 |
 |                           | any other   |    10.3% |        +873 |
-| Nine-dart finish          | yes         |     0.9% |      +11586 |
+| Nine-dart finish          | yes         |     0.9% |      +11248 |
 
 ## Schindler v Sedlacek
 
-Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Schindler to win 64.1%. Expected 180s: Schindler 4.5, Sedlacek 3.6.
+Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Schindler to win 64.1%. Expected 180s: Schindler 4.7, Sedlacek 3.7.
 
 **From the match model**
 
@@ -816,24 +816,24 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Schindler to win 6
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    64.7% |        -183 |
-|                | over 7.5    |    53.0% |        -113 |
-|                | over 8.5    |    41.7% |        +140 |
-| Schindler 180s | over 3.5    |    62.6% |        -168 |
-|                | over 4.5    |    45.9% |        +118 |
-|                | over 5.5    |    31.2% |        +221 |
-| Sedlacek 180s  | over 2.5    |    65.7% |        -192 |
-|                | over 3.5    |    46.2% |        +117 |
-|                | over 4.5    |    29.4% |        +241 |
-| Most 180s      | Schindler   |    55.9% |        -127 |
-|                | tie         |    13.5% |        +642 |
-|                | Sedlacek    |    30.7% |        +226 |
+| Total 180s     | over 7.5    |    55.6% |        -125 |
+|                | over 8.5    |    44.4% |        +125 |
+|                | over 9.5    |    34.2% |        +193 |
+| Schindler 180s | over 3.5    |    64.6% |        -183 |
+|                | over 4.5    |    48.1% |        +108 |
+|                | over 5.5    |    33.2% |        +201 |
+| Sedlacek 180s  | over 2.5    |    67.4% |        -207 |
+|                | over 3.5    |    48.2% |        +108 |
+|                | over 4.5    |    31.2% |        +220 |
+| Most 180s      | Schindler   |    56.2% |        -128 |
+|                | tie         |    13.2% |        +655 |
+|                | Sedlacek    |    30.6% |        +227 |
 | First 180      | Schindler   |    56.0% |        -127 |
 |                | Sedlacek    |    44.0% |        +127 |
-| First leg 180  | yes         |    30.8% |        +224 |
-| First set 180s | over 0.5    |    85.3% |        -579 |
-|                | over 1.5    |    58.3% |        -140 |
-|                | over 2.5    |    32.5% |        +208 |
+| First leg 180  | yes         |    31.6% |        +217 |
+| First set 180s | over 0.5    |    86.1% |        -617 |
+|                | over 1.5    |    59.9% |        -149 |
+|                | over 2.5    |    34.1% |        +194 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -856,11 +856,11 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Schindler to win 6
 | First dart of match       | single 20   |    56.6% |        -130 |
 |                           | treble 20   |    31.3% |        +219 |
 |                           | any other   |    12.1% |        +729 |
-| Nine-dart finish          | yes         |     0.9% |      +10528 |
+| Nine-dart finish          | yes         |     1.0% |      +10220 |
 
 ## Humphries v Brooks
 
-Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Humphries to win 86.8%. Expected 180s: Humphries 5.0, Brooks 4.0.
+Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Humphries to win 86.8%. Expected 180s: Humphries 5.1, Brooks 4.2.
 
 **From the match model**
 
@@ -887,24 +887,24 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Humphries to win 8
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 7.5    |    62.0% |        -163 |
-|                | over 8.5    |    51.3% |        -105 |
-|                | over 9.5    |    41.2% |        +143 |
-| Humphries 180s | over 3.5    |    68.5% |        -217 |
-|                | over 4.5    |    52.8% |        -112 |
-|                | over 5.5    |    38.0% |        +163 |
-| Brooks 180s    | over 2.5    |    72.5% |        -264 |
-|                | over 3.5    |    54.5% |        -120 |
-|                | over 4.5    |    37.6% |        +166 |
-| Most 180s      | Humphries   |    55.2% |        -123 |
-|                | tie         |    12.8% |        +682 |
-|                | Brooks      |    32.0% |        +213 |
+| Total 180s     | over 7.5    |    64.5% |        -181 |
+|                | over 8.5    |    54.0% |        -117 |
+|                | over 9.5    |    43.9% |        +128 |
+| Humphries 180s | over 3.5    |    70.3% |        -237 |
+|                | over 4.5    |    54.9% |        -122 |
+|                | over 5.5    |    40.2% |        +149 |
+| Brooks 180s    | over 2.5    |    74.1% |        -286 |
+|                | over 3.5    |    56.5% |        -130 |
+|                | over 4.5    |    39.7% |        +152 |
+| Most 180s      | Humphries   |    55.5% |        -125 |
+|                | tie         |    12.6% |        +695 |
+|                | Brooks      |    31.9% |        +213 |
 | First 180      | Humphries   |    54.8% |        -121 |
 |                | Brooks      |    45.2% |        +121 |
-| First leg 180  | yes         |    36.3% |        +176 |
-| First set 180s | over 1.5    |    67.3% |        -206 |
-|                | over 2.5    |    42.3% |        +136 |
-|                | over 3.5    |    22.7% |        +340 |
+| First leg 180  | yes         |    37.1% |        +169 |
+| First set 180s | over 1.5    |    68.8% |        -221 |
+|                | over 2.5    |    44.1% |        +127 |
+|                | over 3.5    |    24.2% |        +313 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -927,11 +927,11 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. Humphries to win 8
 | First dart of match       | single 20   |    57.6% |        -136 |
 |                           | treble 20   |    33.5% |        +198 |
 |                           | any other   |     8.9% |       +1022 |
-| Nine-dart finish          | yes         |     1.1% |       +9403 |
+| Nine-dart finish          | yes         |     1.1% |       +9128 |
 
 ## O’Connor v Edhouse
 
-Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. O’Connor to win 62.5%. Expected 180s: O’Connor 4.2, Edhouse 3.4.
+Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. O’Connor to win 62.5%. Expected 180s: O’Connor 4.4, Edhouse 3.5.
 
 **From the match model**
 
@@ -958,24 +958,24 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. O’Connor to win 
 
 | Market         | Selection   |   Fair % |   Fair odds |
 |:---------------|:------------|---------:|------------:|
-| Total 180s     | over 6.5    |    59.7% |        -148 |
-|                | over 7.5    |    47.6% |        +110 |
-|                | over 8.5    |    36.3% |        +175 |
-| O’Connor 180s  | over 2.5    |    75.4% |        -307 |
-|                | over 3.5    |    58.1% |        -139 |
-|                | over 4.5    |    41.0% |        +144 |
-| Edhouse 180s   | over 2.5    |    62.7% |        -168 |
-|                | over 3.5    |    42.8% |        +134 |
-|                | over 4.5    |    26.3% |        +280 |
-| Most 180s      | O’Connor    |    54.4% |        -119 |
-|                | tie         |    14.1% |        +612 |
-|                | Edhouse     |    31.5% |        +217 |
+| Total 180s     | over 6.5    |    62.1% |        -164 |
+|                | over 7.5    |    50.2% |        -101 |
+|                | over 8.5    |    38.9% |        +157 |
+| O’Connor 180s  | over 3.5    |    60.1% |        -151 |
+|                | over 4.5    |    43.2% |        +132 |
+|                | over 5.5    |    28.6% |        +249 |
+| Edhouse 180s   | over 2.5    |    64.4% |        -181 |
+|                | over 3.5    |    44.7% |        +124 |
+|                | over 4.5    |    28.0% |        +257 |
+| Most 180s      | O’Connor    |    54.7% |        -121 |
+|                | tie         |    13.8% |        +624 |
+|                | Edhouse     |    31.5% |        +218 |
 | First 180      | O’Connor    |    55.6% |        -125 |
 |                | Edhouse     |    44.4% |        +125 |
-| First leg 180  | yes         |    29.3% |        +242 |
-| First set 180s | over 0.5    |    83.6% |        -508 |
-|                | over 1.5    |    55.1% |        -123 |
-|                | over 2.5    |    29.4% |        +240 |
+| First leg 180  | yes         |    30.0% |        +233 |
+| First set 180s | over 0.5    |    84.4% |        -540 |
+|                | over 1.5    |    56.7% |        -131 |
+|                | over 2.5    |    30.8% |        +224 |
 
 **Checkouts, bullseyes, nine-darter, first dart (rough)**
 
@@ -998,4 +998,4 @@ Mon 21 Dec 07:30 ET, PDC World Championship, first to 3 sets. O’Connor to win 
 | First dart of match       | single 20   |    58.5% |        -141 |
 |                           | treble 20   |    32.6% |        +207 |
 |                           | any other   |     8.9% |       +1029 |
-| Nine-dart finish          | yes         |     0.9% |      +11185 |
+| Nine-dart finish          | yes         |     0.9% |      +10857 |

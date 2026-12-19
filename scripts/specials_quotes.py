@@ -43,7 +43,7 @@ def main() -> None:
         sd = np.sqrt(rp.form_sd ** 2 + 9.0 / (0.5 * (n1 + n2) + rp.n0))
         shift, _ = fit_to_market(h.win_p1, mu1, mu2, sd, fmt, leg)
         mid, gap = 0.5 * (mu1 + mu2), (mu1 - mu2) + shift
-        S = simulate(mid + gap / 2, mid - gap / 2, sd, fmt, leg, pp, full_key(h.p1), full_key(h.p2), n=200_000)
+        S = simulate(mid + gap / 2, mid - gap / 2, sd, fmt, leg, pp, full_key(h.p1), full_key(h.p2), n=200_000, p_win=float(h.win_p1))
         for i in g.index:
             a = float(q.at[i, "american"])
             dec = 1 + (a / 100 if a > 0 else 100 / -a)

@@ -50,6 +50,20 @@ def leg_tilt(p_leg: float, usual: float) -> float:
     return f(p_leg) / f(usual)
 
 
+# Against real counts over 542 matches (reports/props_validation.md, double-start Grand Prix left out) the model's
+# 180s ran 3.5% low, so rates are raised by STAGE_180; totals then go over the model's even-money line 48.7% of the time
+# against 50.1% predicted, and 51.5% against 50.3% in the 68 matches with an 80%+ favourite.
+# Tested and not used: a boost for big underdogs.  Players given under 20% threw 1.29 of their expected 180s, but
+# the excess sits in a few high-count matches; boosting their rate by 25% made overs land only 43% of the time against
+# 50% predicted in those matches and worsened most-180s log loss (0.9655 against 0.9612).
+STAGE_180 = 1.03
+
+
+def underdog_180(p_win: float) -> float:
+    """Kept as a hook; returns 1 (see the note above)."""
+    return 1.0
+
+
 REF_AVG = 83.4             # level at which the league checkout shares apply: at 92 they give the 11.0%
                            # of legs won with a 100+ finish seen in the 2008-2014 majors tables
 
@@ -182,7 +196,9 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
     # No favourite's bonus on the match total: scaling a player's rate by how often he wins a leg here against
     # usually made most-180s prices slightly worse on 537 real matches (log loss 0.9694 against 0.9679 without).
     # The winner-of-the-leg effect is kept inside a match only, in darts/specials.py.
-    ra, rb = pp.rate180(a_mu, id1), pp.rate180(b_mu, id2)
+    p_a = float(sum(p for (x, y), p in dist["score"].items() if x > y))
+    ra = pp.rate180(a_mu, id1) * STAGE_180 * underdog_180(p_a)
+    rb = pp.rate180(b_mu, id2) * STAGE_180 * underdog_180(1 - p_a)
     # Spread of the count. Given the average a player actually throws, single-match 180 counts in the
     # 2008-2014 tables are Poisson (variance 0.89 of Poisson, 255 matches), so the extra spread is the
     # player's form on the night: a rate that moves exp(b x form) has CV about b x sd.  The size fitted

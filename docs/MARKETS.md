@@ -84,6 +84,15 @@ The World Grand Prix (double start) runs 23% below on 180s and is not modelled.
 * Who threw first in the match gets the first 180 in 51% of matches: no edge to the first thrower.
 * Nine-darters: 4 in these 2,974 legs, too few to replace the televised rate per 180.
 
+**Is the model low on 180s? (19 Dec, after it leaned under on every 180 line DraftKings posted for two lopsided matches.)**
+Yes, a little. With this World Championship's matches added to the test (572 matches; 542 without the double-start
+Grand Prix) the model's 180s were 3.5% low and, in the 68 matches with an 80%+ favourite, totals went over its
+even-money line 60% of the time. Rates are now raised 3% (`STAGE_180`), after which overs land 48.7% overall and 51.5%
+in those lopsided matches against 50% predicted. A further 25% boost for big underdogs was tested and rejected: their
+average is pulled up by a few high-count matches, and the boost made overs land only 43%. What remains is a model that is
+calibrated within about six points on 68 lopsided matches, which is not tight enough to call a 5 to 8 point disagreement
+with a book's line an edge.
+
 Things to know before reading a gap as an edge:
 
 * The quote logs are graded by `scripts/grade_props.py` from match statistics; first-180, first-leg and bullseye markets need the dart-by-dart timelines. The quote logs are the only test, and they need final match stats to grade.

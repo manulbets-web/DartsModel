@@ -80,7 +80,7 @@ def build() -> list[dict]:
         for (la, lb), p in dist["legs"].items():
             by[la + lb] = by.get(la + lb, 0.0) + p
         L = np.array(sorted(by)); P = np.array([by[k] for k in L])
-        out.append({"fid": fid, "id1": w.id1, "id2": w.id2, "a1": a1, "a2": a2, "v1": e1 * L, "v2": e2 * L, "L": L, "P": P,
+        out.append({"fid": fid, "id1": w.id1, "id2": w.id2, "a1": a1, "a2": a2, "v1": e1 * L, "v2": e2 * L, "L": L, "P": P, "p_pin": p_pin,
                     "tgt": tgt, "date": str(w.date)[:10], "event": w.event, "unit": fmt.unit, "books": g.book.nunique()})
     return out
 

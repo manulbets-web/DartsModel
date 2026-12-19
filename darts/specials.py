@@ -19,7 +19,7 @@ import numpy as np
 from . import nightly as N
 from .leg_model import LegParams, expected_visits, hold_break
 from .markov import Format
-from .props import FIRST_LEG_180, LOSE_LEG, VISIT_FACTOR, WIN_LEG, PropParams
+from .props import FIRST_LEG_180, LOSE_LEG, STAGE_180, VISIT_FACTOR, WIN_LEG, PropParams, underdog_180
 from .ratings import _GH_W, _GH_X
 
 
@@ -31,7 +31,7 @@ def _checkout_cdf(pp: PropParams, avg: float, p170: float) -> np.ndarray:
 
 
 def simulate(a_mu: float, b_mu: float, sd: float, fmt: Format, leg: LegParams, pp: PropParams, id1: str, id2: str,
-             n: int = 60_000, seed: int = 7) -> dict:
+             n: int = 60_000, seed: int = 7, p_win: float = 0.5) -> dict:
     rng = np.random.default_rng(seed)
     nodes = [(i, j) for i in range(len(_GH_X)) for j in range(len(_GH_X))]
     w = np.array([_GH_W[i] * _GH_W[j] for i, j in nodes]); w = w / w.sum()
@@ -46,7 +46,8 @@ def simulate(a_mu: float, b_mu: float, sd: float, fmt: Format, leg: LegParams, p
     # Within a match a leg's winner throws WIN_LEG of his average 180s in it and its loser LOSE_LEG; dividing by the
     # player's own mix of won and lost legs here keeps his match total where the sheet has it.
     pa = 0.5 * (h + k)
-    ra, rb = pp.rate180(a_mu, id1) / (pa * WIN_LEG + (1 - pa) * LOSE_LEG), pp.rate180(b_mu, id2) / ((1 - pa) * WIN_LEG + pa * LOSE_LEG)
+    ra = pp.rate180(a_mu, id1) * STAGE_180 * underdog_180(p_win) / (pa * WIN_LEG + (1 - pa) * LOSE_LEG)
+    rb = pp.rate180(b_mu, id2) * STAGE_180 * underdog_180(1 - p_win) / ((1 - pa) * WIN_LEG + pa * LOSE_LEG)
     la_ = ra * np.exp(pp.b * ZA[pick]) * EA[pick]                     # 180s per leg, moving with form
     lb_ = rb * np.exp(pp.b * ZB[pick]) * EB[pick]
     sets = fmt.unit == "sets"
