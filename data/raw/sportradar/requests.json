@@ -1291,5 +1291,23 @@
 "path": "competitions/sr:competition:41280/seasons.json",
 "params": {},
 "status": 200
+},
+{
+"ts": "2026-12-19T17:52:28.124887+00:00",
+"path": "sport_events/sr:sport_event:77222466/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:52:29.967192+00:00",
+"path": "sport_events/sr:sport_event:77222292/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:52:31.926466+00:00",
+"path": "sport_events/sr:sport_event:77222482/timeline.json",
+"params": {},
+"status": 200
 }
 ]
