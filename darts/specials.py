@@ -24,12 +24,7 @@ from .ratings import _GH_W, _GH_X
 
 
 def _checkout_cdf(pp: PropParams, avg: float, p170: float) -> np.ndarray:
-    def above(x):
-        g = pp.checkout_above(x, avg)
-        if x > 140.5:
-            top = max(p170, pp.checkout_above(169.5, avg)); w = min((x - 140.5) / 29.0, 1.0)
-            g = max(g, float(np.exp((1 - w) * np.log(pp.checkout_above(140.5, avg)) + w * np.log(top))))
-        return g
+    above = lambda x: pp.checkout_above(x, avg)
     surv = np.array([above(x + 0.5) for x in range(1, 171)])          # P(checkout > x), x = 1..170
     surv = np.minimum.accumulate(np.clip(surv, 0, 1)); surv[-1] = 0.0
     return 1 - surv                                                   # cdf at values 1..170

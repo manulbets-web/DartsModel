@@ -48,6 +48,9 @@ class PropParams:
     scale: float = 1.0         # event level factor (World Championship first round ran below the players' usual)
     skill: float = 0.0263      # log slope of P(checkout above x) per point of average, for x of 60 and more
     cdf: np.ndarray | None = None
+    x92: np.ndarray | None = None
+    g92: np.ndarray | None = None
+    s92: np.ndarray | None = None
 
     def prior180(self, rating: float) -> float:
         return float(self.a * np.exp(self.b * (rating - 100.0)))
@@ -56,10 +59,25 @@ class PropParams:
         return float(min(self.scale * N.rate180(pid, self.prior180(rating)), 0.5))
 
     def checkout_above(self, x: float, avg: float) -> float:
-        """P(a leg-winning checkout is above x) for a player of this average."""
-        g = float(self.cdf[int(np.floor(x)) + 1:].sum()) if x < 170 else 0.0
-        w = float(np.clip((x - 40.0) / 20.0, 0.0, 1.0))
-        return float(np.clip(g * np.exp(self.skill * w * (avg - REF_AVG)), 1e-7, 0.97))
+        """P(a leg-winning checkout is above x) for a player of this average.
+
+        For x of 60 and up: the curve fitted to match statistics since 2024 (scripts/fit_checkout_sr.py), whose
+        slope with the player's average steepens for big finishes.  Below 60: league shares of checkouts by value
+        (Darts Nightly), tilted mildly, and scaled to meet the fitted curve at 60.5."""
+        def league(v):
+            g = float(self.cdf[int(np.floor(v)) + 1:].sum()) if v < 170 else 0.0
+            w = float(np.clip((v - 40.0) / 20.0, 0.0, 1.0))
+            return g * np.exp(self.skill * w * (avg - REF_AVG))
+        if self.x92 is None:
+            return float(np.clip(league(x), 1e-7, 0.97))
+
+        def fitted(v):
+            return float(np.exp(np.interp(v, self.x92, np.log(self.g92)) + np.interp(v, self.x92, self.s92) * (avg - 92.0)))
+        if x >= 60.5:
+            return float(np.clip(fitted(min(x, 169.5)), 1e-7, 0.97))
+        join = fitted(60.5) / max(league(60.5), 1e-9)
+        w = float(np.clip((x - 40.0) / 20.5, 0.0, 1.0))
+        return float(np.clip(league(x) * join ** w, 1e-7, 0.97))
 
 
 def load_params() -> PropParams:
@@ -71,7 +89,10 @@ def load_params() -> PropParams:
         pp.scale = j.get("data_level_scale", 1.0)
     f = REP / "props_checkout.json"
     if f.exists():
-        pp.skill = json.load(open(f)).get("skill", pp.skill)
+        j = json.load(open(f))
+        pp.skill = j.get("skill", pp.skill)
+        if "x92" in j:
+            pp.x92, pp.g92, pp.s92 = np.array(j["x92"]), np.array(j["g92"]), np.array(j["slope92"])
     return pp
 
 
@@ -172,18 +193,8 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
     # ---- checkouts -------------------------------------------------------------------
     joint = dist["legs"]
     ela = sum(p * la for (la, lb), p in joint.items()); elb = sum(p * lb for (la, lb), p in joint.items())
-    # a player's 170s follow his 180s: K170 per 180 on television, spread over the legs he wins
-    p170 = (K170_PER_180 * mean_a / max(ela, 1e-9), K170_PER_180 * mean_b / max(elb, 1e-9))
-
     def above(x, who):
-        avg = a_mu if who == 0 else b_mu
-        g = pp.checkout_above(x, avg)
-        if x > 140.5:                                   # tail raised to the televised 170 rate
-            top = max(p170[who], pp.checkout_above(169.5, avg))
-            g140 = pp.checkout_above(140.5, avg)
-            w = min((x - 140.5) / 29.0, 1.0)
-            g = max(g, float(np.exp((1 - w) * np.log(g140) + w * np.log(top))))
-        return g
+        return pp.checkout_above(x, a_mu if who == 0 else b_mu)
 
     def highest_over(x):
         ga, gb = above(x, 0), above(x, 1)

@@ -48,5 +48,51 @@
  "mean_avg_of_fit": 92.1,
  "g170_old_era": 0.00174,
  "g170_anchor": 0.00501,
- "note": "2008-2014 majors; top of the curve raised to the 2025/26 World Championship's 170 rate"
+ "note": "2008-2014 majors; top of the curve raised to the 2025/26 World Championship's 170 rate",
+ "x92": [
+  60.5,
+  70.5,
+  80.5,
+  90.5,
+  99.5,
+  110.5,
+  120.5,
+  130.5,
+  140.5,
+  150.5,
+  160.5,
+  169.5
+ ],
+ "g92": [
+  0.32133,
+  0.26058,
+  0.19617,
+  0.13684,
+  0.11096,
+  0.0739,
+  0.04961,
+  0.02806,
+  0.0211,
+  0.01295,
+  0.0069,
+  0.00328
+ ],
+ "slope92": [
+  0.0176,
+  0.0221,
+  0.0271,
+  0.0243,
+  0.024,
+  0.0291,
+  0.0436,
+  0.041,
+  0.0392,
+  0.0411,
+  0.0628,
+  0.0691
+ ],
+ "sr_rows": 4875,
+ "sr_legs_won": 26511,
+ "sr_100plus_per_leg_won": 0.1193,
+ "sr_note": "Sportradar trial data, televised and European Tour matches since 2024; average is the player's match average"
 }

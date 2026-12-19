@@ -63,9 +63,17 @@ main line" edge, as in the CBB and MLB engines.
 | Rare events | 170 finish, nine-darter, bullseye finish | 0.77 170s and 0.117 nine-darters per 100 180s on television 2024-26; each player's share of winning doubles on the bull (league 3.5%) | none |
 | Specials | any combination of winner, first 180, most 180s, 180 counts, 100+ checkouts, highest checkout, bullseye finish, 180 in every set | 200,000 simulated matches played leg by leg from the same inputs (`darts/specials.py`) | the simulation reproduces the sheet's single-market prices to within half a point; the combinations themselves are untested |
 
+**Tested against real match statistics (19 Dec, `scripts/validate_props.py`, [reports/props_validation.md](../reports/props_validation.md)).**
+Over 537 matches priced from the closing moneyline: 3,050 180s thrown against 3,026 expected; total 180s went over the
+model's even-money line 49.2% of the time; highest checkout over 120.5 happened in 43.9% against 43.8% predicted. On most
+180s the model's log loss is 0.968 against 0.961 for the books' no-vig close: as good as the books within noise, not better.
+The checkout curve for finishes of 60 and up is now fitted on those statistics (`scripts/fit_checkout_sr.py`); big finishes
+rise faster with a player's level than small ones (4% per point of average at 120 to 150, 7% at 170, 2.4% at 100).
+The World Grand Prix (double start) runs 23% below on 180s and is not modelled.
+
 Things to know before reading a gap as an edge:
 
-* Nothing here has a results history. The quote logs are the only test, and they need final match stats to grade.
+* The quote logs are graded by `scripts/grade_props.py` from match statistics; first-180, first-leg and bullseye markets need the dart-by-dart timelines. The quote logs are the only test, and they need final match stats to grade.
 * Books take about 6% on two-way props, 10% to 19% on three-way and correct-score markets, and on the 72 specials
   logged on 19 Dec DraftKings' prices summed to 1.15 to 1.41 times the model's.
 * A player with few tracked visits is priced mostly from his rating; the sheet flags thin history.

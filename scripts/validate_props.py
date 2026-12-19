@@ -1,0 +1,93 @@
+"""End-to-end test of the prop prices against real match statistics (Sportradar trial data).
+
+For every match with a stored closing moneyline and most-180s price that also has Sportradar statistics, the
+match is priced exactly as on the board (leg model pinned to the closing moneyline) and compared with what happened:
+  * 180s: predicted against actual counts; most-180s log loss for the model and for the books' no-vig close
+  * checkouts: predicted against actual share of matches with a highest checkout over each line; 100+ counts
+Caveat: the players' 180 rates (Darts Nightly) are season totals that include these matches, so the 180 test is
+partly in sample; the checkout curve was fitted on the same statistics.  Writes reports/props_validation.md.
+
+    python scripts/validate_props.py
+"""
+from __future__ import annotations
+
+import pathlib
+import sys
+
+import numpy as np
+import pandas as pd
+from scipy.stats import nbinom
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "scripts"))
+import fit_180s as F1  # noqa: E402
+from darts.names import full_key  # noqa: E402
+from darts.props import VISIT_FACTOR, load_params  # noqa: E402
+
+N_ = np.arange(61)
+
+
+def main() -> None:
+    pp = load_params()
+    m = pd.read_csv(ROOT / "data" / "raw" / "sportradar" / "matches.csv")
+    m = m[m.status == "closed"].dropna(subset=["home_scores_180s", "away_scores_180s", "home_checkouts"]).copy()
+    m["d"] = pd.to_datetime(m.start.str[:10]); m["k1"] = m.home_name.map(full_key); m["k2"] = m.away_name.map(full_key)
+    idx = {}
+    for r in m.itertuples():
+        idx.setdefault(frozenset((r.k1, r.k2)), []).append(r)
+    rows = []
+    for f in F1.build():
+        c = [r for r in idx.get(frozenset((f["id1"], f["id2"])), []) if abs((r.d - pd.Timestamp(f["date"])).days) <= 1]
+        if len(c) != 1:
+            continue
+        r = c[0]
+        flip = r.k1 != f["id1"]
+        x1, x2 = (r.away_scores_180s, r.home_scores_180s) if flip else (r.home_scores_180s, r.away_scores_180s)
+        r1, r2 = pp.rate180(f["a1"], f["id1"]), pp.rate180(f["a2"], f["id2"])
+        sd = 2.6
+        size = float(np.clip(1.0 / (pp.b * sd) ** 2, 6.0, 200.0))
+        v1, v2 = VISIT_FACTOR * f["v1"], VISIT_FACTOR * f["v2"]
+        f1 = nbinom.pmf(N_[None, :], size, size / (size + r1 * v1[:, None])); f2 = nbinom.pmf(N_[None, :], size, size / (size + r2 * v2[:, None]))
+        lt = np.concatenate([np.zeros((len(v1), 1)), np.cumsum(f2, axis=1)[:, :-1]], axis=1)
+        p1 = float((f["P"][:, None] * f1 * lt).sum()); tie = float((f["P"][:, None] * f1 * f2).sum())
+        q = np.array([p1, tie, 1 - p1 - tie])
+        out = 0 if x1 > x2 else (1 if x1 == x2 else 2)
+        tot_pmf = sum(p * np.convolve(a, b) for p, a, b in zip(f["P"], f1, f2))
+        line = float(np.argmin(np.abs(np.cumsum(tot_pmf) - 0.5))) + 0.5
+        g = lambda x: 0.5 * (pp.checkout_above(x, f["a1"]) + pp.checkout_above(x, f["a2"]))
+        hc = max(r.home_highest_checkout, r.away_highest_checkout)
+        row = {"date": f["date"], "event": f["event"], "unit": f["unit"], "x1": x1, "x2": x2, "e1": float((f["P"] * r1 * v1).sum()), "e2": float((f["P"] * r2 * v2).sum()),
+               "ll_model": -np.log(max(q[out], 1e-9)), "ll_book": -np.log(max(f["tgt"][out], 1e-9)), "line": line,
+               "p_over": float(tot_pmf[int(line) + 1:].sum()), "over": float(x1 + x2 > line),
+               "legs": r.home_checkouts + r.away_checkouts, "e_legs": float((f["P"] * f["L"]).sum()),
+               "c100": r.home_checkouts_100s_plus + r.away_checkouts_100s_plus, "e_c100": float((f["P"] * f["L"]).sum()) * g(99.5)}
+        for x in (100.5, 120.5, 140.5, 169.5):
+            row[f"p_hc{x}"] = 1 - float((f["P"] * (1 - g(x)) ** f["L"]).sum()); row[f"hc{x}"] = float(hc > x)
+        rows.append(row)
+    t = pd.DataFrame(rows)
+    L = ["# Prop prices against real match statistics\n",
+         f"{len(t)} matches with a closing moneyline, a most-180s close and Sportradar statistics, {t.date.min()} to {t.date.max()}. "
+         "Each is priced as on the board from the closing moneyline. The 180 test is partly in sample (season rates include these "
+         "matches) and the checkout curve was fitted on the same statistics, so read both as consistency checks.\n",
+         "## 180s\n",
+         f"- Legs: {t.legs.sum():.0f} played, {t.e_legs.sum():.0f} expected.",
+         f"- 180s: {(t.x1 + t.x2).sum():.0f} thrown, {(t.e1 + t.e2).sum():.0f} expected (ratio {(t.x1 + t.x2).sum() / (t.e1 + t.e2).sum():.3f}).",
+         f"- Total 180s at the model's own even-money line: over predicted {t.p_over.mean():.1%}, happened {t.over.mean():.1%}.",
+         f"- Most 180s, log loss: model {t.ll_model.mean():.4f}, books' no-vig close {t.ll_book.mean():.4f} "
+         f"(difference {t.ll_model.mean() - t.ll_book.mean():+.4f}, standard error {(t.ll_model - t.ll_book).std() / np.sqrt(len(t)):.4f}; lower is better).\n",
+         "## Checkouts\n",
+         f"- 100+ checkouts: {t.c100.sum():.0f} hit, {t.e_c100.sum():.0f} expected.",
+         "", "| Highest checkout over | predicted | happened |", "|---|---|---|"]
+    for x in (100.5, 120.5, 140.5, 169.5):
+        L.append(f"| {x:g} | {t[f'p_hc{x}'].mean():.1%} | {t[f'hc{x}'].mean():.1%} |")
+    by = t.groupby("unit").apply(lambda d: pd.Series({"matches": len(d), "legs_played_over_expected": d.legs.sum() / d.e_legs.sum(), "ratio_180": (d.x1 + d.x2).sum() / (d.e1 + d.e2).sum(),
+                                                       "per_leg_180_actual": (d.x1 + d.x2).sum() / d.legs.sum(), "per_leg_180_expected": (d.e1 + d.e2).sum() / d.e_legs.sum(),
+                                                       "ll_model": d.ll_model.mean(), "ll_book": d.ll_book.mean()}), include_groups=False)
+    L += ["", "By format (the sets matches here are the World Grand Prix, which is double-start and not modelled: far fewer 180s a leg):",
+          "", by.round(3).to_markdown()]
+    (ROOT / "reports" / "props_validation.md").write_text("\n".join(L) + "\n")
+    print("\n".join(L))
+
+
+if __name__ == "__main__":
+    main()

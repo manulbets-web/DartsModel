@@ -1,0 +1,4 @@
+# Sportradar sport event ids to fetch dart-by-dart timelines for (one request each)
+sr:sport_event:77222466
+sr:sport_event:77222292
+sr:sport_event:77222482

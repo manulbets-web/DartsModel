@@ -1,125 +1,125 @@
 seen_utc,fixtureId,p1,p2,book,market,selection,line,american,fair_p,ev,grade,result,pnl,fair_p_v1
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-0",,275,0.2010147010772406,-0.24619487096034776,model,,,0.2010147010772406
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-1",,250,0.2251716019951438,-0.21189939301699667,model,,,0.2251716019951438
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-2",,350,0.1809131658550194,-0.1858907536524127,model,,,0.1809131658550194
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-0",,900,0.1003371055444217,0.003371055444217008,model,,,0.1003371055444217
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-1",,600,0.1452416209685008,0.016691346779505567,model,,,0.1452416209685008
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-2",,600,0.1473218045596736,0.03125263191771532,model,,,0.1473218045596736
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set winner,"Veenstra, Richard",,-170,0.56366046127085,-0.10477456151100284,model,,,0.56366046127085
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set winner,"Leung, Man Lok",,130,0.43633953872915,0.003580939077044931,model,,,0.43633953872915
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-0",,350,0.1491579041797622,-0.32878943119107007,model,,,0.1491579041797622
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-1",,300,0.2128539400150788,-0.14858423993968484,model,,,0.2128539400150788
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-2",,350,0.2016486170760089,-0.09258122315795991,model,,,0.2016486170760089
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-0",,600,0.0981485481654378,-0.3129601628419354,model,,,0.0981485481654378
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-1",,500,0.1607207145685664,-0.03567571258860158,model,,,0.1607207145685664
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-2",,450,0.1774702759951458,-0.023913482026698074,model,,,0.1774702759951458
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Total 180s,over,5.5,-110,0.5041310353478826,-0.03756802342676946,player data,,,0.6407550146329669
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Total 180s,under,5.5,-115,0.4958689646521174,-0.07294063130256323,player data,,,0.3592449853670331
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Veenstra, Richard",,-115,0.4282698649250532,-0.19932155687924846,player data,,,0.4824055122375385
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,tie,,400,0.1694255839456618,-0.15287208027169108,player data,,,0.1525644707046959
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Leung, Man Lok",,175,0.4023045511292852,0.1063375156055344,player data,,,0.3650300170577658
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Veenstra, Richard 180s",over,2.5,-165,0.5440700853217154,-0.1261904690287602,player data,,,0.6718250337329404
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Veenstra, Richard 180s",under,2.5,125,0.4559299146782846,0.025842308026140293,player data,,,0.3281749662670595
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Leung, Man Lok 180s",over,2.5,100,0.5266567008244091,0.05331340164881815,player data,,,0.6008258039438692
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Leung, Man Lok 180s",under,2.5,-130,0.4733432991755909,-0.16254647068933914,player data,,,0.3991741960561308
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-0",,275,0.2010147010772406,-0.2461948709603477,model,lost,-1.0,0.2010147010772406
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-1",,250,0.2251716019951438,-0.2118993930169966,model,lost,-1.0,0.2251716019951438
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-2",,350,0.1809131658550194,-0.1858907536524127,model,lost,-1.0,0.1809131658550194
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-0",,900,0.1003371055444217,0.003371055444217,model,won,9.0,0.1003371055444217
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-1",,600,0.1452416209685008,0.0166913467795055,model,lost,-1.0,0.1452416209685008
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-2",,600,0.1473218045596736,0.0312526319177153,model,lost,-1.0,0.1473218045596736
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set winner,"Veenstra, Richard",,-170,0.56366046127085,-0.1047745615110028,model,lost,-1.0,0.56366046127085
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set winner,"Leung, Man Lok",,130,0.43633953872915,0.0035809390770449,model,won,1.3,0.43633953872915
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-0",,350,0.1491579041797622,-0.32878943119107,model,lost,-1.0,0.1491579041797622
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-1",,300,0.2128539400150788,-0.1485842399396848,model,lost,-1.0,0.2128539400150788
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Veenstra, Richard 3-2",,350,0.2016486170760089,-0.0925812231579599,model,lost,-1.0,0.2016486170760089
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-0",,600,0.0981485481654378,-0.3129601628419354,model,won,6.0,0.0981485481654378
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-1",,500,0.1607207145685664,-0.0356757125886015,model,lost,-1.0,0.1607207145685664
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First set correct score (legs),"Leung, Man Lok 3-2",,450,0.1774702759951458,-0.023913482026698,model,lost,-1.0,0.1774702759951458
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Total 180s,over,5.5,-110,0.5041310353478826,-0.0375680234267694,player data,lost,-1.0,0.6407550146329669
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Total 180s,under,5.5,-115,0.4958689646521174,-0.0729406313025632,player data,won,0.8695652173913043,0.3592449853670331
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Veenstra, Richard",,-115,0.4282698649250532,-0.1993215568792484,player data,lost,-1.0,0.4824055122375385
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,tie,,400,0.1694255839456618,-0.152872080271691,player data,lost,-1.0,0.1525644707046959
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Leung, Man Lok",,175,0.4023045511292852,0.1063375156055344,player data,won,1.75,0.3650300170577658
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Veenstra, Richard 180s",over,2.5,-165,0.5440700853217154,-0.1261904690287602,player data,lost,-1.0,0.6718250337329404
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Veenstra, Richard 180s",under,2.5,125,0.4559299146782846,0.0258423080261402,player data,won,1.25,0.3281749662670595
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Leung, Man Lok 180s",over,2.5,100,0.5266567008244091,0.0533134016488181,player data,lost,-1.0,0.6008258039438692
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,"Leung, Man Lok 180s",under,2.5,-130,0.4733432991755909,-0.1625464706893391,player data,won,0.7692307692307693,0.3991741960561308
 2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First 180,"Veenstra, Richard",,-135,0.5057867864643697,-0.1195563346731342,player data,,,0.5290157609414026
-2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First 180,"Leung, Man Lok",,100,0.4942132135356303,-0.011573572928739395,player data,,,0.4709842390585974
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-0",,275,0.2010147010772406,-0.24619487096034776,model,,,0.2010147010772406
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-1",,250,0.2251716019951438,-0.21189939301699667,model,,,0.2251716019951438
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-2",,350,0.1809131658550194,-0.1858907536524127,model,,,0.1809131658550194
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-0",,900,0.1003371055444217,0.003371055444217008,model,,,0.1003371055444217
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-1",,600,0.1452416209685008,0.016691346779505567,model,,,0.1452416209685008
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-2",,600,0.1473218045596736,0.03125263191771532,model,,,0.1473218045596736
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Veenstra, Richard",,-115,0.4282698649250532,-0.19932155687924846,player data,,,0.4824055122375385
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,tie,,400,0.1694255839456618,-0.15287208027169108,player data,,,0.1525644707046959
-2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Leung, Man Lok",,175,0.4023045511292852,0.1063375156055344,player data,,,0.3650300170577658
+2026-12-19T11:56Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,First 180,"Leung, Man Lok",,100,0.4942132135356303,-0.0115735729287393,player data,,,0.4709842390585974
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-0",,275,0.2010147010772406,-0.2461948709603477,model,lost,-1.0,0.2010147010772406
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-1",,250,0.2251716019951438,-0.2118993930169966,model,lost,-1.0,0.2251716019951438
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Veenstra, Richard 3-2",,350,0.1809131658550194,-0.1858907536524127,model,lost,-1.0,0.1809131658550194
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-0",,900,0.1003371055444217,0.003371055444217,model,won,9.0,0.1003371055444217
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-1",,600,0.1452416209685008,0.0166913467795055,model,lost,-1.0,0.1452416209685008
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Correct score (sets),"Leung, Man Lok 3-2",,600,0.1473218045596736,0.0312526319177153,model,lost,-1.0,0.1473218045596736
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Veenstra, Richard",,-115,0.4282698649250532,-0.1993215568792484,player data,lost,-1.0,0.4824055122375385
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,tie,,400,0.1694255839456618,-0.152872080271691,player data,lost,-1.0,0.1525644707046959
+2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Most 180s,"Leung, Man Lok",,175,0.4023045511292852,0.1063375156055344,player data,won,1.75,0.3650300170577658
 2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Match treble,"Veenstra, Richard",,250,,,,,,
 2026-12-19T12:35Z,id1900061677222466,"Veenstra, Richard","Leung, Man Lok",draftkings,Match treble,"Leung, Man Lok",,900,,,,,,
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-0",,-150,0.4609919037289564,-0.23168016045173945,model,,,0.4609919037289564
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-1",,250,0.2898671187902971,0.014534915766039713,model,,,0.2898671187902971
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-2",,650,0.137851799220138,0.0338884941510349,model,,,0.137851799220138
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-0",,2000,0.0191949756263251,-0.5969055118471729,model,,,0.0191949756263251
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-1",,1600,0.0386466937489421,-0.3430062062679843,model,,,0.0386466937489421
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-2",,1600,0.0534475088853415,-0.09139234894919457,model,,,0.0534475088853415
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-0",,-150,0.4609919037289564,-0.2316801604517394,model,won,0.6666666666666666,0.4609919037289564
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-1",,250,0.2898671187902971,0.0145349157660397,model,lost,-1.0,0.2898671187902971
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Chisnall, Dave 3-2",,650,0.137851799220138,0.0338884941510349,model,lost,-1.0,0.137851799220138
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-0",,2000,0.0191949756263251,-0.5969055118471729,model,lost,-1.0,0.0191949756263251
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-1",,1600,0.0386466937489421,-0.3430062062679843,model,lost,-1.0,0.0386466937489421
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Correct score (sets),"Ashton, Lisa 3-2",,1600,0.0534475088853415,-0.0913923489491945,model,lost,-1.0,0.0534475088853415
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Match treble,"Chisnall, Dave",,-180,,,,,,
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Match treble,"Ashton, Lisa",,4000,,,,,,
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 180s,over,4.5,-115,0.5853186245446326,0.0942913415399651,player data,,,0.7393024197834375
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 180s,under,4.5,-110,0.41468137545536743,-0.208335555948844,player data,,,0.2606975802165625
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,"Chisnall, Dave",,-525,0.8203480510955989,-0.02339517726714413,player data,,,0.7402478980774132
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,tie,,550,0.0998304690409626,-0.3511019512337431,player data,,,0.1142273041399453
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,"Ashton, Lisa",,800,0.0798214798634385,-0.2816066812290535,player data,,,0.1455247977826416
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Chisnall, Dave 180s",over,3.5,100,0.546568172366399,0.09313634473279797,player data,,,0.6150170422174459
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Chisnall, Dave 180s",under,3.5,-130,0.453431827633601,-0.19777445880209055,player data,,,0.3849829577825541
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Ashton, Lisa 180s",over,1.5,160,0.3784771484001336,-0.01595941415965263,player data,,,0.624439274236541
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Ashton, Lisa 180s",under,1.5,-215,0.6215228515998664,-0.08939675230717248,player data,,,0.375560725763459
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First 180,"Chisnall, Dave",,-360,0.7510829164664279,-0.040282940070675566,player data,,,0.6666335090661422
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 180s,over,4.5,-115,0.5853186245446326,0.0942913415399651,player data,won,0.8695652173913043,0.7393024197834375
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 180s,under,4.5,-110,0.4146813754553674,-0.208335555948844,player data,lost,-1.0,0.2606975802165625
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,"Chisnall, Dave",,-525,0.8203480510955989,-0.0233951772671441,player data,lost,-1.0,0.7402478980774132
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,tie,,550,0.0998304690409626,-0.3511019512337431,player data,won,5.5,0.1142273041399453
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Most 180s,"Ashton, Lisa",,800,0.0798214798634385,-0.2816066812290535,player data,lost,-1.0,0.1455247977826416
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Chisnall, Dave 180s",over,3.5,100,0.546568172366399,0.0931363447327979,player data,lost,-1.0,0.6150170422174459
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Chisnall, Dave 180s",under,3.5,-130,0.453431827633601,-0.1977744588020905,player data,won,0.7692307692307693,0.3849829577825541
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Ashton, Lisa 180s",over,1.5,160,0.3784771484001336,-0.0159594141596526,player data,won,1.6,0.624439274236541
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,"Ashton, Lisa 180s",under,1.5,-215,0.6215228515998664,-0.0893967523071724,player data,lost,-1.0,0.375560725763459
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First 180,"Chisnall, Dave",,-360,0.7510829164664279,-0.0402829400706755,player data,,,0.6666335090661422
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First 180,"Ashton, Lisa",,250,0.2489170835335721,-0.1287902076324977,player data,,,0.3333664909338578
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg 180,yes,,220,0.3038601532052192,-0.02764750974329855,player data,,,0.3629458254144976
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg 180,no,,-320,0.6961398467947808,-0.08631645108185015,player data,,,0.6370541745855024
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set 180s,over,1.5,140,0.4199618202816447,0.00790836867594713,player data,,,0.5283975418427354
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set 180s,under,1.5,-190,0.5800381797183554,-0.11467856779829977,player data,,,0.4716024581572646
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Highest checkout in match,over,120.5,-115,0.4466165368535082,-0.1650212571869195,rough,,,0.4507270764618662
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Highest checkout in match,under,120.5,-120,0.5533834631464918,0.014536349101901713,rough,,,0.5492729235381337
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,170 checkout in match,yes,,1600,0.0406927344705835,-0.3082235140000805,rough,,,0.065687644423745
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,170 checkout in match,no,,-5000,0.9593072655294165,-0.02150658915999515,rough,,,0.934312355576255
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg checkout,over,40.5,100,0.4096714239158404,-0.18065715216831923,rough,,,0.4647881886046916
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg checkout,under,40.5,-135,0.5903285760841597,0.027609002813166805,rough,,,0.5352118113953084
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 100+ checkouts,over,1.5,100,0.4401225016478026,-0.11975499670439482,rough,,,0.4413179765183725
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 100+ checkouts,under,1.5,-135,0.5598774983521975,-0.02539842879432297,rough,,,0.5586820234816274
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set winner,"Chisnall, Dave",,-550,0.7627685348915416,-0.09854627694635987,model,,,0.7627685348915416
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set winner,"Ashton, Lisa",,350,0.2372314651084583,0.06754159298806228,model,,,0.2372314651084583
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-0",,150,0.2699340423848309,-0.3251648940379228,model,,,0.2699340423848309
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-1",,200,0.2901010699427626,-0.12969679017171232,model,,,0.2901010699427626
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-2",,400,0.202733422563948,0.01366711281974009,model,,,0.202733422563948
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-0",,1500,0.0412296317135694,-0.3403258925828896,model,,,0.0412296317135694
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-1",,1000,0.0820326154122785,-0.09764123046493645,model,,,0.0820326154122785
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-2",,900,0.1139692179826106,0.13969217982610593,model,,,0.1139692179826106
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg 180,yes,,220,0.3038601532052192,-0.0276475097432985,player data,,,0.3629458254144976
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg 180,no,,-320,0.6961398467947808,-0.0863164510818501,player data,,,0.6370541745855024
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set 180s,over,1.5,140,0.4199618202816447,0.0079083686759471,player data,,,0.5283975418427354
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set 180s,under,1.5,-190,0.5800381797183554,-0.1146785677982997,player data,,,0.4716024581572646
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Highest checkout in match,over,120.5,-115,0.4466165368535082,-0.1650212571869195,rough,lost,-1.0,0.4507270764618662
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Highest checkout in match,under,120.5,-120,0.5533834631464918,0.0145363491019017,rough,won,0.8333333333333334,0.5492729235381337
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,170 checkout in match,yes,,1600,0.0406927344705835,-0.3082235140000805,rough,lost,-1.0,0.065687644423745
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,170 checkout in match,no,,-5000,0.9593072655294164,-0.0215065891599951,rough,won,0.02,0.934312355576255
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg checkout,over,40.5,100,0.4096714239158404,-0.1806571521683192,rough,,,0.4647881886046916
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First leg checkout,under,40.5,-135,0.5903285760841597,0.0276090028131668,rough,,,0.5352118113953084
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 100+ checkouts,over,1.5,100,0.4401225016478026,-0.1197549967043948,rough,lost,-1.0,0.4413179765183725
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Total 100+ checkouts,under,1.5,-135,0.5598774983521975,-0.0253984287943229,rough,won,0.7407407407407407,0.5586820234816274
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set winner,"Chisnall, Dave",,-550,0.7627685348915416,-0.0985462769463598,model,won,0.1818181818181818,0.7627685348915416
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set winner,"Ashton, Lisa",,350,0.2372314651084583,0.0675415929880622,model,lost,-1.0,0.2372314651084583
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-0",,150,0.2699340423848309,-0.3251648940379228,model,lost,-1.0,0.2699340423848309
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-1",,200,0.2901010699427626,-0.1296967901717123,model,won,2.0,0.2901010699427626
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Chisnall, Dave 3-2",,400,0.202733422563948,0.01366711281974,model,lost,-1.0,0.202733422563948
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-0",,1500,0.0412296317135694,-0.3403258925828896,model,lost,-1.0,0.0412296317135694
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-1",,1000,0.0820326154122785,-0.0976412304649364,model,lost,-1.0,0.0820326154122785
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First set correct score (legs),"Ashton, Lisa 3-2",,900,0.1139692179826106,0.1396921798261059,model,lost,-1.0,0.1139692179826106
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Nine-dart finish,yes,,3000,0.0062889917388367,-0.8050412560960623,rough,,,
-2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Nine-dart finish,no,,-10000,0.9937110082611633,0.0036481183437748754,rough,,,
+2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,Nine-dart finish,no,,-10000,0.9937110082611632,0.0036481183437748,rough,,,
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First dart of match,single 20,,-140,,,,,,
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First dart of match,treble 20,,250,,,,,,
 2026-12-19T12:35Z,dk-20261219-chisnall-ashton,"Chisnall, Dave","Ashton, Lisa",draftkings,First dart of match,any other,,350,,,,,,
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-0",,130,0.3664481366575988,-0.15716928568752286,model,,,0.3664481366575988
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-1",,220,0.2893962756408162,-0.07393191794938803,model,,,0.2893962756408162
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-2",,500,0.1667923253428668,0.0007539520572008573,model,,,0.1667923253428668
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-0",,1500,0.0334552636801306,-0.46471578111791045,model,,,0.0334552636801306
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-1",,1000,0.0628439258407441,-0.308716815751815,model,,,0.0628439258407441
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-2",,900,0.0810640728378432,-0.18935927162156796,model,,,0.0810640728378432
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-0",,130,0.3664481366575988,-0.1571692856875228,model,won,1.3,0.3664481366575988
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-1",,220,0.2893962756408162,-0.073931917949388,model,lost,-1.0,0.2893962756408162
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Ratajski, Krzysztof 3-2",,500,0.1667923253428668,0.0007539520572008,model,lost,-1.0,0.1667923253428668
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-0",,1500,0.0334552636801306,-0.4647157811179104,model,lost,-1.0,0.0334552636801306
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-1",,1000,0.0628439258407441,-0.308716815751815,model,lost,-1.0,0.0628439258407441
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Correct score (sets),"Long, Jim 3-2",,900,0.0810640728378432,-0.1893592716215679,model,lost,-1.0,0.0810640728378432
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Match treble,"Ratajski, Krzysztof",,200,,,,,,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Match treble,"Long, Jim",,1300,,,,,,
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 180s,over,6.5,100,0.3651270698136048,-0.26974586037279036,player data,,,0.4271580472703154
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 180s,under,6.5,-130,0.6348729301863951,0.12323672263746821,player data,,,0.5728419527296846
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,"Ratajski, Krzysztof",,-115,0.495601520331396,-0.07344063590217276,player data,,,0.5329552313347412
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,tie,,450,0.1674706017814317,-0.07891169020212563,player data,,,0.1574282821748532
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,"Long, Jim",,160,0.336927877887172,-0.1239875174933528,player data,,,0.3096164864904056
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Ratajski, Krzysztof 180s",over,3.5,110,0.382633755029298,-0.19646911443847426,player data,,,0.4510695353885106
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Ratajski, Krzysztof 180s",under,3.5,-145,0.617366244970702,0.04313606908842749,player data,,,0.5489304646114894
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Long, Jim 180s",over,2.5,-150,0.4767399330051165,-0.20543344499147254,player data,,,0.5013930222975911
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Long, Jim 180s",under,2.5,115,0.5232600669948835,0.12500914403899932,player data,,,0.4986069777024089
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First 180,"Ratajski, Krzysztof",,-135,0.5398030457902993,-0.06034284621688646,player data,,,0.5561078735079223
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First 180,"Long, Jim",,100,0.4601969542097007,-0.07960609158059861,player data,,,0.4438921264920776
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg 180,yes,,160,0.3093720578483069,-0.19563264959440207,player data,,,0.3296114114876648
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg 180,no,,-220,0.6906279421516931,0.004549734038826303,player data,,,0.6703885885123352
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set 180s,over,1.5,-120,0.4382341245108919,-0.19657077173003146,player data,,,0.4761276464653619
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set 180s,under,1.5,-115,0.5617658754891082,0.050257941131810924,player data,,,0.5238723535346381
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Highest checkout in match,over,120.5,-120,0.4924154950790821,-0.0972382590216827,rough,,,0.4967315290359035
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Highest checkout in match,under,120.5,-115,0.5075845049209179,-0.05103766471306659,rough,,,0.5032684709640964
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,170 checkout in match,yes,,1000,0.0436671585178174,-0.5196612563040086,rough,,,0.0749390609102103
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,170 checkout in match,no,,-2000,0.9563328414821826,0.004149483556291633,rough,,,0.9250609390897896
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg checkout,over,40.5,-115,0.4105663313601144,-0.23241946745717745,rough,,,0.4658034959600771
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg checkout,under,40.5,-125,0.5894336686398856,0.06098060355179413,rough,,,0.5341965040399229
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 100+ checkouts,over,1.5,-115,0.5113025710648117,-0.044086497574482575,rough,,,0.5125637184228965
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 100+ checkouts,under,1.5,-125,0.4886974289351883,-0.120344627916661,rough,,,0.4874362815771035
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set winner,"Ratajski, Krzysztof",,-310,0.7042551614554129,-0.06856575420413136,model,,,0.7042551614554129
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set winner,"Long, Jim",,225,0.2957448385445871,-0.0388292747300919,model,,,0.2957448385445871
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-0",,200,0.2244086278995346,-0.3267741163013962,model,,,0.2244086278995346
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-1",,250,0.2694626357185822,-0.056880774984962246,model,,,0.2694626357185822
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-2",,350,0.210383897837296,-0.05327245973216799,model,,,0.210383897837296
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-0",,900,0.054885819347259,-0.45114180652741,model,,,0.054885819347259
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-1",,700,0.1042039029958259,-0.16636877603339284,model,,,0.1042039029958259
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-2",,600,0.1366551162015022,-0.043414186589484594,model,,,0.1366551162015022
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 180s,over,6.5,100,0.3651270698136048,-0.2697458603727903,player data,lost,-1.0,0.4271580472703154
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 180s,under,6.5,-130,0.6348729301863951,0.1232367226374682,player data,won,0.7692307692307693,0.5728419527296846
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,"Ratajski, Krzysztof",,-115,0.495601520331396,-0.0734406359021727,player data,lost,-1.0,0.5329552313347412
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,tie,,450,0.1674706017814317,-0.0789116902021256,player data,won,4.5,0.1574282821748532
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Most 180s,"Long, Jim",,160,0.336927877887172,-0.1239875174933528,player data,lost,-1.0,0.3096164864904056
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Ratajski, Krzysztof 180s",over,3.5,110,0.382633755029298,-0.1964691144384742,player data,lost,-1.0,0.4510695353885106
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Ratajski, Krzysztof 180s",under,3.5,-145,0.617366244970702,0.0431360690884274,player data,won,0.6896551724137931,0.5489304646114894
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Long, Jim 180s",over,2.5,-150,0.4767399330051165,-0.2054334449914725,player data,lost,-1.0,0.5013930222975911
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,"Long, Jim 180s",under,2.5,115,0.5232600669948835,0.1250091440389993,player data,won,1.15,0.4986069777024089
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First 180,"Ratajski, Krzysztof",,-135,0.5398030457902993,-0.0603428462168864,player data,,,0.5561078735079223
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First 180,"Long, Jim",,100,0.4601969542097007,-0.0796060915805986,player data,,,0.4438921264920776
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg 180,yes,,160,0.3093720578483069,-0.195632649594402,player data,,,0.3296114114876648
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg 180,no,,-220,0.6906279421516931,0.0045497340388263,player data,,,0.6703885885123352
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set 180s,over,1.5,-120,0.4382341245108919,-0.1965707717300314,player data,,,0.4761276464653619
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set 180s,under,1.5,-115,0.5617658754891082,0.0502579411318109,player data,,,0.5238723535346381
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Highest checkout in match,over,120.5,-120,0.4924154950790821,-0.0972382590216827,rough,lost,-1.0,0.4967315290359035
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Highest checkout in match,under,120.5,-115,0.5075845049209179,-0.0510376647130665,rough,won,0.8695652173913043,0.5032684709640964
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,170 checkout in match,yes,,1000,0.0436671585178174,-0.5196612563040086,rough,lost,-1.0,0.0749390609102103
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,170 checkout in match,no,,-2000,0.9563328414821826,0.0041494835562916,rough,won,0.05,0.9250609390897896
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg checkout,over,40.5,-115,0.4105663313601144,-0.2324194674571774,rough,,,0.4658034959600771
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First leg checkout,under,40.5,-125,0.5894336686398856,0.0609806035517941,rough,,,0.5341965040399229
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 100+ checkouts,over,1.5,-115,0.5113025710648117,-0.0440864975744825,rough,lost,-1.0,0.5125637184228965
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Total 100+ checkouts,under,1.5,-125,0.4886974289351883,-0.120344627916661,rough,won,0.8,0.4874362815771035
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set winner,"Ratajski, Krzysztof",,-310,0.7042551614554129,-0.0685657542041313,model,won,0.3225806451612903,0.7042551614554129
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set winner,"Long, Jim",,225,0.2957448385445871,-0.0388292747300919,model,lost,-1.0,0.2957448385445871
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-0",,200,0.2244086278995346,-0.3267741163013962,model,lost,-1.0,0.2244086278995346
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-1",,250,0.2694626357185822,-0.0568807749849622,model,won,2.5,0.2694626357185822
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Ratajski, Krzysztof 3-2",,350,0.210383897837296,-0.0532724597321679,model,lost,-1.0,0.210383897837296
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-0",,900,0.054885819347259,-0.45114180652741,model,lost,-1.0,0.054885819347259
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-1",,700,0.1042039029958259,-0.1663687760333928,model,lost,-1.0,0.1042039029958259
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First set correct score (legs),"Long, Jim 3-2",,600,0.1366551162015022,-0.0434141865894845,model,lost,-1.0,0.1366551162015022
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Nine-dart finish,yes,,3000,0.0067623493012141,-0.7903671716623629,rough,,,
-2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Nine-dart finish,no,,-10000,0.9932376506987859,0.003170027205773751,rough,,,
+2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,Nine-dart finish,no,,-10000,0.993237650698786,0.0031700272057737,rough,,,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,single 20,,-120,,,,,,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,treble 20,,175,,,,,,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,any other,,450,,,,,,
