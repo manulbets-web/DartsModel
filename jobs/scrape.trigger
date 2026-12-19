@@ -1,2 +1,2 @@
-sportradar-summaries max=12 ranks=1
-Sat Dec 19 17:39:17 UTC 2026
+sportradar-summaries max=150 ranks=12
+Sat Dec 19 17:40:46 UTC 2026
