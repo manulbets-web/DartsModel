@@ -29,7 +29,8 @@ def _seasons() -> pd.DataFrame:
     ps = ps[(ps.scope == "all") & ps.season.isin(list(SEASON_W)) & (ps.visits > 0)].copy()
     ps["key"] = ps.name.map(full_key)
     ps["w"] = ps.season.map(SEASON_W)
-    g = ps.assign(v=ps.visits * ps.w, n=ps.b180 * ps.w, raw_v=ps.visits).groupby("key")[["v", "n", "raw_v"]].sum()
+    g = ps.assign(v=ps.visits * ps.w, n=ps.b180 * ps.w, raw_v=ps.visits, lw=ps.legs_won * ps.w,
+                  lp=(ps.legs_won + ps.legs_lost) * ps.w).groupby("key")[["v", "n", "raw_v", "lw", "lp"]].sum()
     return g
 
 
@@ -44,6 +45,15 @@ def rate180(key: str, prior: float) -> float:
         return prior
     r = g.loc[key]
     return float((r.n + PRIOR_VISITS * prior) / (r.v + PRIOR_VISITS))
+
+
+def leg_share(key: str) -> float:
+    """Share of legs the player usually wins (2024-26), shrunk to a half: the setting his 180 rate was earned in."""
+    g = _seasons()
+    if key not in g.index:
+        return 0.5
+    r = g.loc[key]
+    return float((r.lw + 100.0) / (r.lp + 200.0))
 
 
 @lru_cache(maxsize=1)

@@ -71,6 +71,19 @@ The checkout curve for finishes of 60 and up is now fitted on those statistics (
 rise faster with a player's level than small ones (4% per point of average at 120 to 150, 7% at 170, 2.4% at 100).
 The World Grand Prix (double start) runs 23% below on 180s and is not modelled.
 
+**Dart-by-dart data (19 Dec, `scripts/fit_darts.py`, reports/props_darts.json).** 214 matches with every dart recorded
+(this World Championship, and the 2026 Matchplay, Grand Slam, European Championship and World Series Finals): 2,974 legs.
+
+* First dart of a leg: single 20 57%, treble 20 33%, anything else 10%; per player where he has 20 or more legs. The match's
+  first dart is priced as the average of the two players' (50/50 on who throws first).
+* 3.7% of legs are won on the bullseye; per player where he has enough legs, else halfway to Darts Nightly's figure.
+* The first leg of a match has fewer 180s (a 180 in 36% of first legs against 44% of all legs): first-leg 180 uses 0.76 of the rate.
+* A leg's winner throws 1.80 times the 180s per visit of its loser. The simulator uses this inside a match (so "to win and
+  over 3.5 180s" moves together). Raising a favourite's match total for it was tested on 537 matches and made most-180s
+  prices slightly worse, so the sheet's single-market 180 prices do not use it.
+* Who threw first in the match gets the first 180 in 51% of matches: no edge to the first thrower.
+* Nine-darters: 4 in these 2,974 legs, too few to replace the televised rate per 180.
+
 Things to know before reading a gap as an edge:
 
 * The quote logs are graded by `scripts/grade_props.py` from match statistics; first-180, first-leg and bullseye markets need the dart-by-dart timelines. The quote logs are the only test, and they need final match stats to grade.
@@ -79,7 +92,6 @@ Things to know before reading a gap as an edge:
 * A player with few tracked visits is priced mostly from his rating; the sheet flags thin history.
 * Simplifications in the simulation: 50/50 on who throws first, visits per leg independent of who wins it, deciding-set
   rules ignored.
-* Not priced: first dart of the match (no data).
 
 Prices seen at a book go in `logs/prop_quotes.csv` and `logs/special_quotes.csv` (from screenshots or a screen
 recording; no feed carries these markets). `python scripts/props_sheet.py --score` and

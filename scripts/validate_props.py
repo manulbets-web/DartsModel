@@ -22,9 +22,16 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "scripts"))
 import fit_180s as F1  # noqa: E402
 from darts.names import full_key  # noqa: E402
-from darts.props import VISIT_FACTOR, load_params  # noqa: E402
+from darts import nightly as N  # noqa: E402
+from darts.leg_model import LegParams, hold_break  # noqa: E402
+from darts.props import VISIT_FACTOR, leg_tilt, load_params  # noqa: E402
 
 N_ = np.arange(61)
+
+
+import json  # noqa: E402
+
+LEG = LegParams(**json.load(open(ROOT / "reports" / "backtest_summary.json"))["leg_params"])
 
 
 def main() -> None:
@@ -44,6 +51,10 @@ def main() -> None:
         flip = r.k1 != f["id1"]
         x1, x2 = (r.away_scores_180s, r.home_scores_180s) if flip else (r.home_scores_180s, r.away_scores_180s)
         r1, r2 = pp.rate180(f["a1"], f["id1"]), pp.rate180(f["a2"], f["id2"])
+        h, k = hold_break(round(f["a1"] * 4) / 4, round(f["a2"] * 4) / 4, LEG)
+        pl = 0.5 * (h + k)                                       # player 1's chance of a leg
+        plain = (r1, r2)
+        tilted = (r1 * leg_tilt(pl, N.leg_share(f["id1"])), r2 * leg_tilt(1 - pl, N.leg_share(f["id2"])))
         sd = 2.6
         size = float(np.clip(1.0 / (pp.b * sd) ** 2, 6.0, 200.0))
         v1, v2 = VISIT_FACTOR * f["v1"], VISIT_FACTOR * f["v2"]
@@ -51,13 +62,16 @@ def main() -> None:
         lt = np.concatenate([np.zeros((len(v1), 1)), np.cumsum(f2, axis=1)[:, :-1]], axis=1)
         p1 = float((f["P"][:, None] * f1 * lt).sum()); tie = float((f["P"][:, None] * f1 * f2).sum())
         q = np.array([p1, tie, 1 - p1 - tie])
+        g1 = nbinom.pmf(N_[None, :], size, size / (size + tilted[0] * v1[:, None])); g2 = nbinom.pmf(N_[None, :], size, size / (size + tilted[1] * v2[:, None]))
+        lt0 = np.concatenate([np.zeros((len(v1), 1)), np.cumsum(g2, axis=1)[:, :-1]], axis=1)
+        q0 = np.array([float((f["P"][:, None] * g1 * lt0).sum()), float((f["P"][:, None] * g1 * g2).sum()), 0.0]); q0[2] = 1 - q0[0] - q0[1]
         out = 0 if x1 > x2 else (1 if x1 == x2 else 2)
         tot_pmf = sum(p * np.convolve(a, b) for p, a, b in zip(f["P"], f1, f2))
         line = float(np.argmin(np.abs(np.cumsum(tot_pmf) - 0.5))) + 0.5
         g = lambda x: 0.5 * (pp.checkout_above(x, f["a1"]) + pp.checkout_above(x, f["a2"]))
         hc = max(r.home_highest_checkout, r.away_highest_checkout)
         row = {"date": f["date"], "event": f["event"], "unit": f["unit"], "x1": x1, "x2": x2, "e1": float((f["P"] * r1 * v1).sum()), "e2": float((f["P"] * r2 * v2).sum()),
-               "ll_model": -np.log(max(q[out], 1e-9)), "ll_book": -np.log(max(f["tgt"][out], 1e-9)), "line": line,
+               "ll_model": -np.log(max(q[out], 1e-9)), "ll_plain": -np.log(max(q0[out], 1e-9)), "ll_book": -np.log(max(f["tgt"][out], 1e-9)), "line": line,
                "p_over": float(tot_pmf[int(line) + 1:].sum()), "over": float(x1 + x2 > line),
                "legs": r.home_checkouts + r.away_checkouts, "e_legs": float((f["P"] * f["L"]).sum()),
                "c100": r.home_checkouts_100s_plus + r.away_checkouts_100s_plus, "e_c100": float((f["P"] * f["L"]).sum()) * g(99.5)}
@@ -73,6 +87,7 @@ def main() -> None:
          f"- Legs: {t.legs.sum():.0f} played, {t.e_legs.sum():.0f} expected.",
          f"- 180s: {(t.x1 + t.x2).sum():.0f} thrown, {(t.e1 + t.e2).sum():.0f} expected (ratio {(t.x1 + t.x2).sum() / (t.e1 + t.e2).sum():.3f}).",
          f"- Total 180s at the model's own even-money line: over predicted {t.p_over.mean():.1%}, happened {t.over.mean():.1%}.",
+         f"- Most 180s, log loss if a favourite's rate is raised for winning more legs than usual: {t.ll_plain.mean():.4f} (not used).",
          f"- Most 180s, log loss: model {t.ll_model.mean():.4f}, books' no-vig close {t.ll_book.mean():.4f} "
          f"(difference {t.ll_model.mean() - t.ll_book.mean():+.4f}, standard error {(t.ll_model - t.ll_book).std() / np.sqrt(len(t)):.4f}; lower is better).\n",
          "## Checkouts\n",

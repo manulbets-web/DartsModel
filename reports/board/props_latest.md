@@ -2,7 +2,7 @@
 
 The model's fair price for prop markets on each upcoming match, with no margin. A book price is worth a look only when its odds are better than Fair odds by more than the model's own error; books take 6% to 19% on these markets.
 
-Trust differs by section. The match-model rows come from the same engine as the board. The 180s rows use each player's own 180s per visit since 2024, independent of any book. The checkout rows use league-wide rates tilted by the player's level and are rough. Not priced: first dart of the match, combination specials.
+Trust differs by section. The match-model rows come from the same engine as the board. The 180s rows use each player's own 180s per visit since 2024, independent of any book. The checkout rows use league-wide rates tilted by the player's level, fitted on real match statistics. First dart and bullseye rows come from 214 matches with every dart recorded and are rough. Combination specials are priced on request by simulation (reports/special_quotes.md).
 
 180, checkout, bullseye and nine-dart rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.
 
@@ -49,12 +49,12 @@ Sat 19 Dec 07:45 ET, PDC World Championship, first to 3 sets. Veenstra to win 60
 |                | Leung       |    40.2% |        +149 |
 | First 180      | Veenstra    |    50.6% |        -102 |
 |                | Leung       |    49.4% |        +102 |
-| First leg 180  | yes         |    29.5% |        +239 |
+| First leg 180  | yes         |    23.3% |        +329 |
 | First set 180s | over 0.5    |    75.2% |        -304 |
 |                | over 1.5    |    41.8% |        +139 |
 |                | over 2.5    |    18.2% |        +450 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -69,9 +69,12 @@ Sat 19 Dec 07:45 ET, PDC World Championship, first to 3 sets. Veenstra to win 60
 |                           | 2 or more   |    23.8% |        +321 |
 | Leung 100+ checkouts      | 1 or more   |    53.1% |        -113 |
 |                           | 2 or more   |    18.4% |        +444 |
-| First leg checkout        | over 40.5   |    40.9% |        +144 |
-| Veenstra bullseye finish  | 1 or more   |    23.6% |        +324 |
-| Leung bullseye finish     | 1 or more   |    24.7% |        +305 |
+| First leg checkout        | over 40.5   |    47.5% |        +110 |
+| Veenstra bullseye finish  | 1 or more   |    25.9% |        +286 |
+| Leung bullseye finish     | 1 or more   |    24.8% |        +304 |
+| First dart of match       | single 20   |    57.1% |        -133 |
+|                           | treble 20   |    32.8% |        +205 |
+|                           | any other   |    10.0% |        +895 |
 | Nine-dart finish          | yes         |     0.7% |      +14651 |
 
 ## Ratajski v Long
@@ -117,12 +120,12 @@ Sat 19 Dec 09:45 ET, PDC World Championship, first to 3 sets. Ratajski to win 82
 |                | Long        |    33.7% |        +197 |
 | First 180      | Ratajski    |    54.0% |        -117 |
 |                | Long        |    46.0% |        +117 |
-| First leg 180  | yes         |    30.9% |        +223 |
+| First leg 180  | yes         |    24.5% |        +308 |
 | First set 180s | over 0.5    |    76.6% |        -327 |
 |                | over 1.5    |    43.8% |        +128 |
 |                | over 2.5    |    19.7% |        +408 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -137,9 +140,12 @@ Sat 19 Dec 09:45 ET, PDC World Championship, first to 3 sets. Ratajski to win 82
 |                           | 2 or more   |    31.1% |        +221 |
 | Long 100+ checkouts       | 1 or more   |    44.1% |        +127 |
 |                           | 2 or more   |    12.9% |        +673 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Ratajski bullseye finish  | 1 or more   |    28.4% |        +252 |
-| Long bullseye finish      | 1 or more   |    14.2% |        +603 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Ratajski bullseye finish  | 1 or more   |    24.0% |        +316 |
+| Long bullseye finish      | 1 or more   |    17.2% |        +482 |
+| First dart of match       | single 20   |    54.8% |        -121 |
+|                           | treble 20   |    33.3% |        +200 |
+|                           | any other   |    11.9% |        +741 |
 | Nine-dart finish          | yes         |     0.7% |      +14688 |
 
 ## de Decker v Kumar
@@ -185,12 +191,12 @@ Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 8
 |                | Kumar       |    13.5% |        +639 |
 | First 180      | de Decker   |    68.0% |        -213 |
 |                | Kumar       |    32.0% |        +213 |
-| First leg 180  | yes         |    33.9% |        +195 |
+| First leg 180  | yes         |    27.0% |        +270 |
 | First set 180s | over 0.5    |    79.8% |        -395 |
 |                | over 1.5    |    48.8% |        +105 |
 |                | over 2.5    |    23.8% |        +321 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -205,9 +211,12 @@ Sat 19 Dec 14:15 ET, PDC World Championship, first to 3 sets. de Decker to win 8
 |                           | 2 or more   |    28.4% |        +253 |
 | Kumar 100+ checkouts      | 1 or more   |    38.4% |        +160 |
 |                           | 2 or more   |     9.8% |        +922 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| de Decker bullseye finish | 1 or more   |    33.8% |        +196 |
-| Kumar bullseye finish     | 1 or more   |    15.6% |        +541 |
+| First leg checkout        | over 40.5   |    47.5% |        +110 |
+| de Decker bullseye finish | 1 or more   |    32.0% |        +213 |
+| Kumar bullseye finish     | 1 or more   |    17.0% |        +487 |
+| First dart of match       | single 20   |    57.1% |        -133 |
+|                           | treble 20   |    32.8% |        +205 |
+|                           | any other   |    10.0% |        +895 |
 | Nine-dart finish          | yes         |     0.7% |      +13558 |
 
 ## Pietreczko v Klose
@@ -253,12 +262,12 @@ Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 
 |                 | Klose       |    38.1% |        +162 |
 | First 180       | Pietreczko  |    51.4% |        -106 |
 |                 | Klose       |    48.6% |        +106 |
-| First leg 180   | yes         |    24.6% |        +307 |
+| First leg 180   | yes         |    19.3% |        +418 |
 | First set 180s  | over 0.5    |    67.9% |        -212 |
 |                 | over 1.5    |    32.4% |        +209 |
 |                 | over 2.5    |    11.8% |        +746 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                     | Selection   |   Fair % |   Fair odds |
 |:---------------------------|:------------|---------:|------------:|
@@ -273,9 +282,12 @@ Sat 19 Dec 15:15 ET, PDC World Championship, first to 3 sets. Pietreczko to win 
 |                            | 2 or more   |    23.5% |        +325 |
 | Klose 100+ checkouts       | 1 or more   |    56.2% |        -128 |
 |                            | 2 or more   |    20.7% |        +384 |
-| First leg checkout         | over 40.5   |    41.0% |        +144 |
-| Pietreczko bullseye finish | 1 or more   |    23.6% |        +323 |
-| Klose bullseye finish      | 1 or more   |    23.1% |        +332 |
+| First leg checkout         | over 40.5   |    47.5% |        +110 |
+| Pietreczko bullseye finish | 1 or more   |    25.6% |        +291 |
+| Klose bullseye finish      | 1 or more   |    24.5% |        +308 |
+| First dart of match        | single 20   |    57.1% |        -133 |
+|                            | treble 20   |    32.8% |        +205 |
+|                            | any other   |    10.0% |        +895 |
 | Nine-dart finish           | yes         |     0.6% |      +18024 |
 
 ## Aspinall v van Schie
@@ -321,12 +333,12 @@ Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83
 |                | van Schie   |    15.1% |        +562 |
 | First 180      | Aspinall    |    65.4% |        -189 |
 |                | van Schie   |    34.6% |        +189 |
-| First leg 180  | yes         |    40.5% |        +147 |
+| First leg 180  | yes         |    32.6% |        +206 |
 | First set 180s | over 0.5    |    86.6% |        -645 |
 |                | over 1.5    |    60.9% |        -156 |
 |                | over 2.5    |    35.2% |        +184 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -341,9 +353,12 @@ Sat 19 Dec 16:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 83
 |                           | 2 or more   |    33.2% |        +202 |
 | van Schie 100+ checkouts  | 1 or more   |    44.7% |        +123 |
 |                           | 2 or more   |    13.4% |        +647 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Aspinall bullseye finish  | 1 or more   |    33.1% |        +202 |
-| van Schie bullseye finish | 1 or more   |    18.9% |        +430 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Aspinall bullseye finish  | 1 or more   |    35.5% |        +182 |
+| van Schie bullseye finish | 1 or more   |    19.3% |        +418 |
+| First dart of match       | single 20   |    55.6% |        -125 |
+|                           | treble 20   |    35.8% |        +179 |
+|                           | any other   |     8.6% |       +1064 |
 | Nine-dart finish          | yes         |     0.9% |      +10493 |
 
 ## Woodhouse v Robb
@@ -389,12 +404,12 @@ Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 8
 |                | Robb        |    19.8% |        +406 |
 | First 180      | Woodhouse   |    62.5% |        -167 |
 |                | Robb        |    37.5% |        +167 |
-| First leg 180  | yes         |    36.6% |        +173 |
+| First leg 180  | yes         |    29.3% |        +241 |
 | First set 180s | over 0.5    |    82.8% |        -482 |
 |                | over 1.5    |    53.9% |        -117 |
 |                | over 2.5    |    28.3% |        +254 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -409,9 +424,12 @@ Sat 19 Dec 17:15 ET, PDC World Championship, first to 3 sets. Woodhouse to win 8
 |                           | 2 or more   |    31.1% |        +221 |
 | Robb 100+ checkouts       | 1 or more   |    41.0% |        +144 |
 |                           | 2 or more   |    11.2% |        +796 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Woodhouse bullseye finish | 1 or more   |    34.2% |        +193 |
-| Robb bullseye finish      | 1 or more   |    16.1% |        +520 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Woodhouse bullseye finish | 1 or more   |    43.4% |        +131 |
+| Robb bullseye finish      | 1 or more   |    17.5% |        +473 |
+| First dart of match       | single 20   |    57.7% |        -136 |
+|                           | treble 20   |    31.9% |        +213 |
+|                           | any other   |    10.4% |        +861 |
 | Nine-dart finish          | yes         |     0.8% |      +12203 |
 
 ## Dekker v White
@@ -457,12 +475,12 @@ Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7
 |                | White       |    35.4% |        +182 |
 | First 180      | Dekker      |    53.6% |        -115 |
 |                | White       |    46.4% |        +115 |
-| First leg 180  | yes         |    30.6% |        +227 |
+| First leg 180  | yes         |    24.2% |        +313 |
 | First set 180s | over 0.5    |    76.7% |        -329 |
 |                | over 1.5    |    44.0% |        +127 |
 |                | over 2.5    |    19.8% |        +405 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -477,9 +495,12 @@ Sun 20 Dec 07:45 ET, PDC World Championship, first to 3 sets. Dekker to win 49.7
 |                           | 2 or more   |    20.1% |        +398 |
 | White 100+ checkouts      | 1 or more   |    56.0% |        -127 |
 |                           | 2 or more   |    20.3% |        +394 |
-| First leg checkout        | over 40.5   |    40.9% |        +144 |
-| Dekker bullseye finish    | 1 or more   |    20.9% |        +380 |
-| White bullseye finish     | 1 or more   |    26.0% |        +285 |
+| First leg checkout        | over 40.5   |    47.5% |        +111 |
+| Dekker bullseye finish    | 1 or more   |    23.8% |        +321 |
+| White bullseye finish     | 1 or more   |    26.3% |        +280 |
+| First dart of match       | single 20   |    57.6% |        -136 |
+|                           | treble 20   |    32.9% |        +204 |
+|                           | any other   |     9.5% |        +952 |
 | Nine-dart finish          | yes         |     0.7% |      +13941 |
 
 ## Cullen v Williams
@@ -525,12 +546,12 @@ Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.8
 |                | Williams    |    35.6% |        +181 |
 | First 180      | Cullen      |    53.7% |        -116 |
 |                | Williams    |    46.3% |        +116 |
-| First leg 180  | yes         |    41.8% |        +139 |
+| First leg 180  | yes         |    33.7% |        +197 |
 | First set 180s | over 1.5    |    64.1% |        -178 |
 |                | over 2.5    |    38.6% |        +159 |
 |                | over 3.5    |    19.6% |        +409 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -545,9 +566,12 @@ Sun 20 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cullen to win 46.8
 |                           | 2 or more   |    22.4% |        +346 |
 | Williams 100+ checkouts   | 1 or more   |    60.4% |        -152 |
 |                           | 2 or more   |    23.9% |        +318 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Cullen bullseye finish    | 1 or more   |    22.1% |        +353 |
-| Williams bullseye finish  | 1 or more   |    33.0% |        +203 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Cullen bullseye finish    | 1 or more   |    24.2% |        +312 |
+| Williams bullseye finish  | 1 or more   |    30.2% |        +232 |
+| First dart of match       | single 20   |    58.7% |        -142 |
+|                           | treble 20   |    31.8% |        +214 |
+|                           | any other   |     9.5% |        +955 |
 | Nine-dart finish          | yes         |     1.1% |       +9341 |
 
 ## Doets v Scutt
@@ -593,12 +617,12 @@ Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.5%
 |                | Scutt       |    33.2% |        +201 |
 | First 180      | Doets       |    54.4% |        -119 |
 |                | Scutt       |    45.6% |        +119 |
-| First leg 180  | yes         |    44.3% |        +126 |
+| First leg 180  | yes         |    35.9% |        +178 |
 | First set 180s | over 1.5    |    67.5% |        -208 |
 |                | over 2.5    |    42.6% |        +135 |
 |                | over 3.5    |    22.9% |        +337 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -613,9 +637,12 @@ Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 75.5%
 |                           | 2 or more   |    30.8% |        +224 |
 | Scutt 100+ checkouts      | 1 or more   |    49.3% |        +103 |
 |                           | 2 or more   |    16.2% |        +517 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Doets bullseye finish     | 1 or more   |    34.0% |        +194 |
-| Scutt bullseye finish     | 1 or more   |    19.2% |        +422 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Doets bullseye finish     | 1 or more   |    32.8% |        +205 |
+| Scutt bullseye finish     | 1 or more   |    20.5% |        +387 |
+| First dart of match       | single 20   |    57.7% |        -136 |
+|                           | treble 20   |    33.3% |        +200 |
+|                           | any other   |     9.0% |       +1012 |
 | Nine-dart finish          | yes         |     1.1% |       +8983 |
 
 ## Greaves v Clemens
@@ -661,12 +688,12 @@ Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.
 |                | Clemens     |    40.4% |        +148 |
 | First 180      | Greaves     |    51.2% |        -105 |
 |                | Clemens     |    48.8% |        +105 |
-| First leg 180  | yes         |    41.6% |        +140 |
+| First leg 180  | yes         |    33.6% |        +198 |
 | First set 180s | over 1.5    |    63.7% |        -176 |
 |                | over 2.5    |    38.2% |        +162 |
 |                | over 3.5    |    19.4% |        +416 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -681,9 +708,12 @@ Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 59.
 |                           | 2 or more   |    26.5% |        +278 |
 | Clemens 100+ checkouts    | 1 or more   |    56.4% |        -129 |
 |                           | 2 or more   |    21.1% |        +374 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Greaves bullseye finish   | 1 or more   |    20.6% |        +385 |
-| Clemens bullseye finish   | 1 or more   |    31.1% |        +221 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Greaves bullseye finish   | 1 or more   |    24.4% |        +309 |
+| Clemens bullseye finish   | 1 or more   |    42.7% |        +134 |
+| First dart of match       | single 20   |    59.5% |        -147 |
+|                           | treble 20   |    32.3% |        +210 |
+|                           | any other   |     8.2% |       +1117 |
 | Nine-dart finish          | yes         |     1.0% |       +9444 |
 
 ## Littler v Sevada
@@ -729,12 +759,12 @@ Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.
 |                | Sevada      |     6.1% |       +1526 |
 | First 180      | Littler     |    74.4% |        -290 |
 |                | Sevada      |    25.6% |        +290 |
-| First leg 180  | yes         |    44.7% |        +124 |
+| First leg 180  | yes         |    36.2% |        +176 |
 | First set 180s | over 1.5    |    64.9% |        -185 |
 |                | over 2.5    |    39.6% |        +153 |
 |                | over 3.5    |    20.6% |        +385 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -749,9 +779,12 @@ Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 96.
 |                           | 2 or more   |    35.2% |        +184 |
 | Sevada 100+ checkouts     | 1 or more   |    28.4% |        +252 |
 |                           | 2 or more   |     5.3% |       +1776 |
-| First leg checkout        | over 40.5   |    41.1% |        +144 |
-| Littler bullseye finish   | 1 or more   |    35.5% |        +182 |
-| Sevada bullseye finish    | 1 or more   |     8.8% |       +1037 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Littler bullseye finish   | 1 or more   |    39.2% |        +155 |
+| Sevada bullseye finish    | 1 or more   |    10.9% |        +819 |
+| First dart of match       | single 20   |    53.5% |        -115 |
+|                           | treble 20   |    35.9% |        +178 |
+|                           | any other   |    10.5% |        +848 |
 | Nine-dart finish          | yes         |     0.9% |      +10789 |
 
 ## Wattimena v Evans
@@ -797,12 +830,12 @@ Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 6
 |                | Evans       |    37.6% |        +166 |
 | First 180      | Wattimena   |    52.3% |        -110 |
 |                | Evans       |    47.7% |        +110 |
-| First leg 180  | yes         |    38.7% |        +158 |
+| First leg 180  | yes         |    31.1% |        +222 |
 | First set 180s | over 0.5    |    85.5% |        -589 |
 |                | over 1.5    |    58.8% |        -142 |
 |                | over 2.5    |    32.9% |        +204 |
 
-**Checkouts, bullseyes, nine-darter (rough: league rates)**
+**Checkouts, bullseyes, nine-darter, first dart (rough)**
 
 | Market                    | Selection   |   Fair % |   Fair odds |
 |:--------------------------|:------------|---------:|------------:|
@@ -817,7 +850,10 @@ Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 6
 |                           | 2 or more   |    28.3% |        +253 |
 | Evans 100+ checkouts      | 1 or more   |    53.0% |        -113 |
 |                           | 2 or more   |    18.6% |        +438 |
-| First leg checkout        | over 40.5   |    41.0% |        +144 |
-| Wattimena bullseye finish | 1 or more   |    21.9% |        +357 |
-| Evans bullseye finish     | 1 or more   |    21.8% |        +359 |
+| First leg checkout        | over 40.5   |    47.6% |        +110 |
+| Wattimena bullseye finish | 1 or more   |    29.9% |        +235 |
+| Evans bullseye finish     | 1 or more   |    22.8% |        +339 |
+| First dart of match       | single 20   |    56.9% |        -132 |
+|                           | treble 20   |    32.7% |        +205 |
+|                           | any other   |    10.3% |        +867 |
 | Nine-dart finish          | yes         |     0.9% |      +10495 |

@@ -19,7 +19,7 @@ import numpy as np
 from . import nightly as N
 from .leg_model import LegParams, expected_visits, hold_break
 from .markov import Format
-from .props import K170_PER_180, VISIT_FACTOR, PropParams
+from .props import FIRST_LEG_180, LOSE_LEG, VISIT_FACTOR, WIN_LEG, PropParams
 from .ratings import _GH_W, _GH_X
 
 
@@ -43,7 +43,10 @@ def simulate(a_mu: float, b_mu: float, sd: float, fmt: Format, leg: LegParams, p
         EA[q], EB[q] = (VISIT_FACTOR * v for v in expected_visits(aa, ab, leg))
         ZA[q], ZB[q] = sd * _GH_X[i], sd * _GH_X[j]
     h, k = H[pick], K[pick]
-    ra, rb = pp.rate180(a_mu, id1), pp.rate180(b_mu, id2)
+    # Within a match a leg's winner throws WIN_LEG of his average 180s in it and its loser LOSE_LEG; dividing by the
+    # player's own mix of won and lost legs here keeps his match total where the sheet has it.
+    pa = 0.5 * (h + k)
+    ra, rb = pp.rate180(a_mu, id1) / (pa * WIN_LEG + (1 - pa) * LOSE_LEG), pp.rate180(b_mu, id2) / ((1 - pa) * WIN_LEG + pa * LOSE_LEG)
     la_ = ra * np.exp(pp.b * ZA[pick]) * EA[pick]                     # 180s per leg, moving with form
     lb_ = rb * np.exp(pp.b * ZB[pick]) * EB[pick]
     sets = fmt.unit == "sets"
@@ -53,13 +56,11 @@ def simulate(a_mu: float, b_mu: float, sd: float, fmt: Format, leg: LegParams, p
              n180a=np.zeros(n, int), n180b=np.zeros(n, int), first=np.full(n, -1), n100a=np.zeros(n, int), n100b=np.zeros(n, int),
              hca=np.zeros(n, int), hcb=np.zeros(n, int), bulla=np.zeros(n, int), bullb=np.zeros(n, int),
              everya=np.ones(n, bool), everyb=np.ones(n, bool), seta=np.zeros(n, int), setb=np.zeros(n, int))
-    mean_legs = 0.5 * (2 * need_legs - 1) * (need_sets * 1.6 if sets else 1)
-    p170 = [K170_PER_180 * r * e * 2 for r, e in ((ra, EA.mean()), (rb, EB.mean()))]      # per leg won: 170s per 180 x 180s per leg / share of legs won (about half)
-    cdfa, cdfb = _checkout_cdf(pp, a_mu, p170[0]), _checkout_cdf(pp, b_mu, p170[1])
+    cdfa, cdfb = _checkout_cdf(pp, a_mu, 0.0), _checkout_cdf(pp, b_mu, 0.0)
     bull = []
     for key, cdf in ((id1, cdfa), (id2, cdfb)):
         pm = np.diff(np.concatenate([[0.0], cdf])); forced = pm[[160, 163, 166, 169]].sum()
-        bull.append(max((N.bull_share(key) - forced) / (1 - forced), 0.0))
+        bull.append(max((pp.bull(key) - forced) / (1 - forced), 0.0))
     set_start = rng.random(n) < 0.5                                    # True: player 1 throws first
     a_throws = set_start.copy()
     active = np.ones(n, bool)
@@ -67,7 +68,8 @@ def simulate(a_mu: float, b_mu: float, sd: float, fmt: Format, leg: LegParams, p
         if not active.any():
             break
         a_wins = rng.random(n) < np.where(a_throws, h, k)
-        xa, xb = rng.poisson(la_), rng.poisson(lb_)
+        fl = FIRST_LEG_180 if _ == 0 else 1.0                      # a leg's winner throws more 180s in it than its loser
+        xa = rng.poisson(la_ * fl * np.where(a_wins, WIN_LEG, LOSE_LEG)); xb = rng.poisson(lb_ * fl * np.where(a_wins, LOSE_LEG, WIN_LEG))
         xa, xb = np.where(active, xa, 0), np.where(active, xb, 0)
         any180 = (xa + xb) > 0
         a_first = rng.random(n) < xa / np.maximum(xa + xb, 1)

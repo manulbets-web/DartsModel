@@ -1,3 +1,0 @@
-# raw timelines kept whole for inspection
-sr:sport_event:66098032
-sr:sport_event:68133076

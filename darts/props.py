@@ -14,7 +14,7 @@ moneyline (as on the board), a 180 rate per visit for each player and a checkout
 
 `grade` says how far to trust a row: "model" (same engine as the backtested lines), "player data"
 (180s) or "rough" (checkouts and nine-darters: league rates, no per-match history to test against).
-Not priced: first dart of the match (no data) and combination specials (darts/specials.py is next).
+Combination specials are priced by simulation in darts/specials.py.
 """
 from __future__ import annotations
 
@@ -37,6 +37,19 @@ MAX_N = 60
 K170_PER_180 = 0.0077      # 170 finishes per 180 thrown, televised events 2024-26 (tournament-editions)
 K9_PER_180 = 0.00117       # nine-dart legs per 180 thrown, same events
 VISIT_FACTOR = 0.88        # real visits per leg over the leg model's (4.86 against 5.53, 61 rated players, 2026)
+# From 2,974 legs with every dart recorded (reports/props_darts.json): the player who wins a leg throws 1.80 times
+# the 180s per visit of the player who loses it and has 1.063 of the average visits against 0.938, so a player's
+# 180s per leg scale by WIN_LEG when he wins it and LOSE_LEG when he loses it.
+WIN_LEG, LOSE_LEG = 1.80 * 1.063, 0.938
+FIRST_LEG_180 = 0.76       # the first leg of a match has fewer 180s: 36.0% of first legs against 44.3% of all legs
+
+
+def leg_tilt(p_leg: float, usual: float) -> float:
+    """A player's 180s per leg in this match over his usual, from how often he wins a leg here against usually."""
+    f = lambda p: p * WIN_LEG + (1 - p) * LOSE_LEG
+    return f(p_leg) / f(usual)
+
+
 REF_AVG = 83.4             # level at which the league checkout shares apply: at 92 they give the 11.0%
                            # of legs won with a 100+ finish seen in the 2008-2014 majors tables
 
@@ -51,6 +64,14 @@ class PropParams:
     x92: np.ndarray | None = None
     g92: np.ndarray | None = None
     s92: np.ndarray | None = None
+    first_dart: dict | None = None
+    bull_tv: dict | None = None
+
+    def bull(self, pid: str | None) -> float:
+        """Share of a player's legs won on the bullseye: televised dart-by-dart data where he has enough, else Darts Nightly's."""
+        if self.bull_tv and pid in self.bull_tv.get("player", {}):
+            return float(self.bull_tv["player"][pid])
+        return float(0.5 * (N.bull_share(pid) + self.bull_tv["league"])) if self.bull_tv else N.bull_share(pid)
 
     def prior180(self, rating: float) -> float:
         return float(self.a * np.exp(self.b * (rating - 100.0)))
@@ -93,6 +114,12 @@ def load_params() -> PropParams:
         pp.skill = j.get("skill", pp.skill)
         if "x92" in j:
             pp.x92, pp.g92, pp.s92 = np.array(j["x92"]), np.array(j["g92"]), np.array(j["slope92"])
+    f = REP / "props_darts.json"
+    if f.exists():
+        j = json.load(open(f))
+        pp.first_dart, pp.bull_tv = j.get("first_dart"), j.get("bull_finish")
+        if j.get("legs", 0) >= 1000:
+            pp.cdf = np.array(j["checkout_pmf"])                 # televised checkouts by value, for finishes under 60
     return pp
 
 
@@ -152,6 +179,9 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
 
     # ---- 180s ------------------------------------------------------------------------
     g180 = "player data"
+    # No favourite's bonus on the match total: scaling a player's rate by how often he wins a leg here against
+    # usually made most-180s prices slightly worse on 537 real matches (log loss 0.9694 against 0.9679 without).
+    # The winner-of-the-leg effect is kept inside a match only, in darts/specials.py.
     ra, rb = pp.rate180(a_mu, id1), pp.rate180(b_mu, id2)
     # Spread of the count. Given the average a player actually throws, single-match 180 counts in the
     # 2008-2014 tables are Poisson (variance 0.89 of Poisson, 255 matches), so the extra spread is the
@@ -180,7 +210,7 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
     q = ra + rb - ra * rb
     first = ra * (1 - rb / 2) / q if q > 0 else 0.5            # visits alternate; 50/50 on who throws first
     add("First 180", p1, first, g180); add("First 180", p2, 1 - first, g180)
-    add("First leg 180", "yes", 1 - float(np.exp(-(ra * ea + rb * eb))), g180)
+    add("First leg 180", "yes", 1 - float(np.exp(-FIRST_LEG_180 * (ra * ea + rb * eb))), g180)
     if fs:                                                  # 180s in the first set, over its length in legs
         fs_tot = np.zeros(2 * MAX_N + 1)
         by_len: dict = {}
@@ -216,9 +246,15 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
         add(f"{name} 100+ checkouts", "2 or more", 1 - f_[0] - f_[1], "rough")
     for ln in (40.5, 50.5, 60.5):
         add("First leg checkout", "over", first_leg * above(ln, 0) + (1 - first_leg) * above(ln, 1), "rough", ln, show=ln == 40.5)
-    ba, bb = N.bull_share(id1), N.bull_share(id2)
+    ba, bb = pp.bull(id1), pp.bull(id2)
     for name, sh, idx in ((p1, ba, 0), (p2, bb, 1)):
         add(f"{name} bullseye finish", "1 or more", 1 - sum(p * (1 - sh) ** k[idx] for k, p in joint.items()), "rough")
+    if pp.first_dart:                                           # 50/50 on who throws the match's first dart
+        fd = pp.first_dart
+        t20 = 0.5 * (fd["t20"].get(id1, fd["league"]["t20"]) + fd["t20"].get(id2, fd["league"]["t20"]))
+        s20 = 0.5 * (fd["s20"].get(id1, fd["league"]["s20"]) + fd["s20"].get(id2, fd["league"]["s20"]))
+        add("First dart of match", "single 20", s20, "rough"); add("First dart of match", "treble 20", t20, "rough")
+        add("First dart of match", "any other", max(1 - s20 - t20, 0.0), "rough")
     add("Nine-dart finish", "yes", 1 - float(np.exp(-K9_PER_180 * (mean_a + mean_b))), "rough")
     for r in rows:
         r.update({"exp_180s_p1": mean_a, "exp_180s_p2": mean_b})

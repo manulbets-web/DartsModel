@@ -7,6 +7,7 @@
 - Legs: 5762 played, 5774 expected.
 - 180s: 3050 thrown, 3026 expected (ratio 1.008).
 - Total 180s at the model's own even-money line: over predicted 49.9%, happened 49.2%.
+- Most 180s, log loss if a favourite's rate is raised for winning more legs than usual: 0.9694 (not used).
 - Most 180s, log loss: model 0.9679, books' no-vig close 0.9608 (difference +0.0071, standard error 0.0063; lower is better).
 
 ## Checkouts

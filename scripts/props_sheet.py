@@ -36,7 +36,7 @@ QUOTES = ROOT / "logs" / "prop_quotes.csv"
 MANUAL = REP / "props_manual.csv"
 QCOLS = ["seen_utc", "fixtureId", "p1", "p2", "book", "market", "selection", "line", "american", "fair_p", "ev", "grade", "result", "pnl", "fair_p_v1"]
 GROUPS = [("model", "From the match model"), ("player data", "180s (each player's own rate, Darts Nightly data)"),
-          ("rough", "Checkouts, bullseyes, nine-darter (rough: league rates)")]
+          ("rough", "Checkouts, bullseyes, nine-darter, first dart (rough)")]
 
 
 def parse_format(label: str) -> Format | None:
@@ -107,7 +107,8 @@ def markdown(t: pd.DataFrame, stamp: str) -> str:
          "when its odds are better than Fair odds by more than the model's own error; books take 6% to 19% on these markets.\n",
          "Trust differs by section. The match-model rows come from the same engine as the board. The 180s rows use each player's "
          "own 180s per visit since 2024, independent of any book. The checkout rows use league-wide rates tilted by the player's "
-         "level and are rough. Not priced: first dart of the match, combination specials.\n",
+         "level, fitted on real match statistics. First dart and bullseye rows come from 214 matches with every dart recorded and "
+         "are rough. Combination specials are priced on request by simulation (reports/special_quotes.md).\n",
          "180, checkout, bullseye and nine-dart rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.\n"]
     t = t.assign(_s=pd.to_datetime(t.start, utc=True)).sort_values(["_s", "fixtureId"], kind="stable")
     for _fid, g in t.groupby("fixtureId", sort=False):
