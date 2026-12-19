@@ -49,5 +49,41 @@
 "limit": 100
 },
 "status": 200
+},
+{
+"ts": "2026-12-19T17:40:00.554221+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:40:02.678951+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:40:04.722002+00:00",
+"path": "seasons/sr:season:127517/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-19T17:40:06.863588+00:00",
+"path": "seasons/sr:season:127517/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
 }
 ]
