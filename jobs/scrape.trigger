@@ -1,2 +1,2 @@
-statstables
-Sat Dec 19 12:03:00 UTC 2026
+sportradar-discover max=8
+Sat Dec 19 13:36:30 UTC 2026

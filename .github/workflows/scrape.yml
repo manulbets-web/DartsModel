@@ -28,7 +28,7 @@ jobs:
         id: src
         run: |
           S="${{ github.event.inputs.sources }}"
-          if [ -z "$S" ] && [ -f jobs/scrape.trigger ]; then S="$(grep -oE 'wikipedia|oddsportal|kalshi|statstables' jobs/scrape.trigger | tr '\n' ' ')"; fi
+          if [ -z "$S" ] && [ -f jobs/scrape.trigger ]; then S="$(grep -oE 'wikipedia|oddsportal|kalshi|statstables|sportradar-[a-z]+' jobs/scrape.trigger | tr '\n' ' ')"; fi
           if [ -z "$S" ]; then S="wikipedia oddsportal kalshi"; fi
           echo "sources=$S" >> "$GITHUB_OUTPUT"
       - name: wikipedia
@@ -39,6 +39,15 @@ jobs:
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'statstables')
         run: python scrapers/wikipedia_stats.py
+      - name: sportradar (trial key; every request is counted in data/raw/sportradar/requests.json)
+        continue-on-error: true
+        if: contains(steps.src.outputs.sources, 'sportradar-')
+        env:
+          SPORTRADAR_API_KEY: ${{ secrets.SPORTRADAR_API_KEY }}
+        run: |
+          CMD="$(echo "${{ steps.src.outputs.sources }}" | grep -oE 'sportradar-[a-z]+' | head -1 | cut -d- -f2)"
+          MAX="$(grep -oE 'max=[0-9]+' jobs/scrape.trigger | head -1 | cut -d= -f2)"
+          python scrapers/sportradar.py "$CMD" --max "${MAX:-40}"
       - name: oddsportal
         continue-on-error: true
         if: contains(steps.src.outputs.sources, 'oddsportal')
