@@ -4321,5 +4321,53 @@
 "limit": 100
 },
 "status": 200
+},
+{
+"ts": "2026-12-20T17:32:58.670821+00:00",
+"path": "sport_events/sr:sport_event:77222284/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:00.627109+00:00",
+"path": "sport_events/sr:sport_event:77222388/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:02.537806+00:00",
+"path": "sport_events/sr:sport_event:77222374/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:04.666456+00:00",
+"path": "sport_events/sr:sport_event:77222464/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:06.762508+00:00",
+"path": "sport_events/sr:sport_event:77222298/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:08.846419+00:00",
+"path": "sport_events/sr:sport_event:77222248/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:11.910272+00:00",
+"path": "sport_events/sr:sport_event:77222296/timeline.json",
+"params": {},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:33:13.742357+00:00",
+"path": "sport_events/sr:sport_event:77222288/timeline.json",
+"params": {},
+"status": 200
 }
 ]
