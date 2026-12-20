@@ -21,12 +21,11 @@ trust each: [docs/MARKETS.md](docs/MARKETS.md).
 ## Upcoming events
 
 <!-- calendar:start -->
-_Updated Sat 19 Dec 2026. Start times are the first match of each session; ET is US Eastern._
+_Updated Sun 20 Dec 2026. Start times are the first match of each session; ET is US Eastern._
 
 | Dates | Event | Where | Format | Starts (ET) | Starts (UK) | Board |
 |---|---|---|---|---|---|---|
 | **2026** | | | | | | |
-| Thu 17 – Sat 19 Dec | World Championship: Round 1 | Alexandra Palace, London | bo5 sets | daily 7:30am, 2:00pm | daily 12:30pm, 7:00pm | Watch only (sets) |
 | Sun 20 – Wed 23 Dec | World Championship: Round 2 | Alexandra Palace, London | bo5 sets | daily 7:30am, 2:00pm | daily 12:30pm, 7:00pm | Watch only (sets) |
 | Sun 27 – Tue 29 Dec | World Championship: Round 3 | Alexandra Palace, London | bo7 sets | daily 7:30am, 2:00pm | daily 12:30pm, 7:00pm | Watch only (sets) |
 | Tue 29 – Wed 30 Dec | World Championship: Round 4 | Alexandra Palace, London | bo7 sets | Tue 2:00pm · Wed 7:30am, 2:00pm | Tue 7:00pm · Wed 12:30pm, 7:00pm | Watch only (sets) |
