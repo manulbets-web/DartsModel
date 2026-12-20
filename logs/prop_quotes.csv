@@ -123,127 +123,127 @@ seen_utc,fixtureId,p1,p2,book,market,selection,line,american,fair_p,ev,grade,res
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,single 20,,-120,,,,won,0.8333333333333334,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,treble 20,,175,,,,lost,-1.0,
 2026-12-19T12:35Z,id1900061677222482,"Ratajski, Krzysztof","Long, Jim",draftkings,First dart of match,any other,,450,,,,lost,-1.0,
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-0",,150,0.3842734357277438,-0.0393164106806405,model,,,0.3842734357277438
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-1",,200,0.292742425593519,-0.1217727232194429,model,,,0.292742425593519
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-2",,450,0.162320402519974,-0.1072377861401429,model,,,0.162320402519974
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-0",,1300,0.0294762753090637,-0.5873321456731082,model,,,0.0294762753090637
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-1",,1000,0.0565946727799704,-0.3774585994203255,model,,,0.0565946727799704
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-2",,900,0.0745927880697286,-0.254072119302714,model,,,0.0745927880697286
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 180s,over,8.5,-130,0.4390974995581134,-0.2231351930894917,player data,,,0.412841986369604
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 180s,under,8.5,100,0.5609025004418866,0.1218050008837732,player data,,,0.587158013630396
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,single 20,,-120,0.55625,0.0197916666666668,rough,,,0.55625
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,treble 20,,150,0.35785,-0.105375,rough,,,0.35785
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,any other,,400,0.0858999999999999,-0.5705000000000006,rough,,,0.0858999999999999
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Nine-dart finish,yes,,2500,0.0096862808719117,-0.7481566973302958,rough,,,0.0094054871883496
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Nine-dart finish,no,,-10000,0.9903137191280884,0.0002168563193691,rough,,,0.9905945128116505
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg 180,yes,,100,0.3343396499694497,-0.3313207000611006,player data,,,0.3264021862089186
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg 180,no,,-135,0.6656603500305502,0.1587420907939207,player data,,,0.6735978137910814
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,"Aspinall, Nathan",,-380,0.7510276079447703,-0.0513335478592376,player data,,,0.7463903914642214
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,tie,,700,0.0999711988651971,-0.2002304090784231,player data,,,0.1026168149719443
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,"van Schie, Jimmy",,450,0.149001193190032,-0.180493437454824,player data,,,0.1509927935638338
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"van Schie, Jimmy 180s",over,3.5,120,0.324886858927827,-0.2852489103587805,player data,,,0.3080432757884355
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"van Schie, Jimmy 180s",under,3.5,-160,0.675113141072173,0.0970588542422812,player data,,,0.6919567242115645
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"Aspinall, Nathan 180s",over,5.5,-125,0.4467130112064045,-0.1959165798284718,player data,,,0.4240913413470963
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"Aspinall, Nathan 180s",under,5.5,-105,0.5532869887935955,0.0802269781208293,player data,,,0.5759086586529036
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First 180,"Aspinall, Nathan",,-205,0.6542354985123173,-0.0266252339206986,player data,,,0.6541210584898116
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First 180,"van Schie, Jimmy",,150,0.3457645014876827,-0.1355887462807933,player data,,,0.3458789415101884
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set 180s,over,2.5,110,0.3680475207912948,-0.2271002063382808,player data,,,0.3518839714823329
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set 180s,under,2.5,-145,0.6319524792087052,0.0677817752147089,player data,,,0.648116028517667
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Highest checkout in match,over,125.5,-120,0.4643974807620504,-0.1486046186029075,rough,,,0.4643974807620504
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Highest checkout in match,under,125.5,-115,0.5356025192379497,0.0013438403144274,rough,,,0.5356025192379497
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,170 checkout in match,yes,,1000,0.0560602089207425,-0.3833377018718324,rough,,,0.0560602089207425
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,170 checkout in match,no,,-2000,0.9439397910792576,-0.0088632193667795,rough,,,0.9439397910792576
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg checkout,over,40.5,-120,0.4761388304378857,-0.1270788108638761,rough,,,0.4761388304378857
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg checkout,under,40.5,-120,0.5238611695621143,-0.0395878558027904,rough,,,0.5238611695621143
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 100+ checkouts,over,1.5,-190,0.5355686402704865,-0.182553128008205,rough,,,0.5355686402704865
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 100+ checkouts,under,1.5,135,0.4644313597295135,0.0914136953643569,rough,,,0.4644313597295135
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set winner,"Aspinall, Nathan",,-270,0.7167565390115983,-0.0177780761692912,model,,,0.7167565390115983
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set winner,"van Schie, Jimmy",,200,0.2832434609884017,-0.1502696170347949,model,,,0.2832434609884017
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-0",,200,0.2319300831151348,-0.3042097506545955,model,,,0.2319300831151348
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-1",,250,0.2744696829789475,-0.0393561095736836,model,,,0.2744696829789475
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-2",,350,0.2103567729175158,-0.0533945218711788,model,,,0.2103567729175158
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-0",,900,0.0514594643186522,-0.4854053568134779,model,,,0.0514594643186522
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-1",,700,0.0991816452272005,-0.206546838182396,model,,,0.0991816452272005
-2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-2",,600,0.132602351442549,-0.0717835399021569,model,,,0.132602351442549
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-0",,150,0.4130285581561807,0.0325713953904518,model,,,0.4130285581561807
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-1",,200,0.2932965176180821,-0.1201104471457537,model,,,0.2932965176180821
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-2",,400,0.1534475374946341,-0.2327623125268294,model,,,0.1534475374946341
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-0",,1300,0.0251211503793564,-0.6483038946890104,model,,,0.0251211503793564
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-1",,1000,0.0491210881122129,-0.4596680307656581,model,,,0.0491210881122129
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-2",,800,0.0659851482395337,-0.4061336658441966,model,,,0.0659851482395337
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 180s,over,7.5,-115,0.4199006327656208,-0.2149683822207959,player data,,,0.3949899091886627
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 180s,under,7.5,-110,0.5800993672343793,0.1074624283565421,player data,,,0.6050100908113373
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,single 20,,-120,0.57675,0.0573749999999999,rough,,,0.57675
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,treble 20,,175,0.31915,-0.1223374999999999,rough,,,0.31915
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,any other,,400,0.1040999999999999,-0.4795000000000005,rough,,,0.1040999999999999
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Nine-dart finish,yes,,3000,0.0083707707578448,-0.7405061065068113,rough,,,0.0081279554704657
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Nine-dart finish,no,,-10000,0.9916292292421552,0.0015455215345767,rough,,,0.9918720445295344
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg 180,yes,,130,0.3002394301393095,-0.3094493106795882,player data,,,0.2929249675497971
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg 180,no,,-175,0.6997605698606906,0.0996237526382279,player data,,,0.7070750324502029
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,"Woodhouse, Luke",,-210,0.679147942868078,0.0025517251862103,player data,,,0.6747558183850023
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,tie,,600,0.1246458005410275,-0.1274793962128074,player data,,,0.127448976744321
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,"Robb, Ben",,250,0.1962062565908945,-0.3132781019318692,player data,,,0.1977952048706767
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Robb, Ben 180s",over,3.5,120,0.2853213350291699,-0.3722930629358262,player data,,,0.2697066971169968
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Robb, Ben 180s",under,3.5,-160,0.7146786649708301,0.1613528305775988,player data,,,0.7302933028830032
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Woodhouse, Luke 180s",over,4.5,100,0.4531730884535803,-0.0936538230928394,player data,,,0.4320015491968129
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Woodhouse, Luke 180s",under,4.5,-130,0.5468269115464197,-0.0325370026486421,player data,,,0.5679984508031871
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First 180,"Woodhouse, Luke",,-160,0.6254673380337998,0.0163844243049247,player data,,,0.6253849952531381
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First 180,"Robb, Ben",,120,0.3745326619662001,-0.1760281436743597,player data,,,0.3746150047468619
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set 180s,over,1.5,-185,0.5541279245271794,-0.1463434676202911,player data,,,0.5389516176090947
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set 180s,under,1.5,135,0.4458720754728206,0.0477993773611284,player data,,,0.4610483823909053
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Highest checkout in match,over,121.5,-115,0.5064027019879911,-0.0532471223702776,rough,,,0.5064027019879911
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Highest checkout in match,under,121.5,-120,0.4935972980120089,-0.0950716203113168,rough,,,0.4935972980120089
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,170 checkout in match,yes,,1400,0.0478535070489221,-0.2821973942661685,rough,,,0.0478535070489221
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,170 checkout in match,no,,-3500,0.952146492951078,-0.0206493215360342,rough,,,0.952146492951078
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg checkout,over,40.5,-115,0.475679933088638,-0.1106853424864594,rough,,,0.475679933088638
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg checkout,under,40.5,-125,0.524320066911362,-0.0562238795595483,rough,,,0.524320066911362
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 100+ checkouts,over,1.5,-125,0.4994491495294638,-0.1009915308469652,rough,,,0.4994491495294638
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 100+ checkouts,under,1.5,-110,0.5005508504705363,-0.0444029218289762,rough,,,0.5005508504705363
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set winner,"Woodhouse, Luke",,-280,0.7346496088060569,-0.0029755309060656,model,,,0.7346496088060569
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set winner,"Robb, Ben",,205,0.2653503911939431,-0.1906813068584736,model,,,0.2653503911939431
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-0",,225,0.2459041939951457,-0.2008113695157765,model,,,0.2459041939951457
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-1",,250,0.2808384964362397,-0.017065262473161,model,,,0.2808384964362397
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-2",,350,0.2079069183746714,-0.0644188673139787,model,,,0.2079069183746714
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-0",,800,0.0474017204236191,-0.573384516187428,model,,,0.0474017204236191
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-1",,700,0.0924761710202886,-0.2601906318376912,model,,,0.0924761710202886
-2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-2",,600,0.1254724997500353,-0.1216925017497528,model,,,0.1254724997500353
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-0",,170,0.2627391142464131,-0.29060439153468454,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-1",,220,0.2618826029496865,-0.16197567056100315,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-2",,400,0.1861297249576968,-0.06935137521151602,model,,,
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-0",,150,0.3842734357277438,-0.0393164106806405,model,lost,-1.0,0.3842734357277438
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-1",,200,0.292742425593519,-0.1217727232194429,model,won,2.0,0.292742425593519
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"Aspinall, Nathan 3-2",,450,0.162320402519974,-0.1072377861401429,model,lost,-1.0,0.162320402519974
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-0",,1300,0.0294762753090637,-0.5873321456731082,model,lost,-1.0,0.0294762753090637
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-1",,1000,0.0565946727799704,-0.3774585994203255,model,lost,-1.0,0.0565946727799704
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Correct score (sets),"van Schie, Jimmy 3-2",,900,0.0745927880697286,-0.254072119302714,model,lost,-1.0,0.0745927880697286
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 180s,over,8.5,-130,0.4390974995581134,-0.2231351930894917,player data,won,0.7692307692307693,0.412841986369604
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 180s,under,8.5,100,0.5609025004418866,0.1218050008837732,player data,lost,-1.0,0.587158013630396
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,single 20,,-120,0.55625,0.0197916666666668,rough,won,0.8333333333333334,0.55625
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,treble 20,,150,0.35785,-0.105375,rough,lost,-1.0,0.35785
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First dart of match,any other,,400,0.0858999999999999,-0.5705000000000006,rough,lost,-1.0,0.0858999999999999
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Nine-dart finish,yes,,2500,0.0096862808719117,-0.7481566973302958,rough,lost,-1.0,0.0094054871883496
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Nine-dart finish,no,,-10000,0.9903137191280884,0.0002168563193691,rough,won,0.01,0.9905945128116505
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg 180,yes,,100,0.3343396499694497,-0.3313207000611006,player data,lost,-1.0,0.3264021862089186
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg 180,no,,-135,0.6656603500305502,0.1587420907939207,player data,won,0.7407407407407407,0.6735978137910814
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,"Aspinall, Nathan",,-380,0.7510276079447703,-0.0513335478592376,player data,won,0.2631578947368421,0.7463903914642214
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,tie,,700,0.0999711988651971,-0.2002304090784231,player data,lost,-1.0,0.1026168149719443
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Most 180s,"van Schie, Jimmy",,450,0.149001193190032,-0.180493437454824,player data,lost,-1.0,0.1509927935638338
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"van Schie, Jimmy 180s",over,3.5,120,0.324886858927827,-0.2852489103587805,player data,lost,-1.0,0.3080432757884355
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"van Schie, Jimmy 180s",under,3.5,-160,0.675113141072173,0.0970588542422812,player data,won,0.625,0.6919567242115645
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"Aspinall, Nathan 180s",over,5.5,-125,0.4467130112064045,-0.1959165798284718,player data,won,0.8,0.4240913413470963
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,"Aspinall, Nathan 180s",under,5.5,-105,0.5532869887935955,0.0802269781208293,player data,lost,-1.0,0.5759086586529036
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First 180,"Aspinall, Nathan",,-205,0.6542354985123173,-0.0266252339206986,player data,lost,-1.0,0.6541210584898116
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First 180,"van Schie, Jimmy",,150,0.3457645014876827,-0.1355887462807933,player data,won,1.5,0.3458789415101884
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set 180s,over,2.5,110,0.3680475207912948,-0.2271002063382808,player data,won,1.1,0.3518839714823329
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set 180s,under,2.5,-145,0.6319524792087052,0.0677817752147089,player data,lost,-1.0,0.648116028517667
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Highest checkout in match,over,125.5,-120,0.4643974807620504,-0.1486046186029075,rough,won,0.8333333333333334,0.4643974807620504
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Highest checkout in match,under,125.5,-115,0.5356025192379497,0.0013438403144274,rough,lost,-1.0,0.5356025192379497
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,170 checkout in match,yes,,1000,0.0560602089207425,-0.3833377018718324,rough,lost,-1.0,0.0560602089207425
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,170 checkout in match,no,,-2000,0.9439397910792576,-0.0088632193667795,rough,won,0.05,0.9439397910792576
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg checkout,over,40.5,-120,0.4761388304378857,-0.1270788108638761,rough,lost,-1.0,0.4761388304378857
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First leg checkout,under,40.5,-120,0.5238611695621143,-0.0395878558027904,rough,won,0.8333333333333334,0.5238611695621143
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 100+ checkouts,over,1.5,-190,0.5355686402704865,-0.182553128008205,rough,won,0.5263157894736842,0.5355686402704865
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,Total 100+ checkouts,under,1.5,135,0.4644313597295135,0.0914136953643569,rough,lost,-1.0,0.4644313597295135
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set winner,"Aspinall, Nathan",,-270,0.7167565390115983,-0.0177780761692912,model,lost,-1.0,0.7167565390115983
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set winner,"van Schie, Jimmy",,200,0.2832434609884017,-0.1502696170347949,model,won,2.0,0.2832434609884017
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-0",,200,0.2319300831151348,-0.3042097506545955,model,lost,-1.0,0.2319300831151348
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-1",,250,0.2744696829789475,-0.0393561095736836,model,lost,-1.0,0.2744696829789475
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"Aspinall, Nathan 3-2",,350,0.2103567729175158,-0.0533945218711788,model,lost,-1.0,0.2103567729175158
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-0",,900,0.0514594643186522,-0.4854053568134779,model,lost,-1.0,0.0514594643186522
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-1",,700,0.0991816452272005,-0.206546838182396,model,won,7.0,0.0991816452272005
+2026-12-19T20:02Z,id1900061677222374,"Aspinall, Nathan","van Schie, Jimmy",draftkings,First set correct score (legs),"van Schie, Jimmy 3-2",,600,0.132602351442549,-0.0717835399021569,model,lost,-1.0,0.132602351442549
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-0",,150,0.4130285581561807,0.0325713953904518,model,lost,-1.0,0.4130285581561807
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-1",,200,0.2932965176180821,-0.1201104471457537,model,won,2.0,0.2932965176180821
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Woodhouse, Luke 3-2",,400,0.1534475374946341,-0.2327623125268294,model,lost,-1.0,0.1534475374946341
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-0",,1300,0.0251211503793564,-0.6483038946890104,model,lost,-1.0,0.0251211503793564
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-1",,1000,0.0491210881122129,-0.4596680307656581,model,lost,-1.0,0.0491210881122129
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Correct score (sets),"Robb, Ben 3-2",,800,0.0659851482395337,-0.4061336658441966,model,lost,-1.0,0.0659851482395337
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 180s,over,7.5,-115,0.4199006327656208,-0.2149683822207959,player data,won,0.8695652173913043,0.3949899091886627
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 180s,under,7.5,-110,0.5800993672343793,0.1074624283565421,player data,lost,-1.0,0.6050100908113373
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,single 20,,-120,0.57675,0.0573749999999999,rough,lost,-1.0,0.57675
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,treble 20,,175,0.31915,-0.1223374999999999,rough,won,1.75,0.31915
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First dart of match,any other,,400,0.1040999999999999,-0.4795000000000005,rough,lost,-1.0,0.1040999999999999
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Nine-dart finish,yes,,3000,0.0083707707578448,-0.7405061065068113,rough,lost,-1.0,0.0081279554704657
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Nine-dart finish,no,,-10000,0.9916292292421552,0.0015455215345767,rough,won,0.01,0.9918720445295344
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg 180,yes,,130,0.3002394301393095,-0.3094493106795882,player data,won,1.3,0.2929249675497971
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg 180,no,,-175,0.6997605698606906,0.0996237526382279,player data,lost,-1.0,0.7070750324502029
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,"Woodhouse, Luke",,-210,0.679147942868078,0.0025517251862103,player data,won,0.4761904761904761,0.6747558183850023
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,tie,,600,0.1246458005410275,-0.1274793962128074,player data,lost,-1.0,0.127448976744321
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Most 180s,"Robb, Ben",,250,0.1962062565908945,-0.3132781019318692,player data,lost,-1.0,0.1977952048706767
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Robb, Ben 180s",over,3.5,120,0.2853213350291699,-0.3722930629358262,player data,lost,-1.0,0.2697066971169968
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Robb, Ben 180s",under,3.5,-160,0.7146786649708301,0.1613528305775988,player data,won,0.625,0.7302933028830032
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Woodhouse, Luke 180s",over,4.5,100,0.4531730884535803,-0.0936538230928394,player data,won,1.0,0.4320015491968129
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,"Woodhouse, Luke 180s",under,4.5,-130,0.5468269115464197,-0.0325370026486421,player data,lost,-1.0,0.5679984508031871
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First 180,"Woodhouse, Luke",,-160,0.6254673380337998,0.0163844243049247,player data,won,0.625,0.6253849952531381
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First 180,"Robb, Ben",,120,0.3745326619662001,-0.1760281436743597,player data,lost,-1.0,0.3746150047468619
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set 180s,over,1.5,-185,0.5541279245271794,-0.1463434676202911,player data,won,0.5405405405405406,0.5389516176090947
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set 180s,under,1.5,135,0.4458720754728206,0.0477993773611284,player data,lost,-1.0,0.4610483823909053
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Highest checkout in match,over,121.5,-115,0.5064027019879911,-0.0532471223702776,rough,lost,-1.0,0.5064027019879911
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Highest checkout in match,under,121.5,-120,0.4935972980120089,-0.0950716203113168,rough,won,0.8333333333333334,0.4935972980120089
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,170 checkout in match,yes,,1400,0.0478535070489221,-0.2821973942661685,rough,lost,-1.0,0.0478535070489221
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,170 checkout in match,no,,-3500,0.952146492951078,-0.0206493215360342,rough,won,0.0285714285714285,0.952146492951078
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg checkout,over,40.5,-115,0.475679933088638,-0.1106853424864594,rough,lost,-1.0,0.475679933088638
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First leg checkout,under,40.5,-125,0.524320066911362,-0.0562238795595483,rough,won,0.8,0.524320066911362
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 100+ checkouts,over,1.5,-125,0.4994491495294638,-0.1009915308469652,rough,won,0.8,0.4994491495294638
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,Total 100+ checkouts,under,1.5,-110,0.5005508504705363,-0.0444029218289762,rough,lost,-1.0,0.5005508504705363
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set winner,"Woodhouse, Luke",,-280,0.7346496088060569,-0.0029755309060656,model,won,0.3571428571428571,0.7346496088060569
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set winner,"Robb, Ben",,205,0.2653503911939431,-0.1906813068584736,model,lost,-1.0,0.2653503911939431
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-0",,225,0.2459041939951457,-0.2008113695157765,model,lost,-1.0,0.2459041939951457
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-1",,250,0.2808384964362397,-0.017065262473161,model,lost,-1.0,0.2808384964362397
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Woodhouse, Luke 3-2",,350,0.2079069183746714,-0.0644188673139787,model,won,3.5,0.2079069183746714
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-0",,800,0.0474017204236191,-0.573384516187428,model,lost,-1.0,0.0474017204236191
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-1",,700,0.0924761710202886,-0.2601906318376912,model,lost,-1.0,0.0924761710202886
+2026-12-19T20:02Z,id1900061677222464,"Woodhouse, Luke","Robb, Ben",draftkings,First set correct score (legs),"Robb, Ben 3-2",,600,0.1254724997500353,-0.1216925017497528,model,lost,-1.0,0.1254724997500353
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-0",,170,0.2627391142464131,-0.2906043915346845,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-1",,220,0.2618826029496865,-0.1619756705610031,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Doets, Kevin 3-2",,400,0.1861297249576968,-0.069351375211516,model,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Scutt, Connor 3-0",,1200,0.0630968753606862,-0.1797406203110794,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Scutt, Connor 3-1",,800,0.1052248314748874,-0.052976516726013445,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Scutt, Connor 3-2",,750,0.1209268510106296,0.027878233590351575,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 180s,over,9.5,-165,0.5006127483509335,-0.19598558598183413,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 180s,under,9.5,125,0.4993872516490665,0.12362131621039962,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First dart of match,single 20,,-120,0.57715,0.05810833333333343,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First dart of match,treble 20,,150,0.3329,-0.16775000000000007,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Scutt, Connor 3-1",,800,0.1052248314748874,-0.0529765167260134,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Correct score (sets),"Scutt, Connor 3-2",,750,0.1209268510106296,0.0278782335903515,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 180s,over,9.5,-165,0.5006127483509335,-0.1959855859818341,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 180s,under,9.5,125,0.4993872516490665,0.1236213162103996,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First dart of match,single 20,,-120,0.57715,0.0581083333333334,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First dart of match,treble 20,,150,0.3329,-0.16775,rough,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First dart of match,any other,,500,0.0899499999999999,-0.4603000000000006,rough,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Nine-dart finish,yes,,1800,0.0114854809242538,-0.7817758624391778,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Nine-dart finish,no,,-20000,0.9885145190757462,-0.006542908328875163,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Nine-dart finish,no,,-20000,0.9885145190757462,-0.0065429083288751,rough,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg 180,yes,,-115,0.3670384420711454,-0.3137976952582935,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg 180,no,,-115,0.6329615579288546,0.18336291264959748,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg 180,no,,-115,0.6329615579288546,0.1833629126495974,player data,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Most 180s,"Doets, Kevin",,-190,0.5435545269507106,-0.1703641430752313,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Most 180s,tie,,650,0.122435187078209,-0.08173609691343253,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Most 180s,"Scutt, Connor",,215,0.3340102859710813,0.05213240080890613,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Scutt, Connor 180s",over,4.5,100,0.4524333755265389,-0.09513324894692221,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Scutt, Connor 180s",under,4.5,-130,0.5475666244734612,-0.03122827977772258,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Most 180s,tie,,650,0.122435187078209,-0.0817360969134325,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Most 180s,"Scutt, Connor",,215,0.3340102859710813,0.0521324008089061,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Scutt, Connor 180s",over,4.5,100,0.4524333755265389,-0.0951332489469222,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Scutt, Connor 180s",under,4.5,-130,0.5475666244734612,-0.0312282797777225,player data,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Doets, Kevin 180s",over,5.5,-140,0.4395888893142861,-0.2464190468897952,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Doets, Kevin 180s",under,5.5,105,0.5604111106857139,0.14884277690571346,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First 180,"Doets, Kevin",,-170,0.5434945996981647,-0.13680269459703243,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First 180,"Scutt, Connor",,125,0.4565054003018353,0.027137150679129363,player data,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Highest checkout in match,over,123.5,-115,0.5088857178474238,-0.04860496228525135,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Highest checkout in match,under,123.5,-115,0.49111428215257624,-0.08182982032344444,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,"Doets, Kevin 180s",under,5.5,105,0.5604111106857139,0.1488427769057134,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First 180,"Doets, Kevin",,-170,0.5434945996981647,-0.1368026945970324,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First 180,"Scutt, Connor",,125,0.4565054003018353,0.0271371506791293,player data,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Highest checkout in match,over,123.5,-115,0.5088857178474238,-0.0486049622852513,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Highest checkout in match,under,123.5,-115,0.4911142821525762,-0.0818298203234444,rough,,,
 2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,170 checkout in match,yes,,700,0.055261130204728,-0.557910958362176,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,170 checkout in match,no,,-1100,0.944738869795272,0.030624221594842016,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg checkout,over,40.5,-120,0.4759854168194146,-0.12736006916440656,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg checkout,under,40.5,-120,0.5240145831805854,-0.039306597502260066,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 100+ checkouts,over,1.5,-140,0.5543831125291961,-0.049628949949949375,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 100+ checkouts,under,1.5,100,0.44561688747080386,-0.10876622505839229,rough,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set winner,"Doets, Kevin",,-250,0.6259307480219967,-0.12369695276920478,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set winner,"Scutt, Connor",,185,0.3740692519780033,0.06609736813730938,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-0",,260,0.1771759267094061,-0.36216666384613805,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-1",,270,0.2384705816839746,-0.11765884776929403,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-2",,350,0.2102842396286158,-0.05372092167122888,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-0",,750,0.0764142941004503,-0.35047850014617254,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-1",,650,0.1351113803907644,0.013335352930732958,model,,,
-2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-2",,550,0.1625435774867886,0.05653325366412587,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,170 checkout in match,no,,-1100,0.944738869795272,0.030624221594842,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg checkout,over,40.5,-120,0.4759854168194146,-0.1273600691644065,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First leg checkout,under,40.5,-120,0.5240145831805854,-0.03930659750226,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 100+ checkouts,over,1.5,-140,0.5543831125291961,-0.0496289499499493,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,Total 100+ checkouts,under,1.5,100,0.4456168874708038,-0.1087662250583922,rough,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set winner,"Doets, Kevin",,-250,0.6259307480219967,-0.1236969527692047,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set winner,"Scutt, Connor",,185,0.3740692519780033,0.0660973681373093,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-0",,260,0.1771759267094061,-0.362166663846138,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-1",,270,0.2384705816839746,-0.117658847769294,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Doets, Kevin 3-2",,350,0.2102842396286158,-0.0537209216712288,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-0",,750,0.0764142941004503,-0.3504785001461725,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-1",,650,0.1351113803907644,0.0133353529307329,model,,,
+2026-12-20T17:15Z,id1900061677222300,"Doets, Kevin","Scutt, Connor",draftkings,First set correct score (legs),"Scutt, Connor 3-2",,550,0.1625435774867886,0.0565332536641258,model,,,

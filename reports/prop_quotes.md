@@ -128,90 +128,90 @@
 | 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | single 20               | -120   |          |        |             | won      |
 | 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | treble 20               | +175   |          |        |             | lost     |
 | 2026-12-19T12:35Z | Ratajski v Long      | draftkings | First dart of match            | any other               | +450   |          |        |             | lost     |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-0    | +150   | 38.4%    | -3.9%  | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-1    | +200   | 29.3%    | -12.2% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-2    | +450   | 16.2%    | -10.7% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-0    | +1300  | 2.9%     | -58.7% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-1    | +1000  | 5.7%     | -37.7% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-2    | +900   | 7.5%     | -25.4% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | over 8.5                | -130   | 43.9%    | -22.3% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | under 8.5               | +100   | 56.1%    | +12.2% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | single 20               | -120   | 55.6%    | +2.0%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | treble 20               | +150   | 35.8%    | -10.5% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | any other               | +400   | 8.6%     | -57.1% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | yes                     | +2500  | 1.0%     | -74.8% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | no                      | -10000 | 99.0%    | +0.0%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | yes                     | +100   | 33.4%    | -33.1% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | no                      | -135   | 66.6%    | +15.9% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | Aspinall, Nathan        | -380   | 75.1%    | -5.1%  | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | tie                     | +700   | 10.0%    | -20.0% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | van Schie, Jimmy        | +450   | 14.9%    | -18.0% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | over 3.5                | +120   | 32.5%    | -28.5% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | under 3.5               | -160   | 67.5%    | +9.7%  | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | over 5.5                | -125   | 44.7%    | -19.6% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | under 5.5               | -105   | 55.3%    | +8.0%  | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | Aspinall, Nathan        | -205   | 65.4%    | -2.7%  | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | van Schie, Jimmy        | +150   | 34.6%    | -13.6% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | over 2.5                | +110   | 36.8%    | -22.7% | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | under 2.5               | -145   | 63.2%    | +6.8%  | player data |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | over 125.5              | -120   | 46.4%    | -14.9% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | under 125.5             | -115   | 53.6%    | +0.1%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | yes                     | +1000  | 5.6%     | -38.3% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | no                      | -2000  | 94.4%    | -0.9%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | over 40.5               | -120   | 47.6%    | -12.7% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | under 40.5              | -120   | 52.4%    | -4.0%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | over 1.5                | -190   | 53.6%    | -18.3% | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | under 1.5               | +135   | 46.4%    | +9.1%  | rough       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | Aspinall, Nathan        | -270   | 71.7%    | -1.8%  | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | van Schie, Jimmy        | +200   | 28.3%    | -15.0% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-0    | +200   | 23.2%    | -30.4% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-1    | +250   | 27.4%    | -3.9%  | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-2    | +350   | 21.0%    | -5.3%  | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-0    | +900   | 5.1%     | -48.5% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-1    | +700   | 9.9%     | -20.7% | model       |          |
-| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-2    | +600   | 13.3%    | -7.2%  | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-0     | +150   | 41.3%    | +3.3%  | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-1     | +200   | 29.3%    | -12.0% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-2     | +400   | 15.3%    | -23.3% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-0           | +1300  | 2.5%     | -64.8% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-1           | +1000  | 4.9%     | -46.0% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-2           | +800   | 6.6%     | -40.6% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | over 7.5                | -115   | 42.0%    | -21.5% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | under 7.5               | -110   | 58.0%    | +10.7% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | single 20               | -120   | 57.7%    | +5.7%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | treble 20               | +175   | 31.9%    | -12.2% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | any other               | +400   | 10.4%    | -48.0% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | yes                     | +3000  | 0.8%     | -74.1% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | no                      | -10000 | 99.2%    | +0.2%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | yes                     | +130   | 30.0%    | -30.9% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | no                      | -175   | 70.0%    | +10.0% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Woodhouse, Luke         | -210   | 67.9%    | +0.3%  | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | tie                     | +600   | 12.5%    | -12.7% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Robb, Ben               | +250   | 19.6%    | -31.3% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | over 3.5                | +120   | 28.5%    | -37.2% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | under 3.5               | -160   | 71.5%    | +16.1% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | over 4.5                | +100   | 45.3%    | -9.4%  | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | under 4.5               | -130   | 54.7%    | -3.3%  | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Woodhouse, Luke         | -160   | 62.5%    | +1.6%  | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Robb, Ben               | +120   | 37.5%    | -17.6% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | over 1.5                | -185   | 55.4%    | -14.6% | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | under 1.5               | +135   | 44.6%    | +4.8%  | player data |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | over 121.5              | -115   | 50.6%    | -5.3%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | under 121.5             | -120   | 49.4%    | -9.5%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | yes                     | +1400  | 4.8%     | -28.2% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | no                      | -3500  | 95.2%    | -2.1%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | over 40.5               | -115   | 47.6%    | -11.1% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | under 40.5              | -125   | 52.4%    | -5.6%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | over 1.5                | -125   | 49.9%    | -10.1% | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | under 1.5               | -110   | 50.1%    | -4.4%  | rough       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Woodhouse, Luke         | -280   | 73.5%    | -0.3%  | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Robb, Ben               | +205   | 26.5%    | -19.1% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-0     | +225   | 24.6%    | -20.1% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-1     | +250   | 28.1%    | -1.7%  | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-2     | +350   | 20.8%    | -6.4%  | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-0           | +800   | 4.7%     | -57.3% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-1           | +700   | 9.2%     | -26.0% | model       |          |
-| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-2           | +600   | 12.5%    | -12.2% | model       |          |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-0    | +150   | 38.4%    | -3.9%  | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-1    | +200   | 29.3%    | -12.2% | model       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | Aspinall, Nathan 3-2    | +450   | 16.2%    | -10.7% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-0    | +1300  | 2.9%     | -58.7% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-1    | +1000  | 5.7%     | -37.7% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Correct score (sets)           | van Schie, Jimmy 3-2    | +900   | 7.5%     | -25.4% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | over 8.5                | -130   | 43.9%    | -22.3% | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 180s                     | under 8.5               | +100   | 56.1%    | +12.2% | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | single 20               | -120   | 55.6%    | +2.0%  | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | treble 20               | +150   | 35.8%    | -10.5% | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First dart of match            | any other               | +400   | 8.6%     | -57.1% | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | yes                     | +2500  | 1.0%     | -74.8% | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Nine-dart finish               | no                      | -10000 | 99.0%    | +0.0%  | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | yes                     | +100   | 33.4%    | -33.1% | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg 180                  | no                      | -135   | 66.6%    | +15.9% | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | Aspinall, Nathan        | -380   | 75.1%    | -5.1%  | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | tie                     | +700   | 10.0%    | -20.0% | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Most 180s                      | van Schie, Jimmy        | +450   | 14.9%    | -18.0% | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | over 3.5                | +120   | 32.5%    | -28.5% | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | van Schie, Jimmy 180s          | under 3.5               | -160   | 67.5%    | +9.7%  | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | over 5.5                | -125   | 44.7%    | -19.6% | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Aspinall, Nathan 180s          | under 5.5               | -105   | 55.3%    | +8.0%  | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | Aspinall, Nathan        | -205   | 65.4%    | -2.7%  | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First 180                      | van Schie, Jimmy        | +150   | 34.6%    | -13.6% | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | over 2.5                | +110   | 36.8%    | -22.7% | player data | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set 180s                 | under 2.5               | -145   | 63.2%    | +6.8%  | player data | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | over 125.5              | -120   | 46.4%    | -14.9% | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Highest checkout in match      | under 125.5             | -115   | 53.6%    | +0.1%  | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | yes                     | +1000  | 5.6%     | -38.3% | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | 170 checkout in match          | no                      | -2000  | 94.4%    | -0.9%  | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | over 40.5               | -120   | 47.6%    | -12.7% | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First leg checkout             | under 40.5              | -120   | 52.4%    | -4.0%  | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | over 1.5                | -190   | 53.6%    | -18.3% | rough       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | Total 100+ checkouts           | under 1.5               | +135   | 46.4%    | +9.1%  | rough       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | Aspinall, Nathan        | -270   | 71.7%    | -1.8%  | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set winner               | van Schie, Jimmy        | +200   | 28.3%    | -15.0% | model       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-0    | +200   | 23.2%    | -30.4% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-1    | +250   | 27.4%    | -3.9%  | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | Aspinall, Nathan 3-2    | +350   | 21.0%    | -5.3%  | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-0    | +900   | 5.1%     | -48.5% | model       | lost     |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-1    | +700   | 9.9%     | -20.7% | model       | won      |
+| 2026-12-19T20:02Z | Aspinall v van Schie | draftkings | First set correct score (legs) | van Schie, Jimmy 3-2    | +600   | 13.3%    | -7.2%  | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-0     | +150   | 41.3%    | +3.3%  | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-1     | +200   | 29.3%    | -12.0% | model       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Woodhouse, Luke 3-2     | +400   | 15.3%    | -23.3% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-0           | +1300  | 2.5%     | -64.8% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-1           | +1000  | 4.9%     | -46.0% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Correct score (sets)           | Robb, Ben 3-2           | +800   | 6.6%     | -40.6% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | over 7.5                | -115   | 42.0%    | -21.5% | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 180s                     | under 7.5               | -110   | 58.0%    | +10.7% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | single 20               | -120   | 57.7%    | +5.7%  | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | treble 20               | +175   | 31.9%    | -12.2% | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First dart of match            | any other               | +400   | 10.4%    | -48.0% | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | yes                     | +3000  | 0.8%     | -74.1% | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Nine-dart finish               | no                      | -10000 | 99.2%    | +0.2%  | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | yes                     | +130   | 30.0%    | -30.9% | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg 180                  | no                      | -175   | 70.0%    | +10.0% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Woodhouse, Luke         | -210   | 67.9%    | +0.3%  | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | tie                     | +600   | 12.5%    | -12.7% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Most 180s                      | Robb, Ben               | +250   | 19.6%    | -31.3% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | over 3.5                | +120   | 28.5%    | -37.2% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Robb, Ben 180s                 | under 3.5               | -160   | 71.5%    | +16.1% | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | over 4.5                | +100   | 45.3%    | -9.4%  | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Woodhouse, Luke 180s           | under 4.5               | -130   | 54.7%    | -3.3%  | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Woodhouse, Luke         | -160   | 62.5%    | +1.6%  | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First 180                      | Robb, Ben               | +120   | 37.5%    | -17.6% | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | over 1.5                | -185   | 55.4%    | -14.6% | player data | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set 180s                 | under 1.5               | +135   | 44.6%    | +4.8%  | player data | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | over 121.5              | -115   | 50.6%    | -5.3%  | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Highest checkout in match      | under 121.5             | -120   | 49.4%    | -9.5%  | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | yes                     | +1400  | 4.8%     | -28.2% | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | 170 checkout in match          | no                      | -3500  | 95.2%    | -2.1%  | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | over 40.5               | -115   | 47.6%    | -11.1% | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First leg checkout             | under 40.5              | -125   | 52.4%    | -5.6%  | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | over 1.5                | -125   | 49.9%    | -10.1% | rough       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | Total 100+ checkouts           | under 1.5               | -110   | 50.1%    | -4.4%  | rough       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Woodhouse, Luke         | -280   | 73.5%    | -0.3%  | model       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set winner               | Robb, Ben               | +205   | 26.5%    | -19.1% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-0     | +225   | 24.6%    | -20.1% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-1     | +250   | 28.1%    | -1.7%  | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Woodhouse, Luke 3-2     | +350   | 20.8%    | -6.4%  | model       | won      |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-0           | +800   | 4.7%     | -57.3% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-1           | +700   | 9.2%     | -26.0% | model       | lost     |
+| 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-2           | +600   | 12.5%    | -12.2% | model       | lost     |
 | 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-0        | +170   | 26.3%    | -29.1% | model       |          |
 | 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-1        | +220   | 26.2%    | -16.2% | model       |          |
 | 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-2        | +400   | 18.6%    | -6.9%  | model       |          |
