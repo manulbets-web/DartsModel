@@ -4387,5 +4387,11 @@
 "limit": 100
 },
 "status": 200
+},
+{
+"ts": "2026-12-20T23:13:37.187383+00:00",
+"path": "sport_events/sr:sport_event:77222300/timeline.json",
+"params": {},
+"status": 200
 }
 ]
