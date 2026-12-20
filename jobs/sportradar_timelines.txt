@@ -1,2 +1,10 @@
 # Sportradar sport event ids to fetch dart-by-dart timelines for (one request each).
 # Only matches from about July 2026 on have darts; older ones come back empty.
+sr:sport_event:77222284
+sr:sport_event:77222388
+sr:sport_event:77222374
+sr:sport_event:77222464
+sr:sport_event:77222298
+sr:sport_event:77222248
+sr:sport_event:77222296
+sr:sport_event:77222288
