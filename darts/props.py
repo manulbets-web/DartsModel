@@ -23,7 +23,7 @@ import pathlib
 from dataclasses import dataclass, field
 
 import numpy as np
-from scipy.stats import binom, nbinom
+from scipy.stats import binom, nbinom, norm
 
 from . import nightly as N
 from .leg_model import LegParams, expected_visits, hold_break
@@ -56,6 +56,12 @@ def leg_tilt(p_leg: float, usual: float) -> float:
 # Tested and not used: a boost for big underdogs.  Players given under 20% threw 1.29 of their expected 180s, but
 # the excess sits in a few high-count matches; boosting their rate by 25% made overs land only 43% of the time against
 # 50% predicted in those matches and worsened most-180s log loss (0.9655 against 0.9612).
+# Looked at again on 20 Dec 2026, when four books all had a 13% underdog's 180s about 0.7 above the model.  In the 68
+# matches with an 80%+ favourite the underdog threw 209 against 167 expected and beat the model's own line 60% of the
+# time, while the favourite (298 against 291) and the match total's median were right.  Raising the underdog by 10 to 18%
+# centred his line but sent totals under theirs (over 43-46% against 50%); moving 180s from favourite to underdog made the
+# favourite's line wrong (over 65%) and most-180s log loss worse.  So still unused: the shape is off in these matches
+# (too many low counts, too few very high ones), and 68 matches cannot say how.  Treat an underdog-180 under as untested.
 STAGE_180 = 1.03
 
 
@@ -161,6 +167,9 @@ def _lines_around(pmf: np.ndarray, n: int = 3) -> list[float]:
     k = int(np.argmin(np.abs(cdf - 0.5)))          # line k + 0.5: under = cdf[k]
     lo = max(k - n // 2, 0)
     return [i + 0.5 for i in range(lo, lo + n)]
+
+
+AVG_SLOPE, AVG_ICPT, AVG_SD = 0.919, 7.07, 5.2      # match average against the pinned average (see price())
 
 
 def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: float, fmt: Format,
@@ -272,6 +281,12 @@ def price(p1: str, p2: str, id1: str, id2: str, a_mu: float, b_mu: float, sd: fl
         add("First dart of match", "single 20", s20, "rough"); add("First dart of match", "treble 20", t20, "rough")
         add("First dart of match", "any other", max(1 - s20 - t20, 0.0), "rough")
     add("Nine-dart finish", "yes", 1 - float(np.exp(-K9_PER_180 * (mean_a + mean_b))), "rough")
+    # Match average. Against the model's pinned average, players in 1,144 player-matches with Sportradar statistics
+    # posted 0.919 x pinned + 7.07, with a spread of 5.3 around it (5.2 at 10 to 20 legs). One spread for every format.
+    for name, mu in ((p1, a_mu), (p2, b_mu)):
+        m = AVG_SLOPE * mu + AVG_ICPT
+        for x in np.arange(np.floor(m) - 5.5, np.floor(m) + 6.5, 1.0):
+            add(f"{name} match average", "over", float(norm.sf(x, m, AVG_SD)), "rough", float(x), show=abs(x - m) <= 0.5)
     for r in rows:
         r.update({"exp_180s_p1": mean_a, "exp_180s_p2": mean_b})
     return rows

@@ -81,6 +81,17 @@ def main() -> None:
                "c100": r.home_checkouts_100s_plus + r.away_checkouts_100s_plus, "e_c100": float((f["P"] * f["L"]).sum()) * g(99.5)}
         for x in (100.5, 120.5, 140.5, 169.5):
             row[f"p_hc{x}"] = 1 - float((f["P"] * (1 - g(x)) ** f["L"]).sum()); row[f"hc{x}"] = float(hc > x)
+        # Tails and each player's own line: is the spread of the 180 counts right, not only the middle?
+        pm1, pm2 = (f["P"][:, None] * f1).sum(0), (f["P"][:, None] * f2).sum(0)
+        fav_first = f["p_pin"] >= 0.5
+        for tag, pmf, x in (("tot", tot_pmf, x1 + x2), ("fav", pm1 if fav_first else pm2, x1 if fav_first else x2),
+                            ("dog", pm2 if fav_first else pm1, x2 if fav_first else x1)):
+            c = np.cumsum(pmf)
+            klo = max(int(np.searchsorted(c, 0.15, side="right")) - 1, 0)          # a low count the model gives about 10-15%
+            khi = int(np.searchsorted(c, 0.85, side="left")) + 1                   # and a high one
+            mid = float(np.argmin(np.abs(c - 0.5))) + 0.5
+            row.update({f"p_lo_{tag}": float(c[klo]), f"lo_{tag}": float(x <= klo), f"p_hi_{tag}": float(1 - c[khi - 1]), f"hi_{tag}": float(x >= khi),
+                        f"p_over_{tag}": float(pmf[int(mid) + 1:].sum()), f"over_{tag}": float(x > mid)})
         rows.append(row)
     t = pd.DataFrame(rows)
     t.to_csv(ROOT / "reports" / "props_validation_matches.csv", index=False)
@@ -95,6 +106,19 @@ def main() -> None:
          f"- Most 180s, log loss if a favourite's rate is raised for winning more legs than usual: {t.ll_plain.mean():.4f} (not used).",
          f"- Most 180s, log loss: model {t.ll_model.mean():.4f}, books' no-vig close {t.ll_book.mean():.4f} "
          f"(difference {t.ll_model.mean() - t.ll_book.mean():+.4f}, standard error {(t.ll_model - t.ll_book).std() / np.sqrt(len(t)):.4f}; lower is better).\n",
+         "Spread of the counts, without the double-start Grand Prix. Low and high are counts the model gives roughly 10 to 15% each; "
+         "the line is the model's own even-money line.\n",
+         "| Count | low: predicted | happened | over the line: predicted | happened | high: predicted | happened |", "|---|---|---|---|---|---|---|",
+         *[f"| {nm} | {u[f'p_lo_{k}'].mean():.1%} | {u[f'lo_{k}'].mean():.1%} | {u[f'p_over_{k}'].mean():.1%} | {u[f'over_{k}'].mean():.1%} | "
+           f"{u[f'p_hi_{k}'].mean():.1%} | {u[f'hi_{k}'].mean():.1%} |"
+           for u in [t[t.event != "grandprix"]] for k, nm in (("tot", "Match total"), ("fav", "Favourite"), ("dog", "Underdog"))],
+         *[f"| Underdog, favourite at 80%+ ({len(u)} matches) | {u.p_lo_dog.mean():.1%} | {u.lo_dog.mean():.1%} | {u.p_over_dog.mean():.1%} | "
+           f"{u.over_dog.mean():.1%} | {u.p_hi_dog.mean():.1%} | {u.hi_dog.mean():.1%} |" for u in [t[(t.event != "grandprix") & (t.fav >= 0.8)]]],
+         *[f"| Favourite at 80%+ ({len(u)} matches) | {u.p_lo_fav.mean():.1%} | {u.lo_fav.mean():.1%} | {u.p_over_fav.mean():.1%} | "
+           f"{u.over_fav.mean():.1%} | {u.p_hi_fav.mean():.1%} | {u.hi_fav.mean():.1%} |" for u in [t[(t.event != "grandprix") & (t.fav >= 0.8)]]],
+         *[f"| Match total, favourite at 80%+ ({len(u)} matches) | {u.p_lo_tot.mean():.1%} | {u.lo_tot.mean():.1%} | {u.p_over_tot.mean():.1%} | "
+           f"{u.over_tot.mean():.1%} | {u.p_hi_tot.mean():.1%} | {u.hi_tot.mean():.1%} |" for u in [t[(t.event != "grandprix") & (t.fav >= 0.8)]]],
+         "",
          "## Checkouts\n",
          f"- 100+ checkouts: {t.c100.sum():.0f} hit, {t.e_c100.sum():.0f} expected.",
          "", "| Highest checkout over | predicted | happened |", "|---|---|---|"]
@@ -105,6 +129,13 @@ def main() -> None:
                                                        "ll_model": d.ll_model.mean(), "ll_book": d.ll_book.mean()}), include_groups=False)
     L += ["", "By format (the sets matches here are the World Grand Prix, which is double-start and not modelled: far fewer 180s a leg):",
           "", by.round(3).to_markdown()]
+    u = t[(t.event != "grandprix") & (t.fav >= 0.8)]
+    L += ["", f"In the {len(u)} matches with an 80%+ favourite: the favourite threw {u.x_fav.sum():.0f} 180s against "
+          f"{np.where(u.p1fav, u.e1, u.e2).sum():.0f} expected, the underdog {u.x_dog.sum():.0f} against {np.where(u.p1fav, u.e2, u.e1).sum():.0f}; "
+          f"most-180s log loss there: model {u.ll_model.mean():.4f}, books {u.ll_book.mean():.4f}."]
+    w = t[(t.event != "grandprix") & (t.fav >= 0.65) & (t.fav < 0.8)]
+    L += [f"In the {len(w)} with a 65-80% favourite: favourite {w.x_fav.sum():.0f} against {np.where(w.p1fav, w.e1, w.e2).sum():.0f}, "
+          f"underdog {w.x_dog.sum():.0f} against {np.where(w.p1fav, w.e2, w.e1).sum():.0f}; log loss model {w.ll_model.mean():.4f}, books {w.ll_book.mean():.4f}."]
     (ROOT / "reports" / "props_validation.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
 

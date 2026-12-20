@@ -69,13 +69,15 @@ Sun 20 Dec 14:15 ET, PDC World Championship, first to 3 sets. Doets to win 71.2%
 |                           | 2 or more   |    30.2% |        +231 |
 | Scutt 100+ checkouts      | 1 or more   |    52.0% |        -108 |
 |                           | 2 or more   |    18.0% |        +455 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Doets bullseye finish     | 1 or more   |    32.4% |        +209 |
-| Scutt bullseye finish     | 1 or more   |    21.6% |        +363 |
-| First dart of match       | single 20   |    57.7% |        -136 |
-|                           | treble 20   |    33.3% |        +200 |
-|                           | any other   |     9.0% |       +1012 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Doets bullseye finish     | 1 or more   |    32.3% |        +210 |
+| Scutt bullseye finish     | 1 or more   |    21.5% |        +365 |
+| First dart of match       | single 20   |    57.6% |        -136 |
+|                           | treble 20   |    33.5% |        +199 |
+|                           | any other   |     8.9% |       +1019 |
 | Nine-dart finish          | yes         |     1.1% |       +8607 |
+| Doets match average       | over 93.5   |    53.5% |        -115 |
+| Scutt match average       | over 89.5   |    53.0% |        -113 |
 
 ## Greaves v Clemens
 
@@ -140,13 +142,15 @@ Sun 20 Dec 15:15 ET, PDC World Championship, first to 3 sets. Greaves to win 60.
 |                           | 2 or more   |    26.8% |        +273 |
 | Clemens 100+ checkouts    | 1 or more   |    56.4% |        -129 |
 |                           | 2 or more   |    21.1% |        +374 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Greaves bullseye finish   | 1 or more   |    24.5% |        +309 |
-| Clemens bullseye finish   | 1 or more   |    42.7% |        +134 |
-| First dart of match       | single 20   |    59.5% |        -147 |
-|                           | treble 20   |    32.3% |        +210 |
-|                           | any other   |     8.2% |       +1117 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Greaves bullseye finish   | 1 or more   |    24.4% |        +310 |
+| Clemens bullseye finish   | 1 or more   |    42.6% |        +135 |
+| First dart of match       | single 20   |    59.4% |        -146 |
+|                           | treble 20   |    32.4% |        +208 |
+|                           | any other   |     8.2% |       +1127 |
 | Nine-dart finish          | yes         |     1.1% |       +9176 |
+| Greaves match average     | over 92.5   |    48.4% |        +107 |
+| Clemens match average     | over 90.5   |    49.2% |        +103 |
 
 ## Littler v Sevada
 
@@ -211,13 +215,15 @@ Sun 20 Dec 16:15 ET, PDC World Championship, first to 3 sets. Littler to win 97.
 |                           | 2 or more   |    36.1% |        +177 |
 | Sevada 100+ checkouts     | 1 or more   |    28.4% |        +253 |
 |                           | 2 or more   |     5.3% |       +1781 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Littler bullseye finish   | 1 or more   |    39.2% |        +155 |
-| Sevada bullseye finish    | 1 or more   |    10.7% |        +831 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Littler bullseye finish   | 1 or more   |    39.1% |        +155 |
+| Sevada bullseye finish    | 1 or more   |    10.7% |        +835 |
 | First dart of match       | single 20   |    53.5% |        -115 |
-|                           | treble 20   |    35.9% |        +178 |
-|                           | any other   |    10.5% |        +848 |
+|                           | treble 20   |    36.0% |        +177 |
+|                           | any other   |    10.5% |        +853 |
 | Nine-dart finish          | yes         |     0.9% |      +10550 |
+| Littler match average     | over 98.5   |    47.1% |        +112 |
+| Sevada match average      | over 84.5   |    51.2% |        -105 |
 
 ## Wattimena v Evans
 
@@ -282,13 +288,15 @@ Sun 20 Dec 17:15 ET, PDC World Championship, first to 3 sets. Wattimena to win 6
 |                           | 2 or more   |    28.5% |        +251 |
 | Evans 100+ checkouts      | 1 or more   |    52.6% |        -111 |
 |                           | 2 or more   |    18.3% |        +446 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Wattimena bullseye finish | 1 or more   |    29.9% |        +234 |
-| Evans bullseye finish     | 1 or more   |    22.6% |        +343 |
-| First dart of match       | single 20   |    56.9% |        -132 |
-|                           | treble 20   |    32.7% |        +205 |
-|                           | any other   |    10.3% |        +867 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| Wattimena bullseye finish | 1 or more   |    29.8% |        +235 |
+| Evans bullseye finish     | 1 or more   |    22.5% |        +345 |
+| First dart of match       | single 20   |    56.8% |        -132 |
+|                           | treble 20   |    32.9% |        +204 |
+|                           | any other   |    10.3% |        +872 |
 | Nine-dart finish          | yes         |     1.0% |      +10214 |
+| Wattimena match average   | over 92.5   |    51.5% |        -106 |
+| Evans match average       | over 89.5   |    49.2% |        +103 |
 
 ## O’Connor v Edhouse
 
@@ -353,13 +361,15 @@ Mon 21 Dec 07:45 ET, PDC World Championship, first to 3 sets. O’Connor to win 
 |                           | 2 or more   |    27.7% |        +260 |
 | Edhouse 100+ checkouts    | 1 or more   |    54.1% |        -118 |
 |                           | 2 or more   |    19.4% |        +416 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| O’Connor bullseye finish  | 1 or more   |    27.1% |        +269 |
-| Edhouse bullseye finish   | 1 or more   |    26.6% |        +276 |
-| First dart of match       | single 20   |    58.5% |        -141 |
-|                           | treble 20   |    32.6% |        +207 |
-|                           | any other   |     8.9% |       +1029 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| O’Connor bullseye finish  | 1 or more   |    27.0% |        +270 |
+| Edhouse bullseye finish   | 1 or more   |    26.5% |        +277 |
+| First dart of match       | single 20   |    58.4% |        -141 |
+|                           | treble 20   |    32.8% |        +205 |
+|                           | any other   |     8.8% |       +1039 |
 | Nine-dart finish          | yes         |     0.9% |      +10904 |
+| O’Connor match average    | over 92.5   |    49.4% |        +102 |
+| Edhouse match average     | over 89.5   |    51.4% |        -106 |
 
 ## Ratajski v Perez
 
@@ -424,13 +434,15 @@ Mon 21 Dec 08:45 ET, PDC World Championship, first to 3 sets. Ratajski to win 79
 |                           | 2 or more   |    30.6% |        +226 |
 | Perez 100+ checkouts      | 1 or more   |    46.0% |        +117 |
 |                           | 2 or more   |    14.1% |        +611 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Ratajski bullseye finish  | 1 or more   |    23.9% |        +318 |
-| Perez bullseye finish     | 1 or more   |    19.9% |        +402 |
-| First dart of match       | single 20   |    54.9% |        -122 |
-|                           | treble 20   |    34.5% |        +190 |
-|                           | any other   |    10.6% |        +844 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| Ratajski bullseye finish  | 1 or more   |    23.7% |        +321 |
+| Perez bullseye finish     | 1 or more   |    19.8% |        +404 |
+| First dart of match       | single 20   |    54.8% |        -121 |
+|                           | treble 20   |    34.7% |        +188 |
+|                           | any other   |    10.5% |        +850 |
 | Nine-dart finish          | yes         |     0.7% |      +13953 |
+| Ratajski match average    | over 93.5   |    50.3% |        -101 |
+| Perez match average       | over 87.5   |    51.0% |        -104 |
 
 ## Gawlas v Manby
 
@@ -495,13 +507,15 @@ Mon 21 Dec 09:45 ET, PDC World Championship, first to 3 sets. Gawlas to win 32.5
 |                           | 2 or more   |    16.8% |        +494 |
 | Manby 100+ checkouts      | 1 or more   |    63.1% |        -171 |
 |                           | 2 or more   |    25.8% |        +287 |
-| First leg checkout        | over 40.5   |    47.5% |        +110 |
-| Gawlas bullseye finish    | 1 or more   |    25.0% |        +300 |
-| Manby bullseye finish     | 1 or more   |    21.7% |        +360 |
-| First dart of match       | single 20   |    58.7% |        -142 |
-|                           | treble 20   |    31.0% |        +222 |
-|                           | any other   |    10.3% |        +873 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| Gawlas bullseye finish    | 1 or more   |    24.9% |        +302 |
+| Manby bullseye finish     | 1 or more   |    21.6% |        +363 |
+| First dart of match       | single 20   |    58.6% |        -141 |
+|                           | treble 20   |    31.2% |        +220 |
+|                           | any other   |    10.2% |        +880 |
 | Nine-dart finish          | yes         |     0.9% |      +11221 |
+| Gawlas match average      | over 87.5   |    47.2% |        +112 |
+| Manby match average       | over 90.5   |    48.7% |        +105 |
 
 ## Cross v Pietreczko
 
@@ -566,13 +580,15 @@ Mon 21 Dec 10:45 ET, PDC World Championship, first to 3 sets. Cross to win 74.8%
 |                            | 2 or more   |    30.9% |        +224 |
 | Pietreczko 100+ checkouts  | 1 or more   |    49.9% |        +100 |
 |                            | 2 or more   |    16.6% |        +502 |
-| First leg checkout         | over 40.5   |    47.6% |        +110 |
-| Cross bullseye finish      | 1 or more   |    31.5% |        +218 |
-| Pietreczko bullseye finish | 1 or more   |    20.5% |        +387 |
-| First dart of match        | single 20   |    58.7% |        -142 |
-|                            | treble 20   |    31.6% |        +217 |
-|                            | any other   |     9.8% |        +924 |
+| First leg checkout         | over 40.5   |    47.9% |        +109 |
+| Cross bullseye finish      | 1 or more   |    31.3% |        +219 |
+| Pietreczko bullseye finish | 1 or more   |    20.4% |        +389 |
+| First dart of match        | single 20   |    58.6% |        -141 |
+|                            | treble 20   |    31.7% |        +215 |
+|                            | any other   |     9.7% |        +930 |
 | Nine-dart finish           | yes         |     0.8% |      +13151 |
+| Cross match average        | over 94.5   |    47.6% |        +110 |
+| Pietreczko match average   | over 89.5   |    49.5% |        +102 |
 
 ## Schindler v Sedlacek
 
@@ -637,13 +653,15 @@ Mon 21 Dec 14:15 ET, PDC World Championship, first to 3 sets. Schindler to win 6
 |                           | 2 or more   |    28.6% |        +250 |
 | Sedlacek 100+ checkouts   | 1 or more   |    53.9% |        -117 |
 |                           | 2 or more   |    19.3% |        +419 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Schindler bullseye finish | 1 or more   |    28.7% |        +248 |
-| Sedlacek bullseye finish  | 1 or more   |    16.7% |        +497 |
-| First dart of match       | single 20   |    56.6% |        -130 |
-|                           | treble 20   |    31.3% |        +219 |
-|                           | any other   |    12.1% |        +729 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Schindler bullseye finish | 1 or more   |    28.6% |        +250 |
+| Sedlacek bullseye finish  | 1 or more   |    16.6% |        +504 |
+| First dart of match       | single 20   |    56.5% |        -130 |
+|                           | treble 20   |    31.4% |        +218 |
+|                           | any other   |    12.0% |        +732 |
 | Nine-dart finish          | yes         |     1.0% |      +10257 |
+| Schindler match average   | over 93.5   |    46.6% |        +114 |
+| Sedlacek match average    | over 90.5   |    46.2% |        +117 |
 
 ## Humphries v Brooks
 
@@ -708,13 +726,15 @@ Mon 21 Dec 16:15 ET, PDC World Championship, first to 3 sets. Humphries to win 8
 |                           | 2 or more   |    35.3% |        +183 |
 | Brooks 100+ checkouts     | 1 or more   |    42.3% |        +136 |
 |                           | 2 or more   |    12.0% |        +734 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Humphries bullseye finish | 1 or more   |    24.8% |        +303 |
-| Brooks bullseye finish    | 1 or more   |    15.5% |        +543 |
-| First dart of match       | single 20   |    57.6% |        -136 |
-|                           | treble 20   |    33.5% |        +198 |
-|                           | any other   |     8.9% |       +1022 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Humphries bullseye finish | 1 or more   |    24.7% |        +306 |
+| Brooks bullseye finish    | 1 or more   |    15.5% |        +546 |
+| First dart of match       | single 20   |    57.5% |        -135 |
+|                           | treble 20   |    33.6% |        +197 |
+|                           | any other   |     8.9% |       +1029 |
 | Nine-dart finish          | yes         |     1.1% |       +9163 |
+| Humphries match average   | over 97.5   |    46.5% |        +115 |
+| Brooks match average      | over 88.5   |    52.3% |        -110 |
 
 ## Aspinall v Rydz
 
@@ -779,13 +799,15 @@ Mon 21 Dec 17:15 ET, PDC World Championship, first to 3 sets. Aspinall to win 74
 |                           | 2 or more   |    32.0% |        +212 |
 | Rydz 100+ checkouts       | 1 or more   |    51.0% |        -104 |
 |                           | 2 or more   |    17.4% |        +475 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Aspinall bullseye finish  | 1 or more   |    34.9% |        +187 |
-| Rydz bullseye finish      | 1 or more   |    22.4% |        +345 |
-| First dart of match       | single 20   |    54.5% |        -120 |
-|                           | treble 20   |    35.7% |        +180 |
-|                           | any other   |     9.8% |        +923 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Aspinall bullseye finish  | 1 or more   |    32.8% |        +205 |
+| Rydz bullseye finish      | 1 or more   |    22.4% |        +347 |
+| First dart of match       | single 20   |    54.2% |        -118 |
+|                           | treble 20   |    35.9% |        +179 |
+|                           | any other   |     9.9% |        +912 |
 | Nine-dart finish          | yes         |     1.1% |       +8822 |
+| Aspinall match average    | over 95.5   |    47.6% |        +110 |
+| Rydz match average        | over 90.5   |    49.8% |        +101 |
 
 ## Gurney v Suljovic
 
@@ -850,13 +872,15 @@ Tue 22 Dec 07:45 ET, PDC World Championship, first to 3 sets. Gurney to win 46.0
 |                           | 2 or more   |    22.9% |        +337 |
 | Suljovic 100+ checkouts   | 1 or more   |    61.9% |        -163 |
 |                           | 2 or more   |    25.3% |        +295 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Gurney bullseye finish    | 1 or more   |    35.0% |        +186 |
-| Suljovic bullseye finish  | 1 or more   |    21.5% |        +365 |
-| First dart of match       | single 20   |    56.7% |        -131 |
-|                           | treble 20   |    33.6% |        +198 |
-|                           | any other   |     9.7% |        +926 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Gurney bullseye finish    | 1 or more   |    34.9% |        +187 |
+| Suljovic bullseye finish  | 1 or more   |    21.4% |        +367 |
+| First dart of match       | single 20   |    56.5% |        -130 |
+|                           | treble 20   |    33.8% |        +196 |
+|                           | any other   |     9.7% |        +935 |
 | Nine-dart finish          | yes         |     0.8% |      +12565 |
+| Gurney match average      | over 91.5   |    46.5% |        +115 |
+| Suljovic match average    | over 91.5   |    51.8% |        -107 |
 
 ## Zonneveld v Nebrida
 
@@ -921,13 +945,15 @@ Tue 22 Dec 08:45 ET, PDC World Championship, first to 3 sets. Zonneveld to win 8
 |                           | 2 or more   |    31.0% |        +223 |
 | Nebrida 100+ checkouts    | 1 or more   |    41.5% |        +141 |
 |                           | 2 or more   |    11.4% |        +775 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Zonneveld bullseye finish | 1 or more   |    36.1% |        +177 |
-| Nebrida bullseye finish   | 1 or more   |    16.2% |        +519 |
-| First dart of match       | single 20   |    57.7% |        -136 |
-|                           | treble 20   |    32.1% |        +212 |
-|                           | any other   |    10.2% |        +881 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| Zonneveld bullseye finish | 1 or more   |    35.9% |        +178 |
+| Nebrida bullseye finish   | 1 or more   |    16.1% |        +521 |
+| First dart of match       | single 20   |    57.6% |        -136 |
+|                           | treble 20   |    32.2% |        +210 |
+|                           | any other   |    10.1% |        +888 |
 | Nine-dart finish          | yes         |     0.9% |      +11183 |
+| Zonneveld match average   | over 93.5   |    49.9% |        +100 |
+| Nebrida match average     | over 86.5   |    47.8% |        +109 |
 
 ## Noppert v Hood
 
@@ -992,13 +1018,15 @@ Tue 22 Dec 09:45 ET, PDC World Championship, first to 3 sets. Noppert to win 54.
 |                           | 2 or more   |    27.2% |        +267 |
 | Hood 100+ checkouts       | 1 or more   |    60.3% |        -152 |
 |                           | 2 or more   |    24.3% |        +311 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Noppert bullseye finish   | 1 or more   |    20.3% |        +393 |
-| Hood bullseye finish      | 1 or more   |    28.5% |        +251 |
-| First dart of match       | single 20   |    56.8% |        -132 |
-|                           | treble 20   |    33.3% |        +200 |
-|                           | any other   |     9.9% |        +911 |
+| First leg checkout        | over 40.5   |    47.9% |        +109 |
+| Noppert bullseye finish   | 1 or more   |    20.2% |        +396 |
+| Hood bullseye finish      | 1 or more   |    28.4% |        +252 |
+| First dart of match       | single 20   |    56.7% |        -131 |
+|                           | treble 20   |    33.5% |        +199 |
+|                           | any other   |     9.8% |        +919 |
 | Nine-dart finish          | yes         |     1.0% |       +9544 |
+| Noppert match average     | over 93.5   |    50.9% |        -104 |
+| Hood match average        | over 92.5   |    51.9% |        -108 |
 
 ## Bunting v Wenig
 
@@ -1063,10 +1091,12 @@ Tue 22 Dec 10:45 ET, PDC World Championship, first to 3 sets. Bunting to win 81.
 |                           | 2 or more   |    30.6% |        +227 |
 | Wenig 100+ checkouts      | 1 or more   |    45.1% |        +122 |
 |                           | 2 or more   |    13.5% |        +642 |
-| First leg checkout        | over 40.5   |    47.6% |        +110 |
-| Bunting bullseye finish   | 1 or more   |    29.0% |        +245 |
-| Wenig bullseye finish     | 1 or more   |    21.7% |        +361 |
-| First dart of match       | single 20   |    57.1% |        -133 |
-|                           | treble 20   |    33.0% |        +203 |
-|                           | any other   |     9.8% |        +919 |
+| First leg checkout        | over 40.5   |    47.8% |        +109 |
+| Bunting bullseye finish   | 1 or more   |    28.8% |        +247 |
+| Wenig bullseye finish     | 1 or more   |    21.6% |        +363 |
+| First dart of match       | single 20   |    57.0% |        -133 |
+|                           | treble 20   |    33.2% |        +201 |
+|                           | any other   |     9.7% |        +926 |
 | Nine-dart finish          | yes         |     1.0% |       +9942 |
+| Bunting match average     | over 93.5   |    49.1% |        +104 |
+| Wenig match average       | over 87.5   |    48.6% |        +106 |

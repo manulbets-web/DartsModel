@@ -61,7 +61,7 @@ main line" edge, as in the CBB and MLB engines.
 | 180s | total, each player's, most (3-way), first 180, first leg, first set | each player's 180s per visit, 2024-26 with the latest season weighted most (2026 rate = 0.77 x 2025 + 0.16 x 2024 over 244 players), shrunk to the rate his rating implies; real visits per leg are 0.88 of the leg model's | independent of book prices. Against 698 matches of bet365, DraftKings and FanDuel most-180s closes the mean gap is 4.5 points (6.1 from ratings alone; 4.5 held out for effects fitted to the books themselves, `scripts/fit_180s.py`). Level: 0.437 180s a leg predicted for this World Championship against 0.45 seen |
 | Checkouts | highest checkout, 100+ checkouts, first-leg checkout | league share of leg-winning checkouts at each value (590,015 legs since 2024), tilted 2.6% per point of average for finishes of 60 and up | the tilt comes from 659 player-tournament rows of 2008-2014 majors (`scripts/fit_props.py`) and the two sources agree at a 92 average (11.0% of legs won with 100+). No per-match history to test against |
 | Rare events | 170 finish, nine-darter, bullseye finish | 0.77 170s and 0.117 nine-darters per 100 180s on television 2024-26; each player's share of winning doubles on the bull (league 3.5%) | none |
-| Specials | any combination of winner, first 180, most 180s, 180 counts, 100+ checkouts, highest checkout, bullseye finish, 180 in every set | 200,000 simulated matches played leg by leg from the same inputs (`darts/specials.py`) | the simulation reproduces the sheet's single-market prices to within half a point; the combinations themselves are untested |
+| Specials and derived markets | any combination of winner, first 180, most 180s, 180 counts, 100+ checkouts, highest checkout, bullseye finish, 180 in every set; also set spreads and total sets, 180 handicaps, three-way and "neither" versions, first-set markets (legs, leg handicap, most 180s, highest checkout, doubles and trebles), first and final leg, first 100+ checkout, checkouts of 40+ or 80+ in every set | 200,000 simulated matches played leg by leg from the same inputs (`darts/specials.py`) | the simulation reproduces the sheet's single-market prices to within half a point; the combinations themselves are untested |
 
 **Tested against real match statistics (19 Dec, `scripts/validate_props.py`, [reports/props_validation.md](../reports/props_validation.md)).**
 Over 537 matches priced from the closing moneyline: 3,050 180s thrown against 3,026 expected; total 180s went over the
@@ -101,6 +101,25 @@ Things to know before reading a gap as an edge:
 * A player with few tracked visits is priced mostly from his rating; the sheet flags thin history.
 * Simplifications in the simulation: 50/50 on who throws first, visits per leg independent of who wins it, deciding-set
   rules ignored.
+
+**Match average** (added 20 Dec): each player's match average is priced as a normal around 0.919 x his pinned average
++ 7.07 with a spread of 5.2, the fit of posted averages to pinned ones over 1,144 player-matches. Rough: one spread for
+every format, and a thinly rated player's pinned average can be well off (Brooks: 14.6 rated matches).
+
+**Several books on one match** (20 Dec, Humphries v Brooks: FanDuel, DraftKings, bet365 and a fourth book, 470 prices).
+`python scripts/book_compare.py FIXTURE_ID` puts the model's fair price beside every book's for the same selection and
+writes `reports/books/<date>_<players>.md`: prices above fair, where the books disagree with each other, then every
+market. What that match showed:
+
+* The four books are two price sources. DraftKings and bet365 carry the same correct scores and near-identical 180
+  lines; FanDuel and the fourth book share another. Agreement among them is two opinions, not four.
+* The model sat under every book on the underdog's 180s (4.15 expected against lines of 4.5 at even money) and so on
+  the total. Checked against results (`reports/props_validation.md`): in 68 matches with an 80%+ favourite the underdog
+  threw 209 180s against 167 expected and beat the model's own line 60% of the time, and low totals the model gave 10.6%
+  happened 4.4%. A flat boost and a favourite-to-underdog transfer were both tested and both broke something else, so
+  the model is unchanged and its underdog-180 unders and low-total ladder prices are not to be read as value.
+* Away from 180s the model and the books agree closely on Humphries-side prices and the books charge 15 to 50% on
+  Brooks-side and long-odds outcomes.
 
 Prices seen at a book go in `logs/prop_quotes.csv` and `logs/special_quotes.csv` (from screenshots or a screen
 recording; no feed carries these markets). `python scripts/props_sheet.py --score` and
