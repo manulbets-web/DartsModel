@@ -4303,5 +4303,23 @@
 "path": "sport_events/sr:sport_event:68133076/timeline.json",
 "params": {},
 "status": 200
+},
+{
+"ts": "2026-12-20T17:32:14.418481+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 0,
+"limit": 100
+},
+"status": 200
+},
+{
+"ts": "2026-12-20T17:32:16.102917+00:00",
+"path": "seasons/sr:season:136450/summaries.json",
+"params": {
+"start": 100,
+"limit": 100
+},
+"status": 200
 }
 ]
