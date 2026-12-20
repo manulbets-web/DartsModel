@@ -118,8 +118,8 @@ market. What that match showed:
   threw 209 180s against 167 expected and beat the model's own line 60% of the time, and low totals the model gave 10.6%
   happened 4.4%. A flat boost and a favourite-to-underdog transfer were both tested and both broke something else, so
   the model is unchanged and its underdog-180 unders and low-total ladder prices are not to be read as value.
-* Away from 180s the model and the books agree closely on Humphries-side prices and the books charge 15 to 50% on
-  Brooks-side and long-odds outcomes.
+* Away from 180s the model and the books agree on Humphries-side prices (median EV at the best of the four prices
+  -3% over 28 selections) and the books charge heavily on Brooks-side ones (median -24% over 26).
 
 Prices seen at a book go in `logs/prop_quotes.csv` and `logs/special_quotes.csv` (from screenshots or a screen
 recording; no feed carries these markets). `python scripts/props_sheet.py --score` and

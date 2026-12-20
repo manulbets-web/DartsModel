@@ -1,2 +1,2 @@
-sportradar-timelines max=12
-Sun Dec 20 17:32:25 UTC 2026
+sportradar-summaries max=4 ranks=1
+Sun Dec 20 23:11:40 UTC 2026
