@@ -1,6 +1,6 @@
 # Prop quotes seen at books
 
-208 prices logged from screenshots, 196 matched to a model price. Nothing here is a pick: this is the forward record that will show, once results are filled in, whether the prop prices are any good.
+248 prices logged from screenshots, 236 matched to a model price. Nothing here is a pick: this is the forward record that will show, once results are filled in, whether the prop prices are any good.
 
 | Seen (UTC)        | Match                | Book       | Market                         | Selection               | Odds   | Fair %   | EV     | Trust       | Result   |
 |:------------------|:---------------------|:-----------|:-------------------------------|:------------------------|:-------|:---------|:-------|:------------|:---------|
@@ -212,3 +212,43 @@
 | 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-0           | +800   | 4.7%     | -57.3% | model       |          |
 | 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-1           | +700   | 9.2%     | -26.0% | model       |          |
 | 2026-12-19T20:02Z | Woodhouse v Robb     | draftkings | First set correct score (legs) | Robb, Ben 3-2           | +600   | 12.5%    | -12.2% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-0        | +170   | 26.3%    | -29.1% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-1        | +220   | 26.2%    | -16.2% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Doets, Kevin 3-2        | +400   | 18.6%    | -6.9%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Scutt, Connor 3-0       | +1200  | 6.3%     | -18.0% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Scutt, Connor 3-1       | +800   | 10.5%    | -5.3%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Correct score (sets)           | Scutt, Connor 3-2       | +750   | 12.1%    | +2.8%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Total 180s                     | over 9.5                | -165   | 50.1%    | -19.6% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Total 180s                     | under 9.5               | +125   | 49.9%    | +12.4% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First dart of match            | single 20               | -120   | 57.7%    | +5.8%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First dart of match            | treble 20               | +150   | 33.3%    | -16.8% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First dart of match            | any other               | +500   | 9.0%     | -46.0% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Nine-dart finish               | yes                     | +1800  | 1.1%     | -78.2% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Nine-dart finish               | no                      | -20000 | 98.9%    | -0.7%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First leg 180                  | yes                     | -115   | 36.7%    | -31.4% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First leg 180                  | no                      | -115   | 63.3%    | +18.3% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Most 180s                      | Doets, Kevin            | -190   | 54.4%    | -17.0% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Most 180s                      | tie                     | +650   | 12.2%    | -8.2%  | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Most 180s                      | Scutt, Connor           | +215   | 33.4%    | +5.2%  | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Scutt, Connor 180s             | over 4.5                | +100   | 45.2%    | -9.5%  | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Scutt, Connor 180s             | under 4.5               | -130   | 54.8%    | -3.1%  | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Doets, Kevin 180s              | over 5.5                | -140   | 44.0%    | -24.6% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Doets, Kevin 180s              | under 5.5               | +105   | 56.0%    | +14.9% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First 180                      | Doets, Kevin            | -170   | 54.3%    | -13.7% | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First 180                      | Scutt, Connor           | +125   | 45.7%    | +2.7%  | player data |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Highest checkout in match      | over 123.5              | -115   | 50.9%    | -4.9%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Highest checkout in match      | under 123.5             | -115   | 49.1%    | -8.2%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | 170 checkout in match          | yes                     | +700   | 5.5%     | -55.8% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | 170 checkout in match          | no                      | -1100  | 94.5%    | +3.1%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First leg checkout             | over 40.5               | -120   | 47.6%    | -12.7% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First leg checkout             | under 40.5              | -120   | 52.4%    | -3.9%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Total 100+ checkouts           | over 1.5                | -140   | 55.4%    | -5.0%  | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | Total 100+ checkouts           | under 1.5               | +100   | 44.6%    | -10.9% | rough       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set winner               | Doets, Kevin            | -250   | 62.6%    | -12.4% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set winner               | Scutt, Connor           | +185   | 37.4%    | +6.6%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Doets, Kevin 3-0        | +260   | 17.7%    | -36.2% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Doets, Kevin 3-1        | +270   | 23.8%    | -11.8% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Doets, Kevin 3-2        | +350   | 21.0%    | -5.4%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Scutt, Connor 3-0       | +750   | 7.6%     | -35.0% | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Scutt, Connor 3-1       | +650   | 13.5%    | +1.3%  | model       |          |
+| 2026-12-20T17:15Z | Doets v Scutt        | draftkings | First set correct score (legs) | Scutt, Connor 3-2       | +550   | 16.3%    | +5.7%  | model       |          |

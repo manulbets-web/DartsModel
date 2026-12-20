@@ -1,6 +1,6 @@
 # Combination specials seen at books
 
-116 specials logged from screenshots and recordings, priced by simulating each match leg by leg (darts/specials.py). Nothing here is a pick: the simulation is untested, and a book prices each special alone with a wide margin. Rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.
+138 specials logged from screenshots and recordings, priced by simulating each match leg by leg (darts/specials.py). Nothing here is a pick: the simulation is untested, and a book prices each special alone with a wide margin. Rates are adapted from Darts Nightly (dartsnightly.com), CC BY 4.0.
 
 | Match                | Special                                                    | Odds   | Book %   | Fair %   | EV     | Result   |
 |:---------------------|:-----------------------------------------------------------|:-------|:---------|:---------|:-------|:---------|
@@ -120,3 +120,25 @@
 | Woodhouse v Robb     | Robb to win & 180 in every set                             | +3000  | 3.2%     | 1.6%     | -51.9% |          |
 | Woodhouse v Robb     | Both players 180 in every set & 2+ 100+ checkouts in match | +4000  | 2.4%     | 1.0%     | -60.1% |          |
 | Woodhouse v Robb     | Robb to win & 3+ 100+ checkouts                            | +4000  | 2.4%     | 1.0%     | -59.2% |          |
+| Doets v Scutt        | Match treble: Doets wins, highest checkout, most 180s      | +150   | 40.0%    | 30.5%    | -23.7% |          |
+| Doets v Scutt        | Match treble: Scutt wins, highest checkout, most 180s      | +1200  | 7.7%     | 8.6%     | +12.3% |          |
+| Doets v Scutt        | Doets to win & hit first 180                               | +100   | 50.0%    | 40.3%    | -19.4% |          |
+| Doets v Scutt        | Doets 180 in every set                                     | +125   | 44.4%    | 29.2%    | -34.3% |          |
+| Doets v Scutt        | Doets to win & 180 in every set                            | +175   | 36.4%    | 23.6%    | -35.2% |          |
+| Doets v Scutt        | 10+ 180s & 3+ 100+ checkouts in match                      | +275   | 26.7%    | 16.6%    | -37.7% |          |
+| Doets v Scutt        | Scutt 180 in every set                                     | +275   | 26.7%    | 19.5%    | -26.7% |          |
+| Doets v Scutt        | Both players 6+ 180s                                       | +300   | 25.0%    | 16.2%    | -35.3% |          |
+| Doets v Scutt        | Scutt 2+ 100+ checkouts                                    | +300   | 25.0%    | 18.0%    | -27.9% |          |
+| Doets v Scutt        | Doets over 5.5 180s & 2+ 100+ checkouts                    | +330   | 23.3%    | 14.6%    | -37.4% |          |
+| Doets v Scutt        | Scutt over 4.5 180s & 2+ 100+ checkouts                    | +500   | 16.7%    | 10.5%    | -36.8% |          |
+| Doets v Scutt        | Doets to win & over 5.5 180s & 1+ bullseye finish          | +550   | 15.4%    | 11.6%    | -24.4% |          |
+| Doets v Scutt        | Scutt to win & hit first 180                               | +600   | 14.3%    | 15.0%    | +5.2%  |          |
+| Doets v Scutt        | Both players 180 in every set                              | +650   | 13.3%    | 6.0%     | -55.3% |          |
+| Doets v Scutt        | Doets 3+ 100+ checkouts                                    | +700   | 12.5%    | 9.2%     | -26.2% |          |
+| Doets v Scutt        | Doets to win & 3+ 100+ checkouts                           | +800   | 11.1%    | 7.6%     | -31.5% |          |
+| Doets v Scutt        | Both players 2+ 100+ checkouts                             | +900   | 10.0%    | 5.3%     | -46.7% |          |
+| Doets v Scutt        | Scutt to win & 180 in every set                            | +1000  | 9.1%     | 7.7%     | -15.3% |          |
+| Doets v Scutt        | Both players 180 in every set & 2+ 100+ checkouts in match | +1100  | 8.3%     | 3.1%     | -63.0% |          |
+| Doets v Scutt        | Both players 1+ bullseye finish                            | +1200  | 7.7%     | 6.9%     | -10.3% |          |
+| Doets v Scutt        | Scutt to win & over 4.5 180s & 1+ bullseye finish          | +1400  | 6.7%     | 5.5%     | -17.5% |          |
+| Doets v Scutt        | Scutt to win & 3+ 100+ checkouts                           | +1600  | 5.9%     | 2.5%     | -57.1% |          |
